@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#080a0c" />
+  <meta name="description" content="Studify — a free, student-created revision companion for First-Year English Studies students in Algeria." />
+  <title>Studify — Study smarter. In your style.</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Studify home">
+      <svg class="brand-mark" viewBox="0 0 52 52" aria-hidden="true"><path d="M7 17.2 34.7 4.5c3.8-1.7 7.3 1.1 7.3 4.7v4.1c0 2.1-1.2 4-3.1 4.9L10.8 31.1c-3.8 1.7-7.8-1-7.8-5.2v-3.8c0-2.1 1.5-4 4-4.9Z"/><path d="m45 34.8-27.7 12.7C13.5 49.2 10 46.4 10 42.8v-4.1c0-2.1 1.2-4 3.1-4.9l28.1-12.9c3.8-1.7 7.8 1 7.8 5.2v3.8c0 2.1-1.5 4-4 4.9Z"/><path d="m14 30.4 24-11.1-4.2 9.1-19.9 9.2Z" opacity=".75"/><path d="M45 2v9M40.5 6.5h9" class="spark"/></svg>
+      <span>studify</span>
+    </a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#subjects">Subjects</a><a href="#how">How it works</a><a href="#revision">Revision</a><a href="#credits">Credits</a>
+    </nav>
+    <div class="header-actions"><button class="icon-button" id="themeToggle" aria-label="Switch theme" title="Switch theme"><span id="themeIcon">☾</span></button><button class="menu-button" id="menuToggle" aria-label="Open navigation">☰</button></div>
+  </header>
+  <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation"><a href="#subjects">Subjects</a><a href="#how">How it works</a><a href="#revision">Revision</a><a href="#credits">Credits</a></nav>
+  <main id="app">
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> YOUR FIRST-YEAR STUDY SPACE</div>
+        <h1>Your university<br/>revision <span>companion.</span></h1>
+        <p class="hero-lede">Everything you need to understand your lessons, remember what matters, and prepare for examinations.</p>
+        <div class="audience-lockup"><strong>Made for the next generation of English students.</strong><span>First Year · English Studies · Algeria</span><span>Academic Year 2026/2027</span></div>
+        <div class="hero-actions"><a class="button primary" href="#subjects">Start studying <span>↗</span></a><a class="text-link" href="#how">See how it works <span>→</span></a></div>
+      </div>
+      <div class="hero-art" aria-label="Studify learning cycle illustration">
+        <div class="orb orb-one"></div><div class="orb orb-two"></div>
+        <div class="study-card"><div class="study-card-top"><span class="mini-logo">S</span><span>YOUR STUDY FLOW</span><span class="live-dot"></span></div><div class="study-card-title">A little progress,<br/><em>every day.</em></div><div class="progress-line"><i></i></div><div class="study-steps"><div><b>01</b><span>Read</span><small>Understand the lesson</small></div><div><b>02</b><span>Test</span><small>Retrieve what you know</small></div><div><b>03</b><span>Practice</span><small>Build clear answers</small></div></div><div class="study-card-foot"><span>READ → TEST → PRACTICE → REVISE</span><span>✦</span></div></div>
+        <div class="floating-note note-top">✦ <span>Learn at your pace</span></div><div class="floating-note note-bottom"><span class="note-check">✓</span><span>Progress saved on this device</span></div>
+      </div>
+    </section>
+    <section class="how-section section-wrap" id="how"><div class="section-heading"><div><div class="eyebrow">A SIMPLE WAY TO LEARN</div><h2>Four steps. One better habit.</h2></div><p>No complicated systems. Just a clear path from your first read to exam day.</p></div>
+      <div class="steps-grid"><article class="step-card"><div class="step-icon">▤</div><span class="step-number">01 / READ</span><h3>Read your lecture</h3><p>Understand the lesson with structured explanations and key terms.</p></article><article class="step-card"><div class="step-icon">✳</div><span class="step-number">02 / TEST</span><h3>Test your knowledge</h3><p>Use lesson quizzes to check what you remember, not just what you recognize.</p></article><article class="step-card"><div class="step-icon">↗</div><span class="step-number">03 / PRACTICE</span><h3>Practice your answers</h3><p>Write on paper, then compare your work with a model answer.</p></article><article class="step-card"><div class="step-icon">⟳</div><span class="step-number">04 / REVISE</span><h3>Come back to it</h3><p>Revisit difficult questions and lessons as you prepare for exams.</p></article></div>
+    </section>
+    <section class="subjects-section section-wrap" id="subjects"><div class="section-heading"><div><div class="eyebrow">YOUR SEMESTER, ORGANIZED</div><h2>Choose a subject.</h2></div><p>Start with the subject you want to work on. More material can be added as the semester grows.</p></div><div class="subject-grid" id="subjectGrid"></div></section>
+    <section class="revision-section section-wrap" id="revision"><div class="revision-panel"><div><div class="eyebrow">YOUR PERSONAL REVISION SPACE</div><h2>Pick up where<br/>you left off.</h2><p>Your quiz attempts and revision progress stay saved in this browser. No account needed.</p><a class="button secondary" href="#subjects">Continue studying <span>→</span></a></div><div class="revision-stats"><div class="stat"><strong id="statAttempts">0</strong><span>Quiz attempts</span></div><div class="stat"><strong id="statAnswered">0</strong><span>Questions answered</span></div><div class="stat"><strong id="statAccuracy">—</strong><span>Accuracy</span></div><div class="revision-hint"><span class="hint-icon">✦</span><span>Small, consistent revision sessions make a difference.</span></div></div></div><div class="revision-queue" id="revisionQueue"></div></section>
+    <section class="note-section section-wrap"><div class="note-inner"><span class="note-symbol">✳</span><div><h3>Built for your actual courses.</h3><p>Course materials are organized around the supplied study documents. If a topic or detail is missing from a source, it won't be presented as official course content.</p></div><span class="independent-tag">INDEPENDENT STUDENT PROJECT</span></div></section>
+  </main>
+  <footer class="site-footer section-wrap" id="credits"><div class="footer-main"><a class="brand footer-brand" href="#home"><svg class="brand-mark" viewBox="0 0 52 52" aria-hidden="true"><path d="M7 17.2 34.7 4.5c3.8-1.7 7.3 1.1 7.3 4.7v4.1c0 2.1-1.2 4-3.1 4.9L10.8 31.1c-3.8 1.7-7.8-1-7.8-5.2v-3.8c0-2.1 1.5-4 4-4.9Z"/><path d="m45 34.8-27.7 12.7C13.5 49.2 10 46.4 10 42.8v-4.1c0-2.1 1.2-4 3.1-4.9l28.1-12.9c3.8-1.7 7.8 1 7.8 5.2v3.8c0 2.1-1.5 4-4 4.9Z"/><path d="M45 2v9M40.5 6.5h9" class="spark"/></svg><span>studify</span></a><p>Study smarter. In your style.</p><span class="footer-small">A free, independent study resource for First-Year English Studies students in Algeria. Not an official university platform and not affiliated with any university.</span></div><div class="footer-credits"><span class="eyebrow">A STUDENT-CREATED RESOURCE</span><h3>Useful study materials.<br/><em>Freely shared.</em></h3><p>Independent, free, and made for First-Year English Studies students in Algeria.</p><a class="credits-link" href="#credits">Read the story behind Studify <span>↗</span></a><div class="footer-bottom"><span>© 2026 Studify · Built with effort, shared with purpose.</span><span>Independent student project</span></div></div></footer>
+  <script src="data.js"></script><script src="storage.js"></script><script src="app.js"></script>
+</body>
+</html>

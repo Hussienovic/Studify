@@ -1,0 +1,54 @@
+# Studify — First-Year English Studies (Algeria)
+
+A mobile-first static revision website designed for GitHub Pages. The current build includes:
+
+- Dark Emerald Depth and light Porcelain Mint themes.
+- Homepage identifying the audience: First Year · English Studies · Algeria · Academic Year 2026/2027.
+- Numbered lecture sequences for Literature S1 (Lectures 1–4), Civilization S1 (Lectures 1–6), and TTU S1 (Lectures 1–8, with Lecture 7 explicitly marked missing).
+- Source-grounded lecture pages, revision cheat sheets, written practice with hidden model answers, lesson quizzes, and comprehensive subject quizzes. Literature includes the four supplied illustrated lecture sheets as supplementary learning sources.
+- Browser-local quiz history, answer exposure counts, scores, and a short revision queue for missed questions.
+- PWA manifest and service worker for installability and basic offline caching.
+- A Credits section as the final section of the homepage.
+
+## Run locally
+
+You can open `index.html` directly for basic browsing, but service-worker/PWA behavior requires a local HTTP server. For example:
+
+```bash
+python -m http.server 8000
+```
+
+Then visit `http://localhost:8000`.
+
+## Deploy to GitHub Pages
+
+1. Create a GitHub repository.
+2. Upload the contents of this folder to the repository root (not the folder itself).
+3. In repository Settings → Pages, select deployment from the `main` branch and `/ (root)`.
+4. Wait for GitHub Pages to publish the site.
+
+All asset paths are relative so the project can also run from a GitHub Pages project subpath.
+
+## Local progress and privacy
+
+Progress is stored through the isolated `storage.js` adapter in `localStorage` on the current browser and device. No account or server is used. It does not sync between devices, and clearing browser data can remove it. The storage functions are isolated in `app.js` and can later be replaced with a cloud adapter without changing the course data format.
+
+## Content coverage and source limitations
+
+- **Literature S1:** Lecture 1 combines the supplied introduction-to-literature infographic with the literary forms and genres lecture summary. Lecture 2 covers elements of fiction, Lecture 3 covers the short story, and Lecture 4 covers figurative language. The four additional infographics were supplied as supplementary course sources. Poetry is explicitly marked as left for Semester 2 in the supplied programme and is therefore not numbered as an available Semester 1 lecture.
+- **Civilization S1:** content is transcribed and organized from handwritten class notes. Some handwriting is difficult to read and the notes are not a clean official programme PDF; verify the original notebook before relying on uncertain details.
+- **TTU S1:** the supplied e-learning screenshots provide the course introduction/objectives (Lecture 1) and prerequisites (Lecture 2); the PDFs are numbered Lectures 3, 4, 5, 6, and 8. Lecture 7 is explicitly shown with a red MISSING badge because it does not appear in the official e-learning course materials supplied for this project. No Lecture 7 content has been invented. The references screenshot is not presented as a lecture.
+
+This updated build includes 108 multiple-choice questions and 9 short interactive exercises, based on the supplied course files and supplementary lecture infographics. Question banks are intentionally modest. The interface prioritizes unseen questions, then the least recently encountered questions. The current per-lesson pools do not guarantee five full attempts without repetition; more source-grounded questions should be added as further course materials become available.
+
+## Structure
+
+- `index.html` — page shell and homepage
+- `styles.css` — design system and responsive layouts
+- `data.js` — structured subject and lecture content
+- `app.js` — navigation, quizzes, and UI behavior
+- `storage.js` — browser-local persistence adapter, replaceable by a future cloud adapter
+- `manifest.webmanifest`, `sw.js` — PWA support
+- `assets/` — brand icons and provided design reference images
+
+The two provided visual reference images are included as design reference files in `assets/`; the site does not display them as content.
