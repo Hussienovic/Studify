@@ -63,3 +63,7 @@
 .feedback-title.incorrect{color:#cf3030}
 .review-status.correct{color:#16833b;background:rgba(22,163,74,.14)}
 .review-status.incorrect{color:#cf3030;background:rgba(220,38,38,.13)}
+
+.lecture-section ol.numbered-list{padding-left:22px;list-style:decimal}.lecture-section ol li::marker{color:var(--accent);font-weight:700}
+.next-lecture{display:flex;flex-direction:column;align-items:flex-start;gap:8px;margin:6px 0 20px;padding-top:20px;border-top:1px solid rgba(127,127,127,.25)}.next-lecture small{font-size:11px;color:var(--muted)}
+.lecture-section ol.source-numbered{list-style:none;padding-left:0}.lecture-section ol ol{margin:4px 0 2px}.source-sub{font-size:13px;margin:14px 0 4px;color:var(--text,inherit)}.study-aids .muted{font-size:12px;margin-bottom:10px}

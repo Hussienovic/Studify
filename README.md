@@ -5,7 +5,7 @@ A mobile-first static revision website designed for GitHub Pages. The current bu
 - Dark Emerald Depth and light Porcelain Mint themes.
 - Homepage identifying the audience: First Year · English Studies · Algeria · Academic Year 2026/2027.
 - Numbered lecture sequences for Literature S1 (Lectures 1–4), Civilization S1 (Lectures 1–6), and TTU S1 (Lectures 1–8, with Lecture 7 explicitly marked missing).
-- Source-grounded lecture pages, revision cheat sheets, written practice with hidden model answers, lesson quizzes, and comprehensive subject quizzes. Literature includes the four supplied illustrated lecture sheets as supplementary learning sources.
+- Source-grounded lecture pages, Revision Sheets, written practice with hidden model answers, lesson quizzes, and comprehensive subject quizzes. Literature includes the four supplied illustrated lecture sheets as supplementary learning sources.
 - Occasional lilac key-idea cards and concise memory tricks in lectures, without turning every paragraph into a callout.
 - Clear green correct-answer and red incorrect-answer feedback in quizzes and exercises.
 - Entire lecture rows are clickable, including on mobile.
@@ -60,3 +60,8 @@ The two provided visual reference images are included as design reference files 
 ## Learning supports
 
 Lectures use selective memory cues, neutral side-by-side comparison tables, and lightly highlighted concrete examples where they clarify course material. Quizzes and exercises continue to provide active recall. These additions are clearly supplementary and do not replace the supplied course content.
+
+
+## Releasing an update (service worker)
+
+`sw.js` caches under `studify-static-<VERSION>`. When you change any site file, change `VERSION` at the top of `sw.js` (for example `v5-2026-12-10`). HTML, JS, CSS and the manifest are fetched network-first, so online users receive new files immediately; the cached copy is only used offline. Old caches are deleted on activation and open tabs reload once when the new worker takes control. Progress lives in `localStorage` under `studify-local-v1` and is not touched by updates.

@@ -1,4 +1,4 @@
-/* Course data is kept separate from the interface. Content is transcribed from supplied course files and supplementary lecture infographics. */
+/* Course data is kept separate from the interface. Lectures flagged "verbatim":true contain the original course wording (blocks: p, h, ol, table). "aids" hold Studify's own memory tips and are shown separately from the course text. "source" fields are internal and are not shown to students. */
 window.STUDIFY_DATA = {
   "subjects": [
     {
@@ -15,97 +15,179 @@ window.STUDIFY_DATA = {
       "lessons": [
         {
           "id": "lit-forms",
-          "title": "Introduction to Literature & Literary Forms and Genres",
+          "title": "Introduction to Literature",
           "tag": "FOUNDATIONS",
-          "source": "literature-courses-summery.pdf · pp. 1–3; supplied Lecture 1 infographic",
+          "source": "Supplied Lecture 1 infographic (image) – transcribed verbatim",
           "summary": "Understand what literature is, why it matters, what influences it, and how literary works are grouped into major forms and genres.",
           "sections": [
             {
-              "heading": "What is literature?",
-              "body": "Literature is a collection of written or spoken works that express human thoughts, feelings, experiences, and ideas. It is a form of expression through which people explore and communicate human life.",
-              "bullets": [
-                "Examples include novels, poems, plays, and essays."
+              "heading": "1. What is Literature?",
+              "blocks": [
+                {
+                  "p": "Literature is a collection of written or spoken works that express human thoughts, feelings, experiences, and ideas."
+                },
+                {
+                  "h": "Example:"
+                },
+                {
+                  "p": "Novels, poems, plays, and essays."
+                }
               ]
             },
             {
-              "heading": "The purposes of literature",
-              "body": "The supplied Lecture 1 infographic identifies several purposes of literature:",
-              "bullets": [
-                "To entertain and educate.",
-                "To express feelings and develop imagination.",
-                "To criticize society.",
-                "To preserve culture."
-              ],
-              "memoryTip": "There are 4 points in this list. First recall the number (4), then try to say all four purposes without looking."
-            },
-            {
-              "heading": "The importance of literature",
-              "body": "The infographic highlights ways literature can contribute to students and readers:",
-              "bullets": [
-                "It improves language skills.",
-                "It develops critical thinking.",
-                "It teaches readers about different cultures.",
-                "It helps readers understand human emotions."
-              ]
-            },
-            {
-              "heading": "What shapes and influences literature?",
-              "body": "Literature is influenced by the world and experiences surrounding its writers. The supplied infographic lists:",
-              "bullets": [
-                "Culture: traditions and customs.",
-                "Religion: beliefs and values.",
-                "History: events.",
-                "Society: people and social problems.",
-                "Politics: power and laws.",
-                "Personal experiences."
-              ]
-            },
-            {
-              "heading": "Literature and its two major forms",
-              "body": "The supplied lecture describes literature as written (and sometimes spoken) works produced as a form of expression. It identifies two major forms:",
-              "bullets": [
-                "Non-fiction: factual, non-imaginary writing intended to inform, educate, or demonstrate. Examples in the source include political essays and biographies.",
-                "Fiction: creative works that portray invented events, people, or places. A writer may draw on real-life events or rely on imagination. Examples include novels, short stories, and plays."
-              ],
-              "note": "The lecture states that first-year study will focus primarily on fiction.",
-              "comparison": {
-                "title": "Fiction vs. non-fiction",
-                "headers": [
-                  "Fiction",
-                  "Non-fiction"
-                ],
-                "rows": [
-                  [
-                    "Imaginary or invented events, people, or places",
-                    "Based on facts and real people or events"
+              "heading": "2. The Purpose of Literature",
+              "blocks": [
+                {
+                  "p": "Literature serves different purposes:"
+                },
+                {
+                  "ol": [
+                    "To entertain",
+                    "To educate",
+                    "To express feelings",
+                    "To criticize society",
+                    "To preserve culture",
+                    "To develop imagination"
                   ],
-                  [
-                    "Examples: novels, short stories, plays",
-                    "Examples: biographies and political essays"
-                  ]
-                ]
-              }
+                  "src": false
+                }
+              ]
             },
             {
-              "heading": "Prose, drama, and verse",
-              "body": "The lecture groups literary works into three forms:",
-              "bullets": [
-                "Prose: writing that follows ordinary grammatical structures of sentences and paragraphs. Examples include novels and short stories.",
-                "Drama: fiction represented in performance, usually by actors. Plays may be written for theatre, television, or radio.",
-                "Verse: writing arranged in lines rather than paragraphs. It is used in poems and some religious texts; it may have pattern, rhythm, and rhyme."
-              ],
-              "note": "The source describes tragedy and comedy as the two major types of drama."
+              "heading": "3. The Importance of Literature",
+              "blocks": [
+                {
+                  "p": "It is important because:"
+                },
+                {
+                  "ol": [
+                    "It improves language skills.",
+                    "It develops critical thinking.",
+                    "It teaches us about different cultures.",
+                    "It helps us understand human emotions."
+                  ],
+                  "src": false
+                }
+              ]
             },
             {
-              "heading": "Tragedy and comedy",
-              "body": "Tragedy focuses on the conflicts of a tragic hero, emphasizes emotional engagement, and ends with a serious, often sad outcome. Comedy is described as a more complex work involving many characters and adventures; it may offer political, social, or religious criticism and tends to end in a playful, light, often happy manner."
+              "heading": "4. What Shapes and Influences Literature?",
+              "blocks": [
+                {
+                  "p": "Literature is influenced by:"
+                },
+                {
+                  "ol": [
+                    "Culture (traditions and customs)",
+                    "Religion (beliefs and values)",
+                    "History (events)",
+                    "Society (people and social problems)",
+                    "Politics (power and laws)",
+                    "Personal experiences"
+                  ],
+                  "src": false
+                }
+              ]
             },
             {
-              "heading": "Epic and lyric poetry",
-              "body": "The lecture identifies two main forms of poetry in English literature:",
-              "bullets": [
-                "Epic poetry: long narrative poems depicting a heroic story, usually the adventures and exploits of a great hero. The lecture describes them as often 3,000 to 12,000 lines and gives The Odyssey, Don Juan, and Beowulf as examples.",
-                "Lyric poetry: short artistic poems that usually express the poet’s thoughts and feelings. They generally focus on description, thought, and emotion rather than telling a story, and often sound musical."
+              "heading": "5. Literary Forms and Genres",
+              "blocks": [
+                {
+                  "h": "A. Fiction vs Nonfiction"
+                },
+                {
+                  "h": "Fiction"
+                },
+                {
+                  "p": "Based on imaginary characters and events."
+                },
+                {
+                  "p": "Examples: Novel, Short Story, Fairy Tale"
+                },
+                {
+                  "h": "Nonfiction"
+                },
+                {
+                  "p": "Based on real people, facts, and events."
+                },
+                {
+                  "p": "Examples: Biography, Memoir, Essay"
+                },
+                {
+                  "h": "B. Prose, Verse, and Drama"
+                },
+                {
+                  "h": "Prose"
+                },
+                {
+                  "p": "Ordinary writing in sentences and paragraphs."
+                },
+                {
+                  "p": "Examples: Novel, Essay"
+                },
+                {
+                  "h": "Verse"
+                },
+                {
+                  "p": "Writing in poetic lines, often with rhythm and rhyme."
+                },
+                {
+                  "p": "Examples: Sonnet, Ballad"
+                },
+                {
+                  "h": "Drama"
+                },
+                {
+                  "p": "A literary work written to be performed."
+                },
+                {
+                  "p": "Examples: Tragedy, Comedy"
+                },
+                {
+                  "h": "C. Main Types"
+                },
+                {
+                  "h": "Prose:"
+                },
+                {
+                  "p": "Novel, Short Story, Essay, Biography, Autobiography"
+                },
+                {
+                  "h": "Verse:"
+                },
+                {
+                  "p": "Sonnet, Ballad, Free Verse, Lyric Poetry"
+                },
+                {
+                  "h": "Drama:"
+                },
+                {
+                  "p": "Tragedy, Comedy, Tragicomedy"
+                }
+              ]
+            },
+            {
+              "heading": "6. Summary – Key Points",
+              "blocks": [
+                {
+                  "ol": [
+                    "Literature = written or spoken works expressing human ideas.",
+                    "Purposes: entertain, educate, express feelings, criticize, preserve, imagine.",
+                    "Importance: improves skills and understanding.",
+                    "Influences: culture, religion, history, society, politics, personal experiences.",
+                    "Forms: Prose, Verse, Drama.",
+                    "Genres: Fiction (imaginary) or Nonfiction (real)."
+                  ],
+                  "src": false
+                }
+              ]
+            },
+            {
+              "heading": "Remember!",
+              "blocks": [
+                {
+                  "p": "Literature helps us understand the world, express ourselves, and imagne a better life."
+                }
               ]
             }
           ],
@@ -137,130 +219,241 @@ window.STUDIFY_DATA = {
               "example": "The Odyssey or Beowulf, both examples named in the lecture."
             }
           ],
-          "lectureNumber": 1
+          "lectureNumber": 1,
+          "aids": [
+            {
+              "heading": "The purposes of literature",
+              "memoryTip": "There are 4 points in this list. First recall the number (4), then try to say all four purposes without looking."
+            },
+            {
+              "heading": "Literature and its two major forms",
+              "note": "The lecture states that first-year study will focus primarily on fiction.",
+              "comparison": {
+                "title": "Fiction vs. non-fiction",
+                "headers": [
+                  "Fiction",
+                  "Non-fiction"
+                ],
+                "rows": [
+                  [
+                    "Imaginary or invented events, people, or places",
+                    "Based on facts and real people or events"
+                  ],
+                  [
+                    "Examples: novels, short stories, plays",
+                    "Examples: biographies and political essays"
+                  ]
+                ]
+              }
+            },
+            {
+              "heading": "Prose, drama, and verse",
+              "note": "The source describes tragedy and comedy as the two major types of drama."
+            }
+          ],
+          "subtitle": "",
+          "verbatim": true
         },
         {
           "id": "lit-fiction",
           "title": "Elements of Fiction",
           "tag": "STORY ANALYSIS",
-          "source": "literature-courses-summery.pdf · pp. 3–4",
+          "source": "Supplied Lecture 2 infographic (image) – transcribed verbatim",
           "summary": "Identify the elements that construct a fictional story and understand how they work together.",
           "sections": [
             {
-              "heading": "Plot",
-              "body": "Plot is the structure or series of events that a story follows from beginning to end. It answers the question: what happens in the story, and in what order?",
-              "bullets": [
-                "Exposition: often the beginning; introduces the story, characters, and setting.",
-                "Rising action: events become increasingly intense or important, building tension.",
-                "Climax: the highest point of tension, when the conflict reaches its peak.",
-                "Falling action: follows the climax and leads toward the ending.",
-                "Resolution (denouement): the conclusion, where the action dies down. Some stories instead have an open ending or cliffhanger."
-              ],
-              "memoryTip": "Remember the order: E–R–C–F–R — Exposition, Rising action, Climax, Falling action, Resolution."
-            },
-            {
-              "heading": "Conflict",
-              "body": "Conflict is the problem or struggle that drives the story forward.",
-              "bullets": [
-                "External conflict: the character faces an outside problem, such as an enemy, survival, or difficult life conditions.",
-                "Internal conflict: an inner struggle within the mind, heart, or personality, such as guilt, fear, or doubt."
-              ],
-              "comparison": {
-                "title": "Internal vs. external conflict",
-                "headers": [
-                  "Internal conflict",
-                  "External conflict"
-                ],
-                "rows": [
-                  [
-                    "A struggle inside a character",
-                    "A struggle with an outside force"
+              "heading": "1. Characters",
+              "blocks": [
+                {
+                  "h": "Definition:"
+                },
+                {
+                  "p": "Characters are the people, animals, or imaginary beings who take part in a story."
+                },
+                {
+                  "h": "Types:"
+                },
+                {
+                  "ol": [
+                    "Main Character: the most important.",
+                    "Minor Character: smaller role.",
+                    "Protagonist: the hero.",
+                    "Antagonist: the opponent.",
+                    "Dynamic: changes.",
+                    "Static: stays the same."
                   ],
-                  [
-                    "Examples: guilt, fear, doubt",
-                    "Examples: an enemy or difficult life conditions"
-                  ]
-                ]
-              }
-            },
-            {
-              "heading": "Characters",
-              "body": "Characters are the individuals who participate in the action of a story. The source notes that they may be people, animals, or even animated objects.",
-              "bullets": [
-                "Protagonist: the main character around whom the narrative revolves and who is at the centre of the conflict.",
-                "Antagonist: whoever or whatever stands against the protagonist, directly or by stopping their progress or adding to the conflict."
+                  "src": false
+                }
               ]
             },
             {
-              "heading": "Setting and theme",
-              "body": "Setting is the time and place in which events happen. It may include the season, scenery, buildings, and weather; it contributes to the mood and understanding of themes.",
-              "bullets": [
-                "Theme: the central idea or important topic revealed by a text; a message the writer tries to convey or an issue they wish to discuss.",
-                "Major themes recur throughout a work or across several works. Minor themes are less important and appear briefly in some parts."
-              ]
-            },
-            {
-              "heading": "Point of view",
-              "body": "Point of view is the perspective from which the story is told: who is narrating it?",
-              "bullets": [
-                "First-person point of view: a character narrates their own story, typically using “I”. Readers follow events through that character’s eyes and know what they know.",
-                "Third-person point of view: a separate narrator refers to characters as “he”, “she”, or “they”. The narrator may be omniscient (all-knowing) or limited (focused on the protagonist and what they see or think)."
-              ],
-              "comparison": {
-                "title": "First person vs. third person",
-                "headers": [
-                  "First person",
-                  "Third person"
-                ],
-                "rows": [
-                  [
-                    "A character narrates their own story, usually using “I”",
-                    "A separate narrator refers to characters as “he”, “she”, or “they”"
+              "heading": "2. Setting",
+              "blocks": [
+                {
+                  "h": "Definition:"
+                },
+                {
+                  "p": "Setting refers to the time and place of the story."
+                },
+                {
+                  "h": "Components:"
+                },
+                {
+                  "ol": [
+                    "Time: past, present, or future.",
+                    "Place: village, city, forest..."
                   ],
-                  [
-                    "The reader follows what that character knows",
-                    "May be omniscient or limited"
-                  ]
-                ]
-              },
-              "memoryTip": "I = first person, you = second person, he/she/they = third person."
-            },
-            {
-              "heading": "Character types",
-              "body": "The supplied Elements of Fiction infographic also classifies characters in these ways:",
-              "bullets": [
-                "Main character: the most important character.",
-                "Minor character: has a smaller role.",
-                "Dynamic character: changes during the story.",
-                "Static character: stays the same."
-              ],
-              "comparison": {
-                "title": "Dynamic vs. static characters",
-                "headers": [
-                  "Dynamic",
-                  "Static"
-                ],
-                "rows": [
-                  [
-                    "Changes during the story",
-                    "Stays the same during the story"
-                  ]
-                ]
-              }
-            },
-            {
-              "heading": "Types of external conflict",
-              "body": "The infographic gives examples of external conflict according to what the character struggles against:",
-              "bullets": [
-                "Character vs. character.",
-                "Character vs. society.",
-                "Character vs. nature.",
-                "Character vs. technology."
+                  "src": false
+                }
               ]
             },
             {
-              "heading": "Second-person point of view",
-              "body": "The supplementary infographic identifies second-person narration as using “you”. The supplied lecture summary focuses on first-person and third-person narration."
+              "heading": "3. Conflict",
+              "blocks": [
+                {
+                  "h": "Definition:"
+                },
+                {
+                  "p": "Conflict is the main problem or struggle in a story."
+                },
+                {
+                  "h": "Types:"
+                },
+                {
+                  "ol": [
+                    "Internal Conflict: inside the character.",
+                    {
+                      "t": "External Conflict:",
+                      "sub": [
+                        "Character vs Character",
+                        "Character vs Society",
+                        "Character vs Nature",
+                        "Character vs Technology"
+                      ]
+                    }
+                  ],
+                  "src": false
+                }
+              ]
+            },
+            {
+              "heading": "4. Plot",
+              "blocks": [
+                {
+                  "h": "Definition:"
+                },
+                {
+                  "p": "Plot is the sequence of events in a story."
+                },
+                {
+                  "h": "The 5 Stages:"
+                },
+                {
+                  "ol": [
+                    "Exposition: introduction.",
+                    "Rising Action: problems grow.",
+                    "Climax: the turning point.",
+                    "Falling Action: the problem solves.",
+                    "Resolution: the ending."
+                  ],
+                  "src": false
+                }
+              ]
+            },
+            {
+              "heading": "5. Point of View",
+              "blocks": [
+                {
+                  "h": "Definition:"
+                },
+                {
+                  "p": "Point of view is the perspective from which a story is told."
+                },
+                {
+                  "h": "Types:"
+                },
+                {
+                  "ol": [
+                    "First Person: uses “I”.",
+                    "Second Person: uses “You”.",
+                    "Third Person: uses “He/She”. (Limited or Omniscient)"
+                  ],
+                  "src": false
+                }
+              ]
+            },
+            {
+              "heading": "6. Themes",
+              "blocks": [
+                {
+                  "h": "Definition:"
+                },
+                {
+                  "p": "Theme is the main idea or message of a story."
+                },
+                {
+                  "h": "Examples:"
+                },
+                {
+                  "p": "Love, Friendship, Courage, Justice, Hope, Education..."
+                }
+              ]
+            },
+            {
+              "heading": "Quick Reference",
+              "blocks": [
+                {
+                  "table": {
+                    "headers": [
+                      "Element",
+                      "Key Question"
+                    ],
+                    "rows": [
+                      [
+                        "Characters",
+                        "Who?"
+                      ],
+                      [
+                        "Setting",
+                        "When and where?"
+                      ],
+                      [
+                        "Conflict",
+                        "What is the problem?"
+                      ],
+                      [
+                        "Plot",
+                        "What happens?"
+                      ],
+                      [
+                        "Point of View",
+                        "Who tells the story?"
+                      ],
+                      [
+                        "Theme",
+                        "What is the message?"
+                      ]
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "heading": "Key Takeaways",
+              "blocks": [
+                {
+                  "ol": [
+                    "Literature is more than stories; it expresses ideas and feelings.",
+                    "The elements work together to build a complete story.",
+                    "Each element has a specific role: characters, setting, conflict, plot, point of view and theme.",
+                    "Understanding these elements helps you analyze any fiction text."
+                  ],
+                  "src": false
+                },
+                {
+                  "p": "Happy Studying!"
+                }
+              ]
             }
           ],
           "cheat": [
@@ -302,77 +495,231 @@ window.STUDIFY_DATA = {
               "example": "A character whose attitudes and behaviour do not change."
             }
           ],
-          "lectureNumber": 2
+          "lectureNumber": 2,
+          "aids": [
+            {
+              "heading": "Plot",
+              "memoryTip": "Remember the order: E–R–C–F–R — Exposition, Rising action, Climax, Falling action, Resolution."
+            },
+            {
+              "heading": "Conflict",
+              "comparison": {
+                "title": "Internal vs. external conflict",
+                "headers": [
+                  "Internal conflict",
+                  "External conflict"
+                ],
+                "rows": [
+                  [
+                    "A struggle inside a character",
+                    "A struggle with an outside force"
+                  ],
+                  [
+                    "Examples: guilt, fear, doubt",
+                    "Examples: an enemy or difficult life conditions"
+                  ]
+                ]
+              }
+            },
+            {
+              "heading": "Point of view",
+              "memoryTip": "I = first person, you = second person, he/she/they = third person.",
+              "comparison": {
+                "title": "First person vs. third person",
+                "headers": [
+                  "First person",
+                  "Third person"
+                ],
+                "rows": [
+                  [
+                    "A character narrates their own story, usually using “I”",
+                    "A separate narrator refers to characters as “he”, “she”, or “they”"
+                  ],
+                  [
+                    "The reader follows what that character knows",
+                    "May be omniscient or limited"
+                  ]
+                ]
+              }
+            },
+            {
+              "heading": "Character types",
+              "comparison": {
+                "title": "Dynamic vs. static characters",
+                "headers": [
+                  "Dynamic",
+                  "Static"
+                ],
+                "rows": [
+                  [
+                    "Changes during the story",
+                    "Stays the same during the story"
+                  ]
+                ]
+              }
+            }
+          ],
+          "subtitle": "The 6 Elements of a Fictional Story",
+          "verbatim": true
         },
         {
           "id": "lit-short-story",
           "lectureNumber": 3,
           "title": "The Short Story",
           "tag": "STORY ANALYSIS",
-          "source": "Supplied Lecture 3 infographic; Study of Literary Texts programme",
+          "source": "Supplied Lecture 3 infographic (image) – transcribed verbatim",
           "summary": "Understand the short story, recognize its characteristics and types, and apply the elements of fiction to a short narrative.",
           "sections": [
             {
-              "heading": "What is a short story?",
-              "body": "A short story is a brief fictional narrative with a limited number of characters and a focused plot.",
-              "bullets": [
-                "The supplied infographic gives “The Gift” by O. Henry as an example."
+              "heading": "1. What is a Short Story?",
+              "blocks": [
+                {
+                  "p": "A short story is a brief fictional narrative with a limited number of characters and a focused plot."
+                },
+                {
+                  "h": "Example:"
+                },
+                {
+                  "p": "“The Gift” by O. Henry."
+                }
               ]
             },
             {
-              "heading": "Characteristics of a short story",
-              "body": "The infographic highlights these common characteristics:",
-              "bullets": [
-                "Short length.",
-                "Few characters.",
-                "One central conflict.",
-                "Focused on one theme.",
-                "A surprising or satisfying ending."
+              "heading": "2. Characteristics",
+              "blocks": [
+                {
+                  "ol": [
+                    "Short length.",
+                    "Few characters.",
+                    "One central conflict.",
+                    "Focused on one theme.",
+                    "Surprising or satisfying ending."
+                  ],
+                  "src": false
+                },
+                {
+                  "p": "It’s short, but powerful!"
+                }
               ]
             },
             {
-              "heading": "Types of short stories",
-              "body": "The supplied infographic identifies five types:",
-              "bullets": [
-                "Fictional: imaginary events.",
-                "Realistic: everyday life.",
-                "Fantastic: supernatural or magical events.",
-                "Detective: mystery and crime.",
-                "Satirical: humorous and critical."
+              "heading": "3. Types of Short Stories",
+              "blocks": [
+                {
+                  "ol": [
+                    "Fictional: imaginary events.",
+                    "Realistic: everyday life.",
+                    "Fantastic: supernatural or magical.",
+                    "Detective: mystery and crime.",
+                    "Satirical: humorous and critical."
+                  ],
+                  "src": false
+                }
               ]
             },
             {
-              "heading": "Elements in a short story",
-              "body": "The same six elements studied in the previous lecture can be used to analyse a short story:",
-              "bullets": [
-                "Characters: the people or beings in the story.",
-                "Setting: the time and place.",
-                "Conflict: the main problem.",
-                "Plot: the sequence of events.",
-                "Point of view: who tells the story.",
-                "Theme: the main message."
+              "heading": "4. Elements in a Short Story",
+              "blocks": [
+                {
+                  "p": "(The same 6 elements we studied)"
+                },
+                {
+                  "ol": [
+                    "Characters: the people in the story.",
+                    "Setting: time and place.",
+                    "Conflict: the main problem.",
+                    "Plot: the sequence of events.",
+                    "Point of View: who tells the story.",
+                    "Theme: the main message."
+                  ],
+                  "src": false
+                },
+                {
+                  "p": "All elements work together!"
+                }
               ]
             },
             {
-              "heading": "The plot structure",
-              "body": "A short story may follow the five stages of plot:",
-              "bullets": [
-                "Exposition: introduces characters, setting, and background.",
-                "Rising action: develops the conflict.",
-                "Climax: the most exciting or intense point.",
-                "Falling action: begins to resolve the problem.",
-                "Resolution: the ending."
-              ],
-              "note": "The infographic illustrates this with a girl who finds a lost wallet and returns it; the story ends happily.",
-              "example": {
-                "title": "Example from the supplied infographic",
-                "text": "A girl finds a lost wallet and returns it. The story follows a problem and ends happily."
-              },
-              "memoryTip": "Remember the five stages in order: E–R–C–F–R — Exposition, Rising action, Climax, Falling action, Resolution."
+              "heading": "5. The Plot Structure",
+              "blocks": [
+                {
+                  "h": "The 5 Stages:"
+                },
+                {
+                  "ol": [
+                    "Exposition: introduce characters, setting and background.",
+                    "Rising Action: develop the conflict.",
+                    "Climax: the most exciting point.",
+                    "Falling Action: begin to solve the problem.",
+                    "Resolution: the ending."
+                  ],
+                  "src": false
+                },
+                {
+                  "h": "Example:"
+                },
+                {
+                  "p": "A girl finds a lost wallet, and returns it."
+                },
+                {
+                  "p": "→ The story ends happily."
+                }
+              ]
             },
             {
-              "heading": "Point of view and theme",
-              "body": "Point of view answers “Who tells the story?” The infographic identifies first person (“I”), second person (“you”), and third person (“he/she/they”). Theme is the main idea or message, with examples including love, courage, friendship, justice, and hope."
+              "heading": "6. Point of View",
+              "blocks": [
+                {
+                  "h": "Who tells the story?"
+                },
+                {
+                  "ol": [
+                    "First Person: “I” (the narrator).",
+                    "Second Person: “You” (the reader).",
+                    "Third Person: “He/She/They”."
+                  ],
+                  "src": false
+                },
+                {
+                  "h": "Example:"
+                },
+                {
+                  "p": "“She went to school.”"
+                }
+              ]
+            },
+            {
+              "heading": "7. Theme",
+              "blocks": [
+                {
+                  "p": "The main idea or message."
+                },
+                {
+                  "h": "Examples:"
+                },
+                {
+                  "p": "love, courage, friendship, justice, hope..."
+                }
+              ]
+            },
+            {
+              "heading": "Key Takeaways",
+              "blocks": [
+                {
+                  "ol": [
+                    "A short story is brief, focused and meaningful.",
+                    "It has 6 elements: characters, setting, conflict, plot, point of view and theme.",
+                    "Know the plot structure and types of short stories."
+                  ],
+                  "src": false
+                },
+                {
+                  "p": "Always look for the theme."
+                },
+                {
+                  "p": "Read carefully... and find the big idea!"
+                }
+              ]
             }
           ],
           "cheat": [
@@ -399,114 +746,218 @@ window.STUDIFY_DATA = {
               "definition": "A type of short story described in the infographic as humorous and critical.",
               "example": "A story that uses humour to criticize something."
             }
-          ]
+          ],
+          "aids": [
+            {
+              "heading": "The plot structure",
+              "memoryTip": "Remember the five stages in order: E–R–C–F–R — Exposition, Rising action, Climax, Falling action, Resolution.",
+              "example": {
+                "title": "Example from the supplied infographic",
+                "text": "A girl finds a lost wallet and returns it. The story follows a problem and ends happily."
+              },
+              "note": "The infographic illustrates this with a girl who finds a lost wallet and returns it; the story ends happily."
+            }
+          ],
+          "subtitle": "Reading, Analysing and Applying the Elements",
+          "verbatim": true
         },
         {
           "id": "lit-figures",
           "title": "Introduction to Figurative Language",
           "tag": "LANGUAGE",
-          "source": "literature-courses-summery.pdf · p. 5; supplied Lecture 4 infographic",
+          "source": "Supplied Lecture 4 infographic (image) – transcribed verbatim",
           "summary": "Interpret figurative language in context and distinguish the figures of speech introduced in the course.",
           "sections": [
             {
-              "heading": "What is figurative language?",
-              "body": "Figurative language uses expressive and imaginative language to create vivid pictures and emphasize an idea. It is non-literal: the words are not intended to be understood only in their direct, literal sense.",
-              "bullets": [
-                "The infographic gives “Her smile was sunshine” as an example of a figurative comparison."
+              "heading": "1. What is Figurative Language?",
+              "blocks": [
+                {
+                  "p": "Figurative Language is the use of expressive and imaginative language to create vivid pictures and emphasize an idea."
+                },
+                {
+                  "h": "Example:"
+                },
+                {
+                  "p": "“Her smile was sunshine.”"
+                },
+                {
+                  "p": "(Not a real sun, but a beautiful comparison!)"
+                }
               ]
             },
             {
-              "heading": "Literal and figurative language",
-              "body": "Literal language says exactly what it means. Figurative language (a figure of speech) uses a non-literal expression, such as comparison or exaggeration, to emphasize meaning, create a clearer image, beautify language, or create humour.",
-              "comparison": {
-                "title": "Literal vs. figurative language",
-                "headers": [
-                  "Literal language",
-                  "Figurative language"
-                ],
-                "rows": [
-                  [
-                    "Words mean exactly what they say",
-                    "Words are used in a non-literal way"
+              "heading": "2. Metaphor",
+              "blocks": [
+                {
+                  "h": "Definition:"
+                },
+                {
+                  "p": "A direct comparison without using “like” or “as”."
+                },
+                {
+                  "h": "Example:"
+                },
+                {
+                  "p": "“Time is a thief.”"
+                },
+                {
+                  "p": "→ Time is compared to a thief."
+                },
+                {
+                  "p": "No “like” No “as”"
+                }
+              ]
+            },
+            {
+              "heading": "3. Simile",
+              "blocks": [
+                {
+                  "h": "Definition:"
+                },
+                {
+                  "p": "A comparison using “like” or “as”."
+                },
+                {
+                  "h": "Example:"
+                },
+                {
+                  "p": "“She is as kind as an angel.”"
+                }
+              ]
+            },
+            {
+              "heading": "4. Personification",
+              "blocks": [
+                {
+                  "h": "Definition:"
+                },
+                {
+                  "p": "Giving human qualities to non-human things."
+                },
+                {
+                  "h": "Example:"
+                },
+                {
+                  "p": "“The wind whispered.”"
+                }
+              ]
+            },
+            {
+              "heading": "5. Oxymoron",
+              "blocks": [
+                {
+                  "h": "Definition:"
+                },
+                {
+                  "p": "A combination of contradictory terms."
+                },
+                {
+                  "h": "Example:"
+                },
+                {
+                  "p": "“Bitter sweet.”"
+                },
+                {
+                  "p": "→ Sweet and bitter together!"
+                }
+              ]
+            },
+            {
+              "heading": "6. Hyperbole",
+              "blocks": [
+                {
+                  "h": "Definition:"
+                },
+                {
+                  "p": "An extreme exaggeration for emphasis."
+                },
+                {
+                  "h": "Example:"
+                },
+                {
+                  "p": "“I’ve told you a million times!”"
+                },
+                {
+                  "p": "→ An exaggeration, not a real number."
+                },
+                {
+                  "p": "A million times!"
+                }
+              ]
+            },
+            {
+              "heading": "7. Understatement",
+              "blocks": [
+                {
+                  "h": "Definition:"
+                },
+                {
+                  "p": "A deliberate understatement for effect."
+                },
+                {
+                  "h": "Example:"
+                },
+                {
+                  "p": "“It’s just a little problem.”"
+                },
+                {
+                  "p": "→ It’s actually a big problem!"
+                },
+                {
+                  "p": "Just a little problem..."
+                }
+              ]
+            },
+            {
+              "heading": "8. Synecdoche",
+              "blocks": [
+                {
+                  "h": "Definition:"
+                },
+                {
+                  "p": "Using a part to represent the whole, or the whole to represent a part."
+                },
+                {
+                  "h": "Examples:"
+                },
+                {
+                  "ol": [
+                    "“All hands on deck!” (all people)",
+                    "“A hundred sails” (a ship)"
                   ],
-                  [
-                    "“The sun is hot.”",
-                    "“Her smile was sunshine.”"
-                  ]
-                ]
-              }
+                  "src": false
+                }
+              ]
             },
             {
-              "heading": "Metaphor and simile",
-              "body": "Both compare unlike things based on a shared quality, but they do so differently.",
-              "bullets": [
-                "Metaphor: a direct comparison without “like” or “as”. Example from the lecture: “This soldier is a true lion” — the comparison emphasizes courage.",
-                "Simile: a comparison using “like” or “as”. Example: “He is strong as an ox.”"
-              ],
-              "comparison": {
-                "title": "Metaphor vs. simile",
-                "headers": [
-                  "Metaphor",
-                  "Simile"
-                ],
-                "rows": [
-                  [
-                    "Direct comparison",
-                    "Comparison using “like” or “as”"
+              "heading": "Key Points to Remember",
+              "blocks": [
+                {
+                  "ol": [
+                    "Figurative language makes writing more vivid and expressive.",
+                    "Metaphor = direct comparison, Simile = comparison with like/as.",
+                    "Personification gives human qualities, Oxymoron joins opposites.",
+                    "Hyperbole exaggerates, Understatement minimizes, Synecdoche uses part/whole."
                   ],
-                  [
-                    "“Time is a thief.”",
-                    "“She is as kind as an angel.”"
-                  ]
-                ]
-              }
+                  "src": false
+                }
+              ]
             },
             {
-              "heading": "Personification",
-              "body": "A figure of speech in which an object, thing, or idea is given human attributes or behaves like a human. Example from the lecture: “The sun stared at us.”"
-            },
-            {
-              "heading": "Hyperbole and understatement",
-              "body": "Hyperbole deliberately exaggerates to emphasize meaning, add importance, or create a comic effect. Example: “I’m dying of thirst.” Understatement makes a situation seem less important than it really is; it may be ironic or soften a serious situation. The lecture gives “I think I did OK in the exam” after getting the best mark as an example.",
-              "comparison": {
-                "title": "Hyperbole vs. understatement",
-                "headers": [
-                  "Hyperbole",
-                  "Understatement"
-                ],
-                "rows": [
-                  [
-                    "Exaggerates to emphasize",
-                    "Makes something seem less important than it is"
+              "heading": "Quick Tips",
+              "blocks": [
+                {
+                  "ol": [
+                    "Look for clues in the context.",
+                    "Ask: Is it a comparison? an exaggeration?",
+                    "Remember the key words: like, as, very, no... times, part, whole."
                   ],
-                  [
-                    "“I’m dying of thirst.”",
-                    "“I think I did OK” after getting the best mark"
-                  ]
-                ]
-              }
-            },
-            {
-              "heading": "Oxymoron and synecdoche",
-              "body": "Oxymoron joins two words that usually contradict each other in the same phrase, creating a new effect or meaning. Example: “a silent scream.” Synecdoche uses a part of something to describe the whole. The lecture gives “young brains” to mean students, emphasizing intelligence.",
-              "example": {
-                "title": "Two different ways of using words",
-                "text": "“A silent scream” places contradictory words together (oxymoron). “All hands on deck!” uses a part (hands) to refer to people (synecdoche)."
-              }
-            },
-            {
-              "heading": "Examples from the supplementary infographic",
-              "body": "The additional infographic provides these examples:",
-              "bullets": [
-                "Metaphor: “Time is a thief.”",
-                "Simile: “She is as kind as an angel.”",
-                "Personification: “The wind whispered.”",
-                "Oxymoron: “Bitter sweet.”",
-                "Hyperbole: “I’ve told you a million times!”",
-                "Understatement: “It’s just a little problem” when the problem is actually big.",
-                "Synecdoche: “All hands on deck!” (hands refers to people); “A hundred sails” (sails refers to ships)."
-              ],
-              "note": "The original lecture PDF also discusses synecdoche using “young brains” to mean students. The programme lists metonymy/synecdoche, but the supplied lecture pages do not provide a full explanation of metonymy."
+                  "src": false
+                },
+                {
+                  "p": "Master these figures of speech, and you’ll easily understand literary texts!"
+                }
+              ]
             }
           ],
           "cheat": [
@@ -546,7 +997,82 @@ window.STUDIFY_DATA = {
               "example": "The speaker does not mean exactly one million times."
             }
           ],
-          "lectureNumber": 4
+          "lectureNumber": 4,
+          "aids": [
+            {
+              "heading": "Literal and figurative language",
+              "comparison": {
+                "title": "Literal vs. figurative language",
+                "headers": [
+                  "Literal language",
+                  "Figurative language"
+                ],
+                "rows": [
+                  [
+                    "Words mean exactly what they say",
+                    "Words are used in a non-literal way"
+                  ],
+                  [
+                    "“The sun is hot.”",
+                    "“Her smile was sunshine.”"
+                  ]
+                ]
+              }
+            },
+            {
+              "heading": "Metaphor and simile",
+              "comparison": {
+                "title": "Metaphor vs. simile",
+                "headers": [
+                  "Metaphor",
+                  "Simile"
+                ],
+                "rows": [
+                  [
+                    "Direct comparison",
+                    "Comparison using “like” or “as”"
+                  ],
+                  [
+                    "“Time is a thief.”",
+                    "“She is as kind as an angel.”"
+                  ]
+                ]
+              }
+            },
+            {
+              "heading": "Hyperbole and understatement",
+              "comparison": {
+                "title": "Hyperbole vs. understatement",
+                "headers": [
+                  "Hyperbole",
+                  "Understatement"
+                ],
+                "rows": [
+                  [
+                    "Exaggerates to emphasize",
+                    "Makes something seem less important than it is"
+                  ],
+                  [
+                    "“I’m dying of thirst.”",
+                    "“I think I did OK” after getting the best mark"
+                  ]
+                ]
+              }
+            },
+            {
+              "heading": "Oxymoron and synecdoche",
+              "example": {
+                "title": "Two different ways of using words",
+                "text": "“A silent scream” places contradictory words together (oxymoron). “All hands on deck!” uses a part (hands) to refer to people (synecdoche)."
+              }
+            },
+            {
+              "heading": "Examples from the supplementary infographic",
+              "note": "The original lecture PDF also discusses synecdoche using “young brains” to mean students. The programme lists metonymy/synecdoche, but the supplied lecture pages do not provide a full explanation of metonymy."
+            }
+          ],
+          "subtitle": "Interpreting Figures of Speech in Context",
+          "verbatim": true
         }
       ],
       "exercises": [
@@ -1033,34 +1559,27 @@ window.STUDIFY_DATA = {
           "summary": "An introduction to Research Methodology for L1 EFL students at the University of Oran 2.",
           "sections": [
             {
-              "heading": "Welcome to the course",
-              "body": "The supplied course introduction says this course introduces Research Methodology (TTU) to L1 EFL students at the University of Oran 2, in the Department of English."
-            },
-            {
-              "heading": "General objectives",
-              "body": "The objectives image lists the main aim as familiarizing students with distinct methods and techniques of academic work.",
-              "bullets": [
-                "Foster learners’ autonomy and engagement.",
-                "Equip students with methodological tools to conduct research.",
-                "Help learners develop critical-thinking skills."
+              "heading": "Généralités",
+              "blocks": [
+                {
+                  "p": "This course introduces the subject of Research Methodology (TTU) to L1 EFL students at the university of Oran 2 in the department of English."
+                }
               ]
             },
             {
-              "heading": "Required prerequisites",
-              "body": "The supplied prerequisites image lists:",
-              "bullets": [
-                "A definition of a “working method” or “learning technique”.",
-                "Basic notions such as research, report, summary, and analysis.",
-                "The ability to extract useful information from a document."
-              ]
-            },
-            {
-              "heading": "Course objectives",
-              "body": "The supplied e-learning screenshot lists the main aim as familiarising students with distinct methods and techniques of academic work. Its objectives are:",
-              "bullets": [
-                "To foster learners’ autonomy and engagement.",
-                "To equip students with methodological tools to conduct research.",
-                "To help learners hone critical-thinking skills."
+              "heading": "Objectifs généraux",
+              "blocks": [
+                {
+                  "p": "The main aim of the course is to familiarise students with distinct methods and techniques of academic work. The objectives include:"
+                },
+                {
+                  "ol": [
+                    "To foster learners’ autonomy and engagement.",
+                    "To equip the students with powerful methodological tools to conduct research.",
+                    "To help learners hone critical thinking skills."
+                  ],
+                  "src": false
+                }
               ]
             }
           ],
@@ -1076,7 +1595,10 @@ window.STUDIFY_DATA = {
               "example": "The objectives include developing autonomy, engagement, and critical-thinking skills."
             }
           ],
-          "lectureNumber": 1
+          "lectureNumber": 1,
+          "aids": [],
+          "subtitle": "",
+          "verbatim": true
         },
         {
           "id": "ttu-prerequisites",
@@ -1087,12 +1609,19 @@ window.STUDIFY_DATA = {
           "summary": "Review the prerequisite knowledge and techniques listed in the course e-learning materials.",
           "sections": [
             {
-              "heading": "Required prerequisites",
-              "body": "The supplied e-learning screenshot lists the following required prerequisites:",
-              "bullets": [
-                "Definition of “a working method” or “a learning technique”.",
-                "Basic notions such as research, report, summary, analysis, and others.",
-                "Extraction of useful information from a document."
+              "heading": "Pré-requis",
+              "blocks": [
+                {
+                  "p": "Required prerequisites:"
+                },
+                {
+                  "ol": [
+                    "Definition of “a working method” or “a learning technique”.",
+                    "Basic notions such as research, report, summary, analysis, and others.",
+                    "Extraction of useful information from a document."
+                  ],
+                  "src": false
+                }
               ]
             }
           ],
@@ -1107,7 +1636,10 @@ window.STUDIFY_DATA = {
               "definition": "The ability to identify and take useful information from a document.",
               "example": "Reading a document and selecting the information relevant to a task."
             }
-          ]
+          ],
+          "aids": [],
+          "subtitle": "",
+          "verbatim": true
         },
         {
           "id": "ttu-research",
@@ -1117,27 +1649,39 @@ window.STUDIFY_DATA = {
           "summary": "Definitions and meanings of research, including definitions attributed to scholars in the supplied lecture.",
           "sections": [
             {
-              "heading": "What is research?",
-              "body": "The lecture describes research as an activity that leads researchers to find new facts and ideas in any branch of knowledge. It is a scientific investigation of a particular concern or problem using scientific methods. It is also described as a movement from the known to the unknown and vice versa."
+              "heading": "I. What is Research?",
+              "blocks": [
+                {
+                  "p": "Research is an activity that leads researchers to find new facts and ideas in any branch of knowledge. It is a scientific investigation of a particular concern or problem using scientific methods. It is considered as a movement from the known to the unknown and vice versa."
+                }
+              ]
             },
             {
-              "heading": "Meaning of the word",
-              "body": "The lecture says the word research derives from the Middle French word “recherche”, meaning “to go about seeking”, “to search closely”, or “to search again”. In English, it came to include systematic and methodical inquiry, examination, and exploration to gain knowledge, insights, or understanding."
+              "heading": "II. Meaning of Research:",
+              "blocks": [
+                {
+                  "p": "The word research is derived from the Middle French word \"recherche\", which means \"to go about seeking\", \"to search closely\", or \"to search again\". The term was used in the context of looking for or investigating something thoroughly or exhaustively."
+                },
+                {
+                  "p": "Over time, the word 'research' occurs in English to include the systematic and methodical inquiry, examination, and exploration of a subject or topic to gain new knowledge, insights, or understanding."
+                }
+              ]
             },
             {
-              "heading": "General definition",
-              "body": "In common terms, research is an organized and systematic way of finding answers to questions. In an academic context, it may involve collecting and analyzing data, studying existing literature, conducting experiments, and reaching conclusions that contribute to knowledge."
-            },
-            {
-              "heading": "Definitions by scholars",
-              "body": "The lecture attributes definitions to several scholars:",
-              "bullets": [
-                "Creswell (2008): research is a systematic investigation to establish facts.",
-                "Kara (2012): research is an art of scientific investigation.",
-                "Francis Rummel: research is an endeavour to discover, develop, and verify knowledge.",
-                "Kothari (2004): research is an original contribution to existing knowledge and its development.",
-                "John W. Best: research is a formal, systematic, intensive process using scientific methods of analysis.",
-                "Rusk: research is a point of view or attitude of inquiry that asks questions and follows a definite procedure."
+              "heading": "III. Definition of Research:",
+              "blocks": [
+                {
+                  "p": "In common sense, research is an organized and systematic way of finding answers to questions. In a wide and academic context, it is a process that involves collecting and analyzing data, studying existing literature, conducting experiments, and reaching conclusions to contribute to the body of knowledge in a particular domain."
+                },
+                {
+                  "p": "Research has been interpreted and defined by various scholars:"
+                },
+                {
+                  "p": "According to Creswell (2008), research is a systematic investigation to establish the facts. Kara, H. (2012) declares \"research is an art of scientific investigation\". For Francis Rummel, “Research is an endeavour to discover, develop and verify knowledge. It is an intellectual process that has developed over hundreds of years, ever changing in purpose and form, and always searching for truth”. Kothari (2004) defines that \"research is an original contribution to the existing stock of knowledge making for its development. The systematic approach concerning generalisations and formulation of a theory is also research\". Thus, research is an organized and objective attempt to study a problem for the purpose of gaining new knowledge."
+                },
+                {
+                  "p": "John W. Best thinks, “Research is considered to be the more formal, systematic, intensive process of carrying on the scientific methods of analysis. It involves a more systematic structure of investigation, usually resulting in some sort of formal record of procedures and a report of results or conclusions”. Robinson says, “Research is the manipulation of things concepts or symbols for the purpose of generalizing to extend, correct or verify knowledge, whether that knowledge aids in the practice of an art”. In the view of Rusk, “Research is a point of view, an attitude of inquiry or a frame of mind. It asks questions which have hitherto not been asked, and it seeks to answer them by following a fairly definite procedure\"."
+                }
               ]
             }
           ],
@@ -1156,7 +1700,10 @@ window.STUDIFY_DATA = {
               "example": "The lecture describes collecting and analyzing data, reviewing literature, and conducting experiments as possible parts of research."
             }
           ],
-          "lectureNumber": 3
+          "lectureNumber": 3,
+          "aids": [],
+          "subtitle": "",
+          "verbatim": true
         },
         {
           "id": "ttu-academic",
@@ -1166,20 +1713,32 @@ window.STUDIFY_DATA = {
           "summary": "Understand the purposes and settings of scientific and academic research.",
           "sections": [
             {
-              "heading": "Scientific research",
-              "body": "The lecture defines scientific research as a set of systematic procedures followed to identify aspects of a scientific topic or problem, with the ultimate goal of solving that problem. It aims to broaden human knowledge, explain phenomena, develop fields, and help solve existing or future problems."
+              "heading": "I. Scientific Research:",
+              "blocks": [
+                {
+                  "p": "A scientific research is viewed as: “a set of systematic procedures followed by a researcher or a student, in order to identify all aspects related to a scientific topic or problem, and the ultimate goal is to solve that problem”."
+                },
+                {
+                  "p": "The growth of society is the priority of scientific research. The major aim is to offer creative solutions that others have not touched on to address issues that arise in the lives of persons. High bridges, highways, airports, and hospitals are the product of constructive scientific research. It allows individuals to recognize problems, invent solutions, and come up with new ideas in every aspect of life."
+                },
+                {
+                  "p": "Scientific research uses a wide variety of scientific models, theories, and data collections to find explanations for why certain phenomena occur in the real world. Whether through experiments, case studies, or a focus group, scientific research can be executed in many diverse ways. The purpose of scientific research is to broaden human knowledge. It is significant because it helps researchers understand how things work. In addition, it further develops various domains, such as medicine, biology, chemistry, psychology, etc. What is more, it helps solve existing issues and new ones that might occur in the future. Thanks to scientific research, some observations and theories can be transformed into practical learning and established facts."
+                }
+              ]
             },
             {
-              "heading": "Why scientific research matters",
-              "body": "The lecture says research helps people recognize problems, invent solutions, and develop ideas. It mentions high bridges, highways, airports, and hospitals as products of constructive scientific research. Research may use experiments, case studies, or focus groups."
-            },
-            {
-              "heading": "Academic research",
-              "body": "Academic research is a systematic investigation conducted by scholars or researchers to advance knowledge in a particular field. It uses established methods to collect and analyze data and is typically subject to peer review to help ensure validity and reliability."
-            },
-            {
-              "heading": "Communicating academic research",
-              "body": "The lecture says results are communicated through scholarly publications such as academic journals, books, and conference proceedings. It also highlights critical thinking, analytical skills, and developing a solid grasp of a studied domain."
+              "heading": "II. Academic Research:",
+              "blocks": [
+                {
+                  "p": "The purpose of university is to discover new knowledge and insights about something. Academic research is often conducted within universities, research institutions, or other academic settings, and it may be funded by government agencies, private foundations, or other organizations that support research and scholarship."
+                },
+                {
+                  "p": "Academic research is a systematic investigation conducted by scholars or researchers in order to advance knowledge and understanding in a particular field or subject area. This type of research involves the use of established methods and techniques to collect and analyze data, and it is typically subject to a rigorous process of peer review to ensure its validity and reliability. It is often driven by a desire to answer specific research questions or to test hypotheses, and it may involve the use of various research methods like surveys, experiments, and observational studies. The results of academic research are communicated through scholarly publications, e.g. academic journals, books, or conference proceedings, and they are intended to contribute to the broader body of knowledge in a specific area."
+                },
+                {
+                  "p": "Being a catch-all term, academic research can be conducted at, or under the auspices of, an academic institution (typically a University). As far as the research itself, it is not necessarily distinct from research done in other milieux. It is what trains students to foster critical thinking and analytical skills. This process also enables them to gain a solid grasp of the studied domain; it is the systematic investigation into a problem or situation, where the intention is to identify facts and/or opinions that will assist in solving the problem or dealing with the situation."
+                }
+              ]
             }
           ],
           "cheat": [
@@ -1197,7 +1756,10 @@ window.STUDIFY_DATA = {
               "example": "Its results may be communicated through academic journals, books, or conference proceedings."
             }
           ],
-          "lectureNumber": 4
+          "lectureNumber": 4,
+          "aids": [],
+          "subtitle": "",
+          "verbatim": true
         },
         {
           "id": "ttu-aims",
@@ -1207,31 +1769,52 @@ window.STUDIFY_DATA = {
           "summary": "Understand why research is conducted and the qualities of well-organized research.",
           "sections": [
             {
-              "heading": "Aims of research",
-              "body": "The lecture says research helps study, understand, and solve problems through systematic and scientific inquiry. It lists several objectives:",
-              "bullets": [
-                "Understand an issue by comprehending, analyzing, and exploring it.",
-                "Identify cause-and-effect relationships between variables.",
-                "Create new ideas, concepts, and theories.",
-                "Enhance quality through systematic, detailed, and critical investigation."
+              "heading": "I. Aims of Research:",
+              "blocks": [
+                {
+                  "p": "Research plays a very vital role in studying, understanding and solving a problem. It is a process of obtaining solutions through systematic and scientific inquiries. The purpose of research is to find out the hidden facts about a given phenomenon. The objectives of a research study may be:"
+                },
+                {
+                  "ol": [
+                    "To understand an issue: The first and foremost objective of any study is to comprehend, analyze and explore a concern.",
+                    "To identify the cause and effect relationship: It is very important for a researcher to study the cause and effect relationship between variables involved in a study.",
+                    "To create new ideas: One of the functions of a research is to add new knowledge to the state of the art. Research invokes the innovation of new concepts, theories, and ideas.",
+                    "To enhance the quality: This can be achieved by a systematic, detailed, and critical investigation, i.e. research."
+                  ],
+                  "src": false
+                }
               ]
             },
             {
-              "heading": "Characteristics of research",
-              "body": "The lecture lists these characteristics of well-organized research:",
-              "bullets": [
-                "Systematic: follows well-defined, linked, orderly steps.",
-                "Logical: guided by logical reasoning, including inductive and deductive methods.",
-                "Empirical: based on data gathered through observation or experience.",
-                "Objective: impartial and faithful to facts, without personal bias.",
-                "Directed towards solving a problem: examines an issue and seeks possible solutions.",
-                "Valid: uses appropriate instruments and conditions to produce acceptable data.",
-                "Reliable: produces consistent and stable results."
+              "heading": "II. Characteristics of Research:",
+              "blocks": [
+                {
+                  "p": "A well-organised research must possess certain features, which are as follows:"
+                },
+                {
+                  "ol": [
+                    "Systematic: It means well-defined steps. Each step should be linked with another, so that, the whole research work can be structured (it follows orderly and sequential procedure).",
+                    "Logical: This implies that a research is guided by the rules of logical reasoning and includes both inductive and deductive methods; it is based on valid procedures and principles.",
+                    "Empirical: A research is an empirical process and involves data gathering. The results are based on observed experience or empirical evidence. It accepts only what is verified by direct experience or observation by a researcher.",
+                    "Objective: In its purest sense, objectivity means knowing reality. It can be understood as faithfulness to facts. It signifies being objective or impartial and not being influenced by personal experiences, value judgements, or preconceived notions. It is free from any bias (unfair tendency to prefer one thing, person, or group of people over another).",
+                    "Directed towards the solution of the problem: Research identifies the problems (issues) and examines each aspect of an area of concern. It is an in-depth investigation that tries to find out possible solutions. Thus, it is always seeks a solution to specific queries.",
+                    "Valid: Validity in research is vital in carrying out an accurate study with the appropriate instruments and conditions to yield acceptable and reliable data.",
+                    "Reliable: Reliability concerns how consistent and stable the research results are; it is the degree of consistency of a measure, as it shows how trustworthy is the information."
+                  ],
+                  "src": false
+                }
               ]
             },
             {
-              "heading": "Bad and good research",
-              "body": "The lecture contrasts bad research, which may be fraudulent, biased, subjective, plagiarized, or based on misrepresented data, with good research, which is evidence-based, systematic, objective, valid, reliable, accurate, clear, and purposeful."
+              "heading": "III. Basic Distinction between Bad and Good Research:",
+              "blocks": [
+                {
+                  "p": "On the one hand, bad research is often fraudulent and based on personal opinion. It is biased and subjective. It can result in a plagiarised work, misrepresented and misled data, misguided decisions, and can be time-wasting. A bad research ends up with lack of resources and erroneous conclusions because it fails to answer the research question(s)."
+                },
+                {
+                  "p": "On the other hand, good research is based on data and evidence. It is systematic and objective. It follows a systematic approach to capture valid, reliable, and accurate information. A good research is clear, purposeful, detailed, timeliness, and aims to improve the quality of the studied phenomenon (it starts with a broad inquiry and finishes with useful recommendations)."
+                }
+              ]
             }
           ],
           "cheat": [
@@ -1255,7 +1838,10 @@ window.STUDIFY_DATA = {
               "example": "A reliable measure produces consistent results."
             }
           ],
-          "lectureNumber": 5
+          "lectureNumber": 5,
+          "aids": [],
+          "subtitle": "",
+          "verbatim": true
         },
         {
           "id": "ttu-types",
@@ -1265,24 +1851,30 @@ window.STUDIFY_DATA = {
           "summary": "Distinguish descriptive, analytical, applied, fundamental, quantitative, qualitative, and empirical research.",
           "sections": [
             {
-              "heading": "Research as a process",
-              "body": "The lecture describes research as a planned process of gathering, analyzing, and interpreting data to reach a dependable solution to a problem. It is systematic and replicable, identifies and defines problems within boundaries, and communicates findings."
-            },
-            {
-              "heading": "Descriptive and analytical research",
-              "body": "Descriptive research describes features of a population, situation, phenomenon, or subject. It focuses more on “what” than “why”. Analytical research examines components and relationships to understand and explain complex phenomena, critically analyzing data and information to draw conclusions."
-            },
-            {
-              "heading": "Applied and fundamental research",
-              "body": "Applied research is action- or solution-oriented and aims to obtain an immediate, specific, practical solution to a problem. Fundamental research, also called pure or basic research, develops theories and general principles and may use empirical data to evaluate or expand a theory; it may not solve immediate problems."
-            },
-            {
-              "heading": "Quantitative and qualitative research",
-              "body": "Quantitative research collects and analyzes numerical data to describe, predict, or control variables, often using statistical techniques. Qualitative research collects and analyzes non-numerical data to understand concepts, opinions, or experiences and gain in-depth insights."
-            },
-            {
-              "heading": "Empirical research",
-              "body": "Empirical research is an evidence-based approach using observation and experimentation to examine a theory or test a hypothesis. The collected information supports conclusions and theories about a phenomenon."
+              "heading": "Types of Research",
+              "blocks": [
+                {
+                  "p": "Research is simply the process of arriving as dependable solution to a problem through the planned gathering, analysis and interpretation of data. It is the most important and effective process for advancing knowledge and promoting progress."
+                },
+                {
+                  "p": "Research is a systematic and a replicable process, which identifies and defines problems, within specified boundaries. It employs a well-designed method to gather the data and analyses the findings. It disseminates the results to contribute to generalizeable knowledge."
+                },
+                {
+                  "p": "Research can be classified into several types, some of them are as follows:"
+                },
+                {
+                  "ol": [
+                    "1- Descriptive research: is a research method describing the features of the population, situation, a phenomenon, or a subject under investigation. It focuses more on the “what” of the research subject than the “why”.",
+                    "2- Analytical research: is a systematic and organized investigation or study that seeks to understand and explain complex phenomena by examining their components and relationships. It involves critically analyzing data, facts, or information to draw meaningful conclusions and gain insights. This often includes the use various techniques such as statistical analysis to uncover underlying principles and make decisions.",
+                    "3- Applied research: is action oriented or solution oriented. The main goal of an applied research is to obtain an immediate, specific and practical solution of a problem; it aims to solve a specific issue or provide innovative remedies to concerns affecting an individual, group or society. It is often referred to as a scientific method of inquiry because it involves the practical application of scientific methods to day-to-day problems.",
+                    "4- Fundamental research: also known as pure or basic research, it is concerned with formulation of theory and generalizations of principles. To evaluate and expand a formulated theory it may use empirical data. Basic research involves systematic and scientific techniques; it may not suggest the solutions of immediate problems, it rather draws long term conclusions.",
+                    "5- Quantitative research: is a research strategy that involves analyzing and collecting numerical data to describe, predict, or control variables. It’s used in distinct fields, including the natural and social sciences. Quantitative data analysis employs statistical techniques for processing and interpreting information.",
+                    "6- Qualitative research: is the opposite of quantitative research, it entails collecting and analyzing non-numerical data to understand concepts, opinions, or experiences. It can be used to amass in-depth insights into a problem or generate new ideas.",
+                    "7- Empirical research: is an evidence-based approach that is based on observation and experimentation. It is used to prove any theory or test a given hypothesis. The collected information develops the conclusions and theories about a phenomenon."
+                  ],
+                  "src": true
+                }
+              ]
             }
           ],
           "cheat": [
@@ -1306,7 +1898,10 @@ window.STUDIFY_DATA = {
               "example": "Numerical data may be used to describe, predict, or control variables."
             }
           ],
-          "lectureNumber": 6
+          "lectureNumber": 6,
+          "aids": [],
+          "subtitle": "",
+          "verbatim": true
         },
         {
           "id": "ttu-sources",
@@ -1316,31 +1911,51 @@ window.STUDIFY_DATA = {
           "summary": "Distinguish primary and secondary sources and recognize examples of each.",
           "sections": [
             {
-              "heading": "Data collection",
-              "body": "The lecture defines data collection as the process of gathering information about a specific subject. To answer a research problem, a researcher gathers evidence or facts from different sources."
-            },
-            {
-              "heading": "Primary sources",
-              "body": "Primary sources are authentic, first-hand accounts of a topic under investigation. The data are generated directly from original material.",
-              "bullets": [
-                "Records of a government, business, or organization.",
-                "Birth certificates and trial transcripts.",
-                "Letters, diaries, and memoirs.",
-                "Surveys, questionnaires, interviews, and speeches.",
-                "Audio or video recordings, maps, and photos.",
-                "Creative artworks."
-              ]
-            },
-            {
-              "heading": "Secondary sources",
-              "body": "Secondary sources are created, second-hand information that comment on a particular topic. They often describe, analyze, explain, synthesize, evaluate, or interpret primary sources.",
-              "bullets": [
-                "Commentaries and criticisms.",
-                "Textbooks.",
-                "Political commentary.",
-                "Dictionaries and encyclopedias.",
-                "Magazine and newspaper articles.",
-                "Biographies."
+              "heading": "I. Sources of Data Collection:",
+              "blocks": [
+                {
+                  "p": "Data collection is the process of collecting information about a specific subject. In order to find answers to the research problem, the researcher gathers evidence (facts) from various sources. The latter vary depending on the field of study and can be classified into two categories:"
+                },
+                {
+                  "ol": [
+                    "1- Primary Sources: are authentic, first-hand accounts of a topic under investigation; the data are generated directly from an original material, they provide participants with foundation knowledge needed to study the past."
+                  ],
+                  "src": true
+                },
+                {
+                  "p": "Examples of primary sources include:"
+                },
+                {
+                  "ol": [
+                    "Records of a government, business, or organization;",
+                    "Birth certificate, trial transcript;",
+                    "Letters, diaries, memoirs;",
+                    "Surveys, questionnaires, interviews, speeches;",
+                    "Audio or video recordings, maps, photos;",
+                    "Creative art works."
+                  ],
+                  "src": false
+                },
+                {
+                  "ol": [
+                    "2- Secondary Sources: are created (second-hand) information that can be defined as commentaries on a particular topic. Secondary sources often attempt to describe, analyse, explain, synthesise, evaluate, and interpret primary sources."
+                  ],
+                  "src": true
+                },
+                {
+                  "p": "Examples of secondary sources involve:"
+                },
+                {
+                  "ol": [
+                    "Commentaries, criticisms;",
+                    "Textbooks;",
+                    "Political commentary;",
+                    "Dictionaries, Encyclopedias;",
+                    "Magazine and newspaper articles;",
+                    "Biographies."
+                  ],
+                  "src": false
+                }
               ]
             }
           ],
@@ -1363,7 +1978,10 @@ window.STUDIFY_DATA = {
               "example": "A textbook, commentary, or encyclopedia."
             }
           ],
-          "lectureNumber": 8
+          "lectureNumber": 8,
+          "aids": [],
+          "subtitle": "",
+          "verbatim": true
         }
       ],
       "exercises": [
