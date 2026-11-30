@@ -1137,49 +1137,271 @@ window.STUDIFY_DATA = {
       "lessons": [
         {
           "id": "civ-intro",
-          "title": "Introduction and the Celts",
-          "tag": "EARLY BRITAIN",
-          "source": "CIV L1 s1 lessons · handwritten notes, pp. 1–2",
-          "summary": "Language families, the British Isles, and key information about Celtic peoples.",
+          "title": "Civilization Generally",
+          "tag": "INTRODUCTION",
+          "source": "CIV L1 s1 lessons · handwritten notes, p. 1",
+          "summary": "How the module is assessed, language families, the UK vs. Great Britain vs. Ireland, the UK leaving the EU, and the decline of the UK in power.",
           "sections": [
             {
+              "heading": "How the module is assessed",
+              "body": "In all modules, the test is out of 40 (it includes participation) and the exam is out of 60.",
+              "bullets": [
+                "In Civilization, the exam will be an essay.",
+                "It will include deductions for grammar mistakes.",
+                "It will include deductions for spelling mistakes."
+              ],
+              "memoryTip": "40 + 60 = 100. Test 40 (with participation), exam 60. And in the essay, watch your grammar and spelling!"
+            },
+            {
               "heading": "Language families",
-              "body": "Language families are groups of languages related through a common ancestry and sharing similarities.",
+              "body": "Language families are groups of languages that are related to each other by common ancestry and share similar:",
               "bullets": [
                 "Structural features",
                 "Phonetic features",
-                "Lexical features",
-                "Grammar, vocabulary, and sound systems are ways of identifying similarities."
+                "Lexical features"
               ],
-              "note": "The Indo-European family is an example, divided into Anglo-Saxon and Latin branches."
+              "note": "They are typically classified based on similarities in grammar, vocabulary and sound systems."
             },
             {
-              "heading": "The British Isles and the UK",
-              "body": "Ireland, Great Britain, and the United Kingdom are distinguished as follows:",
+              "heading": "Example: the Indo-European family",
+              "body": "The Indo-European family is divided into two sub-families:",
+              "comparison": {
+                "title": "The two sub-families",
+                "headers": [
+                  "Anglo-Saxon",
+                  "Latin (also known as Romance)"
+                ],
+                "rows": [
+                  [
+                    "English",
+                    "French"
+                  ],
+                  [
+                    "German",
+                    "Spanish"
+                  ],
+                  [
+                    "Russian",
+                    "Italian"
+                  ],
+                  [
+                    "Dutch",
+                    "—"
+                  ]
+                ]
+              },
+              "memoryTip": "Latin = Romance: French, Spanish, Italian."
+            },
+            {
+              "heading": "The difference between the UK, England and Great Britain",
+              "body": "To sum it up, the difference is geographical. Firstly, there are two main islands:",
               "bullets": [
-                "Ireland: the island containing the Republic of Ireland and Northern Ireland.",
-                "Great Britain: the larger island containing England, Scotland, and Wales.",
-                "United Kingdom: Great Britain plus Northern Ireland.",
-                "The Republic of Ireland is a separate country and is not part of the UK."
+                "Ireland (the smaller island) consists of two countries: Northern Ireland and the Republic of Ireland.",
+                "Great Britain (the larger island) consists of three countries: England, Scotland and Wales.",
+                "The UK (United Kingdom of Great Britain) includes all the countries of Great Britain and the country of Northern Ireland."
+              ],
+              "comparison": {
+                "title": "Countries and capitals",
+                "headers": [
+                  "Country",
+                  "Island",
+                  "Capital"
+                ],
+                "rows": [
+                  [
+                    "Northern Ireland",
+                    "Ireland",
+                    "Belfast"
+                  ],
+                  [
+                    "Republic of Ireland",
+                    "Ireland",
+                    "Dublin"
+                  ],
+                  [
+                    "England",
+                    "Great Britain",
+                    "London"
+                  ],
+                  [
+                    "Scotland",
+                    "Great Britain",
+                    "Edinburgh"
+                  ],
+                  [
+                    "Wales",
+                    "Great Britain",
+                    "Cardiff"
+                  ]
+                ]
+              }
+            },
+            {
+              "heading": "Recap",
+              "body": "Remember the three equations:",
+              "bullets": [
+                "Ireland = Northern Ireland + the Republic of Ireland.",
+                "Great Britain = England + Scotland + Wales.",
+                "UK = Great Britain + Northern Ireland."
+              ],
+              "note": "The Republic of Ireland is a separate country from the others and is part of the European Union, unlike the UK.",
+              "memoryTip": "Add Northern Ireland to Great Britain and you get the UK."
+            },
+            {
+              "heading": "The UK leaves the EU",
+              "body": "The UK left the EU on 23 June 2016."
+            },
+            {
+              "heading": "The decline of the UK in power",
+              "body": "It is well known that the UK was the master of the sea, thanks to its navy, which was the best in the world, until WW2 broke out. WW2 ended with the power shifting from the UK and France’s grip to:",
+              "bullets": [
+                "The USA",
+                "The Soviet Union"
               ]
             },
             {
-              "heading": "The Celts",
-              "body": "The Celts were people who came to Britain from Central Europe around 2000–430 BC. Physical and psychological characteristics are recorded, and three groups are identified:",
+              "heading": "The Blitz (1940–1941)",
+              "body": "The reason behind the power shift is the bombing of London, which took place in the period 1940–1941 (11 May) for more than 8 months. It was a German campaign against the UK and was called the Blitz."
+            },
+            {
+              "heading": "The Marshall Plan (1948)",
+              "body": "The other major event is the American Marshall Plan, 1948. The plan was a sponsored program to rehabilitate the economies of 17 western and southern European countries in exchange for their gold and their loyalty.",
+              "memoryTip": "Two reasons for the UK’s decline: the Blitz (Germany bombs London) and the Marshall Plan (America’s deal, 1948)."
+            }
+          ],
+          "cheat": [
+            "Test = 40 (includes participation); exam = 60. The Civilization exam is an essay with deductions for grammar and spelling mistakes.",
+            "A language family = languages related by common ancestry that share structural, phonetic and lexical features.",
+            "Indo-European: Anglo-Saxon (English, German, Russian, Dutch) and Latin/Romance (French, Spanish, Italian).",
+            "Ireland = Northern Ireland (Belfast) + Republic of Ireland (Dublin).",
+            "Great Britain = England (London) + Scotland (Edinburgh) + Wales (Cardiff).",
+            "UK = Great Britain + Northern Ireland. The Republic of Ireland is separate and in the EU.",
+            "The UK left the EU on 23 June 2016.",
+            "UK decline: the Blitz (1940–1941, more than 8 months) and the Marshall Plan (1948)."
+          ],
+          "practice": [
+            {
+              "term": "Language family",
+              "definition": "A group of languages that are related to each other by common ancestry and share similar structural, phonetic and lexical features.",
+              "example": "The Indo-European family, divided into the Anglo-Saxon and Latin (Romance) sub-families."
+            },
+            {
+              "term": "Great Britain",
+              "definition": "The larger island, consisting of England, Scotland and Wales.",
+              "example": "Its capitals are London (England), Edinburgh (Scotland) and Cardiff (Wales)."
+            },
+            {
+              "term": "The Blitz",
+              "definition": "A German bombing campaign against the UK, which bombed London in 1940–1941 for more than 8 months.",
+              "example": "It was one of the reasons behind the UK’s shift from world power."
+            },
+            {
+              "term": "The Marshall Plan",
+              "definition": "A 1948 American-sponsored program to rehabilitate the economies of 17 western and southern European countries in exchange for their gold and their loyalty.",
+              "example": "It was the other major event behind the power shift from the UK to the USA."
+            }
+          ],
+          "lectureNumber": 1
+        },
+        {
+          "id": "civ-celts",
+          "title": "The Celts",
+          "tag": "IRON AGE",
+          "source": "CIV L1 s1 lessons · handwritten notes, p. 2",
+          "summary": "Who the Celts were, why they invaded, their tribes, and their achievements: religious, social, cultural, political and economic.",
+          "sections": [
+            {
+              "heading": "The main components of a research",
+              "body": "Any piece of research answers these questions:",
               "bullets": [
-                "The Picts: living in northern Britain and later conquered by the Romans.",
-                "The Britons: indigenous Celtic groups that inhabited Great Britain.",
-                "The Gaels: associated with Scotland, Ireland, and the Isle of Man."
+                "Who? / What?",
+                "When?",
+                "Where?",
+                "Why?",
+                "Their aim"
               ]
             },
             {
-              "heading": "Celtic achievements and society",
-              "body": "Celtic achievements are grouped into several aspects:",
+              "heading": "The Iron Age",
+              "body": "The term Iron Age is written with half capital letters.",
+              "memoryTip": "Capital I, capital A: Iron Age."
+            },
+            {
+              "heading": "Who were the Celts?",
+              "body": "The Celts occupied Britain from 700 BC to 43 AD. They came from Central Europe and Southern Russia, and had certain characteristics:",
               "bullets": [
-                "Religious: Druids are high-ranking members of Celtic religious and political society, associated with sacrifice and organizing festivals.",
-                "Political: a council consisting of the chief and elders, alongside common people.",
-                "Economic: trade networks, metalworking, craftsmanship, and iron tools.",
-                "Social and cultural: agriculture, defensive structures, oral tradition, storytelling, and a shared language."
+                "Physical: red hair, pale skin, blue eyes.",
+                "Psychological: barbaric, warlike (warriors), brave."
+              ]
+            },
+            {
+              "heading": "Main reasons for invading England",
+              "body": "The Celts had three main reasons for invading England:",
+              "bullets": [
+                "Mild climate",
+                "Fertile land",
+                "Transportation"
+              ]
+            },
+            {
+              "heading": "The Celtic tribes",
+              "body": "There exist 3 main tribes, according to the professor:",
+              "bullets": [
+                "The Gauls: lived in modern-day France and were also conquered by the Romans.",
+                "The Britons: the indigenous Celtic group that inhabited Great Britain.",
+                "The Gaelic: an ethnolinguistic group native to Scotland, Ireland and the Isle of Man."
+              ],
+              "memoryTip": "G-B-G: Gauls (France), Britons (Great Britain), Gaelic (Scotland, Ireland, Isle of Man)."
+            },
+            {
+              "heading": "Vital aspects of a nation’s achievements",
+              "body": "A nation’s achievements are studied through five vital aspects:",
+              "bullets": [
+                "Religious",
+                "Social",
+                "Economic",
+                "Political",
+                "Cultural"
+              ],
+              "memoryTip": "R-S-E-P-C: Religious, Social, Economic, Political, Cultural."
+            },
+            {
+              "heading": "Achievements: religious",
+              "body": "The Celts were pagans."
+            },
+            {
+              "heading": "Achievements: social",
+              "body": "The Celts’ social achievements were:",
+              "bullets": [
+                "Development of agriculture.",
+                "Constructing hillforts and other defensive structures.",
+                "Establishment of intricate social structures.",
+                "Developing a rich oral tradition and storytelling culture."
+              ]
+            },
+            {
+              "heading": "Achievements: cultural",
+              "body": "The Celts’ cultural characteristics were:",
+              "bullets": [
+                "They valued courage and were brave.",
+                "They didn’t have one common language."
+              ]
+            },
+            {
+              "heading": "The Druids",
+              "body": "Druids were high-ranking members of the Celtic religious and political societies and were famous for:",
+              "bullets": [
+                "Sacrifice tradition.",
+                "Organizing weddings (which were feasts)."
+              ]
+            },
+            {
+              "heading": "Achievements: political",
+              "body": "The Celts did not have a hierarchical system but had a tribal one, which consisted of:",
+              "bullets": [
+                "The chief",
+                "The council (consisted of elders)",
+                "Common people"
               ],
               "diagram": {
                 "title": "Celtic tribal political structure",
@@ -1188,138 +1410,336 @@ window.STUDIFY_DATA = {
                   "Council (elders)",
                   "Common People"
                 ],
-                "explain": "The Celts had a tribal system of government. The chief stands at the top, the council made up of elders sits in the middle, and the common people form the base. It was a tribal system rather than a formal hierarchy, so the pyramid simply shows how the three groups were arranged."
-              }
-            }
-          ],
-          "cheat": [
-            "A language family groups languages with common ancestry and shared features.",
-            "Great Britain = England + Scotland + Wales.",
-            "UK = Great Britain + Northern Ireland.",
-            "Republic of Ireland is separate from the UK.",
-            "Picts, Britons, and Gaels are identified as Celtic groups.",
-            "Druids are high-ranking religious and political figures."
-          ],
-          "practice": [
-            {
-              "term": "Great Britain",
-              "definition": "The larger island containing England, Scotland, and Wales.",
-              "example": "London, Edinburgh, and Cardiff are the respective capitals."
-            },
-            {
-              "term": "Language family",
-              "definition": "A group of languages related through common ancestry and sharing similarities.",
-              "example": "The Indo-European family is an example."
-            }
-          ],
-          "lectureNumber": 1
-        },
-        {
-          "id": "civ-romans",
-          "title": "The Romans in Britain",
-          "tag": "ROMAN BRITAIN",
-          "source": "CIV L1 s1 lessons · handwritten notes, pp. 3–4",
-          "summary": "Roman invasions, reasons for expansion, resistance, and the effects of Roman rule.",
-          "sections": [
-            {
-              "heading": "Roman Britain",
-              "body": "The Romans were an ancient civilization originating on the Italian Peninsula. Roman forces invaded Britain in the 1st century AD, and the Romans remained for centuries."
-            },
-            {
-              "heading": "Reasons for invading",
-              "body": "A main reason and additional motivations are identified:",
-              "bullets": [
-                "Main reason: support for the Gauls (in modern France) against the Celts of Gaul, with food and protection sought in their lands.",
-                "Additional reasons: securing natural resources including minerals, controlling trade routes and access to natural harbours, and expanding the Roman Empire’s territorial domain.",
-                "Also: socializing borders and protecting against other potential invaders."
-              ]
-            },
-            {
-              "heading": "Celtic resistance and Roman campaigns",
-              "body": "Celtic resistance was affected by divisions among tribes and a lack of unity and coordination. The Romans strategically manipulated rivalries, and there were three attempts:",
-              "bullets": [
-                "First attempt: 55 BC, by Julius Caesar; ended in failure.",
-                "Second attempt: 54 BC, by Julius Caesar; ended in failure.",
-                "Third attempt: 43 AD, by Claudius; ended in success."
-              ]
-            },
-            {
-              "heading": "Effects of Roman rule",
-              "body": "The effects were political, social, cultural, economic, and religious.",
-              "bullets": [
-                "Political: administrative divisions, Roman citizenship for some people, Roman laws, and military fortifications including Hadrian’s Wall.",
-                "Social: public works such as roads, bridges, aqueducts, water supplies, and sanitation; a hierarchical system.",
-                "Cultural: spread of Roman culture and language, construction of theatres and coliseums, and Latin influence.",
-                "Economic: currency, public works supporting trade and transport, agricultural productivity, and administration of resources and finances.",
-                "Religious: Roman beliefs and practices spread; Christianity was introduced in the 4th century under Emperor Constantine."
-              ],
-              "diagram": {
-                "title": "Roman social hierarchy in Britain",
-                "tiers": [
-                  "Emperor",
-                  "General Governor",
-                  "Deputies or Senators",
-                  "Common People"
-                ],
-                "axis": "Higher rank to lower rank",
-                "explain": "Roman rule introduced a hierarchical social system. The Emperor ranked highest, followed by the general governor, then the deputies or senators, with the common people at the base. Each level ranks below the one above it."
+                "explain": "The Celts had a tribal system of government. The chief stands at the top, the council made up of elders sits in the middle, and the common people form the base."
               }
             },
             {
-              "heading": "Roman withdrawal",
-              "body": "The Romans left Britain as the empire faced pressures elsewhere. The withdrawal was connected to defending Rome and other territories and relocating forces."
+              "heading": "Achievements: economic",
+              "body": "The Celts developed a robust trade network, which started between tribes and then evolved into trade between countries.",
+              "bullets": [
+                "Metalworking and craftsmanship, which was evident in the development of ironwork.",
+                "Ironwork, first: they made tools to help with agriculture.",
+                "Ironwork, second: they made weapons to hunt more efficiently.",
+                "They made their own currency of iron."
+              ]
             }
           ],
           "cheat": [
-            "Caesar’s first attempt was in 55 BC and his second attempt in 54 BC; both failed.",
-            "The successful Roman invasion is dated to 43 AD under Claudius.",
-            "Celtic defeat is attributed partly to lack of unity and coordination.",
-            "Roman effects are grouped as political, social, cultural, economic, and religious.",
-            "Hadrian’s Wall is among the military fortifications."
+            "The main components of a research: Who/What, When, Where, Why, and their aim.",
+            "Iron Age is written with half capital letters.",
+            "The Celts occupied Britain from 700 BC to 43 AD, coming from Central Europe and Southern Russia.",
+            "Physical traits: red hair, pale skin, blue eyes. Psychological traits: barbaric, warlike, brave.",
+            "Reasons for invading England: mild climate, fertile land, transportation.",
+            "Three main tribes: the Gauls, the Britons and the Gaelic.",
+            "Five vital aspects: religious, social, economic, political, cultural.",
+            "Druids: high-ranking religious and political members, famous for sacrifice and for organizing weddings (feasts).",
+            "Political: a tribal system (chief, council of elders, common people), not a hierarchical one.",
+            "Economic: a robust trade network and ironwork (tools, weapons, iron currency)."
           ],
           "practice": [
             {
-              "term": "Hadrian’s Wall",
-              "definition": "A military fortification forming part of Roman defensive construction in Britain.",
-              "example": "It appears among the political effects of Roman rule."
+              "term": "The Celts",
+              "definition": "People who occupied Britain from 700 BC to 43 AD, coming from Central Europe and Southern Russia.",
+              "example": "They had red hair, pale skin and blue eyes, and were warlike and brave."
+            },
+            {
+              "term": "Druids",
+              "definition": "High-ranking members of the Celtic religious and political societies.",
+              "example": "They were famous for the sacrifice tradition and for organizing weddings, which were feasts."
+            },
+            {
+              "term": "The Gauls",
+              "definition": "A Celtic tribe that lived in modern-day France and was also conquered by the Romans.",
+              "example": "The Gauls are one of the three main Celtic tribes, with the Britons and the Gaelic."
             }
           ],
           "lectureNumber": 2
         },
         {
+          "id": "civ-romans",
+          "title": "The Romans (43–430 AD)",
+          "tag": "ROMAN BRITAIN",
+          "source": "CIV L1 s1 lessons · handwritten notes, pp. 3–4",
+          "summary": "Who the Romans were, why they invaded, why the Celts were defeated, the three attempts, their vital aspects, and why they left.",
+          "sections": [
+            {
+              "heading": "Who were the Romans?",
+              "body": "The Romans were an ancient civilization that originated on the Italian Peninsula. It grew into an empire and covered most of Europe, the Mediterranean and the Middle East.",
+              "bullets": [
+                "It existed from the 3rd century BCE to the 5th century CE.",
+                "It was renowned for its military might, infrastructure, culture and legal achievements.",
+                "The Romans were known to be cruel colonizers.",
+                "Julius Caesar first came to Britain in 55 BC, but it was not until a century later, in 43 AD, that a Roman army actually occupied Britain."
+              ],
+              "memoryTip": "55 BC: Caesar first comes. 43 AD: Rome actually occupies. About a century apart."
+            },
+            {
+              "heading": "The Romans’ reasons for invading",
+              "body": "There was one main reason and several additional reasons:",
+              "bullets": [
+                "Main reason: the Celts of Britain aided the Celts of Gaul (now France) with food and by providing shelter in their lands (hiding them).",
+                "Additional reason: to secure natural resources, including mineral ones.",
+                "Additional reason: to control trade routes and gain access to natural harbors.",
+                "Additional reason: to expand the Roman Empire’s territorial domain.",
+                "Additional reason: to pacify and civilize a region that the Romans perceived as wild and savage.",
+                "Additional reason: to solidify the borders and protect against other potential invaders."
+              ],
+              "note": "“The Celts used their cattle to pull their ploughs and this meant that richer, heavier land could be farmed, which attracted the Romans.” — An Illustrated History of Britain"
+            },
+            {
+              "heading": "What led to the Celts’ defeat?",
+              "body": "The Celts are depicted in many literary pieces as fierce and barbaric, which makes sense given their warrior culture. But history has made it evident that both bravery and agility are not sufficient to win a battle. The reasons for the Celts’ defeat against the Romans were:",
+              "bullets": [
+                "Lack of unity and coordination between the various Celtic tribes.",
+                "Inferior military technology and tactics compared to the Romans.",
+                "The Romans’ superior military discipline and organization.",
+                "Exploitation and manipulation of tribal rivalries (client tribes)."
+              ],
+              "note": "The Romans strategically encouraged client tribes to align with them, turning various Celtic groups against each other. This strategic manipulation, known as “divide and rule”, undermined the Celts’ ability to unite.",
+              "memoryTip": "Divide and rule: split the tribes, and they can never unite."
+            },
+            {
+              "heading": "How did the Romans invade? (the attempts)",
+              "body": "The Romans attempted to conquer Britain for over a century before succeeding, which took them 3 attempts:",
+              "comparison": {
+                "title": "The three attempts",
+                "headers": [
+                  "Attempt",
+                  "Year",
+                  "By",
+                  "Result"
+                ],
+                "rows": [
+                  [
+                    "First",
+                    "55 BC",
+                    "Julius Caesar",
+                    "Failure"
+                  ],
+                  [
+                    "Second (1 year after the first)",
+                    "54 BC",
+                    "Julius Caesar",
+                    "Failure"
+                  ],
+                  [
+                    "Third",
+                    "43 AD",
+                    "Claudius",
+                    "Success"
+                  ]
+                ]
+              },
+              "note": "After the second attack, they realised they couldn’t gain anything from a third one and decided to lay low for a century, until Emperor Claudius."
+            },
+            {
+              "heading": "What led the Romans’ invasion to success?",
+              "body": "Although Emperor Claudius’s invasion ultimately resulted in a victory, it was a hard-won one:",
+              "bullets": [
+                "Despite initially deploying 30,000 soldiers, the Emperor’s progress in Britain was minimal.",
+                "As a result, he was forced to send for four additional legions, yet his escalation in force did not bring them closer to victory.",
+                "The Emperor was compelled to rely on collaboration with coastal tribes, converting them into client tribes in exchange for pledges of protection and preservation of their authority.",
+                "Subsequently, the Romans established settlements and engaged in combat with non-client tribes, till they had England in their grasp."
+              ]
+            },
+            {
+              "heading": "Their vital aspects: political",
+              "body": "The Romans divided towns into 3 distinctive types:",
+              "bullets": [
+                "Coloniae: peopled by Roman settlers.",
+                "Municipia: large cities in which the whole population was given Roman citizenship.",
+                "Civitas: included the old Celtic tribal capitals, through which the Romans administered the Celtic population in the countryside.",
+                "Introduction to Parliaments.",
+                "Implementation of Roman laws received from Romania.",
+                "Construction of military fortifications (a means of protection) and defenses, including the building of Hadrian’s Wall."
+              ],
+              "memoryTip": "Coloniae = colonists (settlers). Municipia = full citizenship. Civitas = the old Celtic capitals."
+            },
+            {
+              "heading": "Their vital aspects: social",
+              "body": "The Romans’ social achievements were:",
+              "bullets": [
+                "Building of public works projects such as roads, bridges and aqueducts, which improved transportation, water supplies and sanitation.",
+                "Introduction to a hierarchical system."
+              ],
+              "diagram": {
+                "title": "Roman social hierarchy in Britain",
+                "tiers": [
+                  "The Emperor",
+                  "The General Governor",
+                  "The Deputy or Senators",
+                  "Common People"
+                ],
+                "axis": "Higher rank to lower rank",
+                "explain": "Roman rule introduced a hierarchical system: the emperor at the top, then the general governor, then the deputy or senators, with the common people at the base."
+              }
+            },
+            {
+              "heading": "Their vital aspects: cultural",
+              "body": "The Romans’ cultural achievements were:",
+              "bullets": [
+                "Construction of theaters, baths and other public buildings to promote cultural and recreational activities, while also civilizing the barbarians.",
+                "Introduction to Roman cultural practices such as dress (the toga), diet and entertainment, which led to the spread of Roman influence in Britain.",
+                "Spread of Roman culture and language.",
+                "Construction of arenas and the Colosseum.",
+                "They gave London its current name: it was called “Londinium”, which meant “a place of willows”."
+              ]
+            },
+            {
+              "heading": "Their vital aspects: economic",
+              "body": "The Romans’ economic achievements were:",
+              "bullets": [
+                "Establishment of a currency system based on the Roman denarii, which boosted trade and commerce.",
+                "Provision of public works projects such as roads, bridges and harbors to facilitate transportation.",
+                "Increased agricultural productivity due to improvements in farming techniques.",
+                "Development of a robust system of administration and taxation, ensuring the flow of resources and finances."
+              ]
+            },
+            {
+              "heading": "Their vital aspects: religion",
+              "body": "The religious beliefs of the citizens followed their emperor’s beliefs. Therefore, religion in Britain went through different eras:",
+              "bullets": [
+                "Before the introduction of Christianity: encouragement and promotion of the worship of Roman gods and goddesses, and establishment of religious institutions.",
+                "After the introduction of Christianity: in the 4th century AD, Emperor Constantine the Great embraced Christianity, but it had no administration to manage it, and that was about it."
+              ]
+            },
+            {
+              "heading": "Why did the Romans leave Britain?",
+              "body": "The reasons behind the Romans’ withdrawal from the area vary, but the most significant factor is:",
+              "bullets": [
+                "The raids conducted on their capital city exerted pressure on the Romans to withdraw from their occupied territories, which included Britain, to defend their homeland and their capital, Italy.",
+                "The Romans chose to evacuate and relocate, thereby prioritizing the safety and security of Rome, leaving Britain defenseless."
+              ]
+            }
+          ],
+          "cheat": [
+            "The Romans: an ancient civilization from the Italian Peninsula, from the 3rd century BCE to the 5th century CE.",
+            "Caesar first came in 55 BC; a Roman army actually occupied Britain a century later, in 43 AD.",
+            "Main reason for invading: the Celts of Britain aided the Celts of Gaul (now France) with food and shelter.",
+            "The Celts lost because of lack of unity, inferior military technology and tactics, Roman discipline, and client tribes (divide and rule).",
+            "Three attempts: 55 BC (Caesar, failure), 54 BC (Caesar, failure), 43 AD (Claudius, success).",
+            "Claudius first deployed 30,000 soldiers, then sent four additional legions, and relied on coastal client tribes.",
+            "Three types of towns: Coloniae, Municipia, Civitas.",
+            "Roman achievements: political, social, cultural, economic and religious, including Hadrian’s Wall, roads and aqueducts, the Colosseum, “Londinium”, and the denarii.",
+            "Constantine the Great embraced Christianity in the 4th century AD.",
+            "The Romans left because raids on their capital forced them to defend Rome, leaving Britain defenseless."
+          ],
+          "practice": [
+            {
+              "term": "Divide and rule",
+              "definition": "The Romans’ strategic manipulation of encouraging client tribes to align with them, turning Celtic groups against each other and undermining the Celts’ ability to unite.",
+              "example": "Client tribes helped Rome defeat the Celts."
+            },
+            {
+              "term": "Client tribes",
+              "definition": "Tribes that collaborated with the Romans in exchange for pledges of protection and preservation of their authority.",
+              "example": "Emperor Claudius converted the coastal tribes into client tribes."
+            },
+            {
+              "term": "Londinium",
+              "definition": "The Roman name for London, which meant “a place of willows”.",
+              "example": "The Romans gave London its current name."
+            },
+            {
+              "term": "Hadrian’s Wall",
+              "definition": "A Roman military fortification built as a means of protection and defense.",
+              "example": "It is listed among the Romans’ political achievements."
+            }
+          ],
+          "lectureNumber": 3
+        },
+        {
           "id": "civ-anglosaxons",
-          "title": "The Anglo-Saxons",
+          "title": "The Anglo-Saxons (430–853 AD)",
           "tag": "EARLY KINGDOMS",
           "source": "CIV L1 s1 lessons · handwritten notes, pp. 5–6",
-          "summary": "Anglo-Saxon settlement, social organization, landholding, and changes in Britain.",
+          "summary": "Who the Anglo-Saxons were, why they invaded, the fate of the Romano-Britons, and their social, political, economic, cultural and religious aspects.",
           "sections": [
             {
               "heading": "Who were the Anglo-Saxons?",
-              "body": "The Anglo-Saxons were groups who occupied Britain from around 430 to 853 AD. Three groups are identified:",
+              "body": "The Anglo-Saxons occupied Britain from 430 to 853 AD. They were farmers and warriors, divided into 3 groups:",
+              "comparison": {
+                "title": "The three groups",
+                "headers": [
+                  "Group",
+                  "Came from"
+                ],
+                "rows": [
+                  [
+                    "Angles",
+                    "Denmark"
+                  ],
+                  [
+                    "Jutes",
+                    "Denmark"
+                  ],
+                  [
+                    "Saxons",
+                    "Germany and the Netherlands"
+                  ]
+                ]
+              },
+              "memoryTip": "Angles and Jutes: Denmark. Saxons: Germany and the Netherlands."
+            },
+            {
+              "heading": "Reasons for invasion",
+              "body": "The two main reasons behind the Anglo-Saxon invasion are:",
               "bullets": [
-                "Angles",
-                "Saxons",
-                "Jutes"
-              ],
-              "note": "They were farmers and warriors."
+                "They sought a mild climate and fertile land.",
+                "The decline of the Roman Empire."
+              ]
             },
             {
-              "heading": "Reasons and effects of invasion",
-              "body": "There were two main reasons for invasion: seeking a mild climate and fertile land, and the decline of the Roman Empire. Roman forces withdrew and the Romano-Britons were displaced."
-            },
-            {
-              "heading": "Settlement and kingdoms",
-              "body": "There were settlements across Britain, and England was divided into kingdoms, including Northumbria, Mercia, and Wessex, alongside smaller kingdoms such as Sussex, Middlesex, and Essex."
-            },
-            {
-              "heading": "Society and landholding",
-              "body": "The hierarchy involved the king, lords or ealdormen, soldiers, and workers on the land. The manor and shire were also forms of local organization.",
+              "heading": "The effects of the invasion on the Romano-Britons",
+              "body": "The effects were:",
               "bullets": [
-                "A shire is a county or territorial division.",
-                "A sheriff is the king’s local administrator.",
-                "A manor is a large estate with a manor house and services.",
-                "The lord of the manor held local responsibilities."
+                "The Romans’ withdrawal from Britain in 430 AD left the Romano-Britons defenseless, with no military power.",
+                "They sought assistance from the Romans against the Anglo-Saxon raids, but their call for help went unheeded.",
+                "Consequently, they were left to defend themselves, but were pushed forward to the mountainous regions."
+              ]
+            },
+            {
+              "heading": "Where were the Anglo-Saxon settlements?",
+              "body": "Each one of them occupied a part of Britain, which was divided between them:",
+              "comparison": {
+                "title": "Who settled where",
+                "headers": [
+                  "Group",
+                  "Area"
+                ],
+                "rows": [
+                  [
+                    "Jutes",
+                    "South"
+                  ],
+                  [
+                    "Angles",
+                    "East + middle"
+                  ],
+                  [
+                    "Saxons",
+                    "West + southwest"
+                  ]
+                ]
+              }
+            },
+            {
+              "heading": "Where were the Romano-Britons displaced?",
+              "body": "At the time, the Romano-Britons were forced to choose between two options:",
+              "bullets": [
+                "Those who stayed in England were forced into slavery.",
+                "Those who left England, by fleeing to Scotland and other parts of Britain, managed to escape slavery. They were driven to Wealas (Wales now), Gloucester and Cornwall."
               ],
+              "note": "Most Romano-Britons were driven to the west, which the Anglo-Saxons called Wealas: “the land of the foreigners”."
+            },
+            {
+              "heading": "Their vital aspects: social",
+              "body": "The tribal system was replaced with a new system of governance: kingship.",
+              "bullets": [
+                "The traditional belief that a man’s primary priority was to his family underwent a shift among the Saxons, as Saxon kings began to prioritize loyalty to their lord and king over familial ties.",
+                "Anglo-Saxon society was organized into a hierarchy."
+              ],
+              "note": "The lords or ealdormen were first just local officials, but by the 11th century they became warlords, called by a new Danish name: “earl”. Nowadays they both remain: earls are high-ranking nobles; ealdormen are elected officials in local government.",
               "diagram": {
                 "title": "Anglo-Saxon social hierarchy",
                 "tiers": [
@@ -1329,163 +1749,512 @@ window.STUDIFY_DATA = {
                   "Workers on the Land"
                 ],
                 "axis": "Higher rank to lower rank",
-                "explain": "Anglo-Saxon society was organized into a hierarchy. The king ranked highest, followed by the lords (ealdormen), then the soldiers, with the workers on the land forming the base."
+                "explain": "Anglo-Saxon society was organized into a hierarchy: the king at the top, then the lords (ealdormen), then the soldiers, with the workers on the land at the base."
               }
             },
             {
-              "heading": "Open-field system",
-              "body": "The open-field system was an agricultural method involving shared fields and crop rotation. Land was divided into strips and used for different crops, including spring crops and autumn crops; land was also used for animals to feed on."
+              "heading": "Their vital aspects: political — the kingdoms",
+              "body": "England was divided into 3 main kingdoms:",
+              "bullets": [
+                "Northumbria",
+                "Mercia (ruled by King Offa)",
+                "Wessex (ruled by King Alfred)",
+                "…and other less significant and smaller kingdoms: Sussex, Middlesex and Essex."
+              ],
+              "note": "The kingdoms were in constant conflict, in the hope of expanding their territories."
             },
             {
-              "heading": "Cultural and religious changes",
-              "body": "Days of the week were named after Germanic gods, and the Anglo-Saxons gradually adopted Christianity, with differences between groups who accepted or resisted it."
+              "heading": "Political: shires and sheriffs",
+              "body": "The land was divided into shires, with a shire-reeve (later shortened to sheriff) appointed over each one to help administer it.",
+              "bullets": [
+                "Shire = county (a territorial division within a country).",
+                "Sheriff = the king’s local administrator."
+              ],
+              "memoryTip": "Shire-reeve → sheriff: the king’s man in the shire."
+            },
+            {
+              "heading": "Political: manors",
+              "body": "The establishment of administrative districts called manors. A prominent residence, called a manor house, served a lot of uses. The most notable ones are:",
+              "bullets": [
+                "A place for villagers to gather and pay taxes.",
+                "To administer and uphold justice.",
+                "To defend the village.",
+                "To ensure the proper distribution of land.",
+                "To recruit soldiers for the army."
+              ],
+              "note": "The lord of the manor was the one who took on such responsibilities."
+            },
+            {
+              "heading": "Political: the Witan",
+              "body": "The emergence of the Witan, the king’s council, which underwent a transition from informal to formal by the 10th century.",
+              "comparison": {
+                "title": "The Witan",
+                "headers": [
+                  "Informal",
+                  "Formal"
+                ],
+                "rows": [
+                  [
+                    "Grew out of groups of senior warriors and churchmen",
+                    "Consisted of the king, the seniors, the warriors and the religious men"
+                  ]
+                ]
+              }
+            },
+            {
+              "heading": "What the Witan was capable of",
+              "body": "The Witan was capable of:",
+              "bullets": [
+                "Issuing laws and charters.",
+                "Choosing kings.",
+                "Agreeing to the use of the king’s laws."
+              ]
+            },
+            {
+              "heading": "Their vital aspects: economic",
+              "body": "The establishment of open-field systems led to increased food production and the shift from private to collective ownership over the land."
+            },
+            {
+              "heading": "The open-field system",
+              "body": "The open-field system was a traditional agricultural method that originated in medieval and early modern Europe. It utilised a village’s land to its capacity by dividing it into 3 large fields with deep ploughs, and dividing the ploughs into strips. Each family had a number of strips, amounting to a family holding of 20 strips.",
+              "bullets": [
+                "The introduction of new types of crops, which varied from spring crops and so on.",
+                "The division of land into spring crops, autumn crops, and land for animals to feed on.",
+                "Deforestation was practiced as a means to expand agricultural land."
+              ],
+              "note": "In the open-field system, a piece amounted to 23 strips."
+            },
+            {
+              "heading": "Their vital aspects: cultural",
+              "body": "The days of the week were named after Germanic gods."
+            },
+            {
+              "heading": "Their vital aspects: religion",
+              "body": "The Anglo-Saxons, who were pagans, compelled the Romano-Britons to adopt paganism, which was met with two types of reactions:",
+              "bullets": [
+                "Acceptance: those who acquiesced (accepted) were assimilated into Anglo-Saxon society.",
+                "Refusal: those who resisted were forced to migrate to the northern and western regions."
+              ]
             }
           ],
           "cheat": [
-            "Anglo-Saxon occupation is dated from around 430 to 853 AD.",
-            "The three groups named are Angles, Saxons, and Jutes.",
-            "Kingdoms named include Northumbria, Mercia, and Wessex.",
-            "The social hierarchy includes king, lords/ealdormen, soldiers, and workers.",
-            "Shire = county/territorial division; sheriff = king’s local administrator.",
-            "Open-field farming involved shared fields, strips, and crop rotation."
+            "Anglo-Saxons occupied Britain from 430 to 853 AD; they were farmers and warriors.",
+            "Three groups: Angles and Jutes (Denmark), Saxons (Germany and the Netherlands).",
+            "Reasons for invasion: a mild climate and fertile land, and the decline of the Roman Empire.",
+            "Settlements: Jutes (south), Angles (east + middle), Saxons (west + southwest).",
+            "Romano-Britons: those who stayed were enslaved; those who fled went to Wealas (Wales), Gloucester and Cornwall.",
+            "Kingship replaced the tribal system; hierarchy: king, lords (ealdormen), soldiers, workers on the land.",
+            "Three main kingdoms: Northumbria, Mercia (King Offa), Wessex (King Alfred).",
+            "Shire = county; sheriff = the king’s local administrator; manor = administrative district with a manor house.",
+            "The Witan: the king’s council, informal then formal by the 10th century; it could issue laws, choose kings and agree to the king’s laws.",
+            "Open-field system: increased food production and a shift to collective ownership of land.",
+            "Days of the week were named after Germanic gods; Romano-Britons either accepted paganism or migrated north and west."
           ],
           "practice": [
             {
               "term": "Shire",
-              "definition": "A county or territorial division.",
-              "example": "Shires were divided into smaller administrative areas."
+              "definition": "A county: a territorial division within a country.",
+              "example": "A shire-reeve (later the sheriff) was appointed over each shire."
             },
             {
-              "term": "Open-field system",
-              "definition": "An agricultural method in which land was organized into shared fields and strips, with crop rotation.",
-              "example": "It involved spring crops, autumn crops, and land for animals."
-            }
-          ],
-          "lectureNumber": 3
-        },
-        {
-          "id": "civ-vikings",
-          "title": "The Vikings and the Question of Kingship",
-          "tag": "VIKING AGE",
-          "source": "CIV L1 s1 lessons · handwritten notes, pp. 7–8",
-          "summary": "Viking identity, raids and settlement, Anglo-Saxon resistance, and the rulers involved.",
-          "sections": [
-            {
-              "heading": "Who were the Vikings?",
-              "body": "The Vikings were raiders and traders, sailors and invaders, and their origins are associated mainly with Denmark and Norway. They were strong and skilled seafarers."
+              "term": "The Witan",
+              "definition": "The king’s council, which underwent a transition from informal to formal by the 10th century.",
+              "example": "It could issue laws and charters, choose kings and agree to the use of the king’s laws."
             },
             {
-              "heading": "Why did they invade?",
-              "body": "Two explanations are distinguished: the professor’s explanation is that there was no specific motive for targeting Britain; the other explanation associates raids with the search for wealth and the attraction of Britain’s resources."
+              "term": "The open-field system",
+              "definition": "A traditional agricultural method that divided a village’s land into large fields and strips, increasing food production.",
+              "example": "It led to a shift from private to collective ownership of land."
             },
             {
-              "heading": "How did they invade and settle?",
-              "body": "Raids took place in stages, first targeting coastal areas and religious sites, then developing into wider invasion. The Vikings established early settlements and kingdoms in eastern England and later took control over much of England."
-            },
-            {
-              "heading": "Anglo-Saxon resistance",
-              "body": "Resistance and the recovery of territory took place under rulers including Alfred the Great and Athelstan. Fortifications called burhs were used to protect settlements and resist raids."
-            },
-            {
-              "heading": "Later rulers and succession",
-              "body": "Later kingship and succession involved Edward, Cnut, and Edward the Confessor. There were political agreements and competing claims to the throne."
-            }
-          ],
-          "cheat": [
-            "Viking origins are associated mainly with Denmark and Norway.",
-            "Vikings were raiders, traders, sailors, and invaders.",
-            "Burhs were fortified settlements associated with Alfred’s defence.",
-            "Alfred the Great and Athelstan are named in the discussion of Anglo-Saxon resistance and kingship."
-          ],
-          "practice": [
-            {
-              "term": "Burhs",
-              "definition": "Fortifications or fortified settlements used as a defensive measure against Viking raids.",
-              "example": "Their construction is associated with Alfred the Great."
+              "term": "Wealas",
+              "definition": "The word the Anglo-Saxons used for the west, meaning “the land of the foreigners”.",
+              "example": "Most Romano-Britons were driven there (Wales now)."
             }
           ],
           "lectureNumber": 4
         },
         {
-          "id": "civ-norman",
-          "title": "The Norman Conquest and the Succession Issue",
-          "tag": "1066 · THE NORMAN CONQUEST",
-          "source": "CIV L1 s1 lessons · handwritten notes, p. 9",
-          "summary": "The competing claims to the English throne, the events of 1066, and the consequences of the Norman victory.",
+          "id": "civ-vikings",
+          "title": "The Viking Invasion of Britain and the Question of Kingship (853–1040)",
+          "tag": "VIKING AGE",
+          "source": "CIV L1 s1 lessons · handwritten notes, pp. 7–8",
+          "summary": "Who the Vikings were, how they invaded, and the line of rulers: Alfred the Great, Athelstan, Edward, Ethelred II, Cnut and Edward the Confessor.",
           "sections": [
             {
-              "heading": "Who were the Normans?",
-              "body": "The Normans were people from Normandy in northern France, descended from Vikings who had captured and settled in the region. Over time, they became French in language and Christian in religion, while retaining a reputation for fighting skills."
-            },
-            {
-              "heading": "The succession issue",
-              "body": "After Cnut’s death in 1035 and the death of his son shortly afterwards, there was a period of uncertainty. Edward the Confessor later ascended the throne. Three prominent potential successors are identified:",
+              "heading": "Who were the Vikings?",
+              "body": "The word Viking probably meant pirates, or people of the sea inlets.",
               "bullets": [
-                "Harold Godwinson, from the powerful Anglo-Saxon family associated with Wessex.",
-                "William, Duke of Normandy, who claimed a family relationship with Edward and said Edward had promised him the throne.",
-                "Harald Hardrada, King of Norway."
+                "They were sailors and raiders.",
+                "They came from Denmark and mostly Norway.",
+                "They were called Danes of the sea because they were mostly Danish.",
+                "They were strong.",
+                "They were less chaotic than previous raiders."
               ]
             },
             {
-              "heading": "The claims and the decisive battles",
-              "body": "Harold Godwinson had no royal blood but was supported by the Witan and had demonstrated ability and bravery. William claimed that Edward had promised him the throne; there was also Harold’s visit to William in 1064 and an oath that Harold later said was made unwillingly. In 1066, Harold defeated Harald Hardrada in the north, but William defeated Harold at the Battle of Hastings in the south."
-            },
-            {
-              "heading": "Why did Harold lose?",
-              "body": "Several factors are identified:",
+              "heading": "Why did they invade?",
+              "body": "There are two explanations:",
               "bullets": [
-                "The Norman attack was sudden and followed the northern battle.",
-                "Harold did not wait for his whole army; his men were tired after marching.",
-                "Harold underestimated William’s forces.",
-                "The Norman soldiers were better armed, better organized, and mounted on horses."
+                "According to the professor: they had no specific motives for targeting Britain and just saw it as a means of food.",
+                "According to the book: Britain’s wealth attracted these new invaders, and they were tempted by it."
               ]
             },
             {
-              "heading": "After the battle",
-              "body": "After his victory, William marched towards London. London gave in quickly after he began burning villages outside the city. William was crowned King in Westminster Abbey on Christmas Day in 1066. Resistance in the north was harshly repressed."
+              "heading": "How did they invade?",
+              "body": "Their invasion was strategic, as it followed two steps:",
+              "bullets": [
+                "Step 1 (raids): they only raided (attacked) along the east, west and north coasts of Britain and Ireland by burning churches and burning monasteries. They raided London in 842 CE.",
+                "Step 2 (invasion): once it was clear that the quarrelling Anglo-Saxons could not keep them out, Britain was invaded in 865 CE."
+              ],
+              "memoryTip": "Raids first (842 CE), invasion second (865 CE)."
+            },
+            {
+              "heading": "What led to the Anglo-Saxons’ defeat?",
+              "body": "Two main reasons contributed to the Vikings’ successful invasion:",
+              "bullets": [
+                "The Vikings’ establishment of a great army.",
+                "The Anglo-Saxons’ disunity."
+              ]
+            },
+            {
+              "heading": "Where did the Vikings settle?",
+              "body": "The Danes succeeded in capturing the following kingdoms before 875:",
+              "bullets": [
+                "East Anglia",
+                "Mercia",
+                "Northumbria",
+                "By 875 they took the rest of England, but they mainly settled in the north and east."
+              ]
+            },
+            {
+              "heading": "The Anglo-Saxons’ reaction and the line of rulers",
+              "body": "The Anglo-Saxons were at the mercy of the Vikings till kings rose to protect their kingdoms, each in their own unique way. The first one was Alfred the Great."
+            },
+            {
+              "heading": "A. Alfred the Great",
+              "body": "Alfred was the King of Wessex.",
+              "bullets": [
+                "He was the only king of his time strong enough to keep the Vikings at bay.",
+                "He won a decisive battle in 878 CE after a series of defeats.",
+                "He succeeded in recapturing London in 886 CE (8 years after the battle).",
+                "He organized a fleet of boats to defend Britain and attack the dens of the sea.",
+                "He issued a treaty that divided the country between the Vikings, who took control over the north and east, and the Anglo-Saxons, who recognized Alfred as their king. He ruled over the rest of England.",
+                "He made fortifications to protect.",
+                "He stopped the Danes’ raids over Britain."
+              ],
+              "note": "King Alfred was recognized as king because he was strong enough to defeat the Vikings.",
+              "memoryTip": "878 CE: the decisive battle. 886 CE: London recaptured, 8 years later."
+            },
+            {
+              "heading": "Alfred’s burghs",
+              "body": "King Alfred made fortifications, which were walled settlements called burghs. They served to keep the Vikings out and protect against raids, and later became market places."
+            },
+            {
+              "heading": "B. Athelstan (King of Wessex)",
+              "body": "Athelstan was the King of Wessex.",
+              "bullets": [
+                "He succeeded Alfred after he died in 924 CE.",
+                "He recaptured the territories of the Danes in the battle of Brunanburh.",
+                "The victory made him the first king to rule over Britain, in 937 CE."
+              ]
+            },
+            {
+              "heading": "C. Edward",
+              "body": "Edward was Athelstan’s son and successor.",
+              "bullets": [
+                "He was weak.",
+                "His weakness caused the Vikings to resume their attacks on Britain."
+              ]
+            },
+            {
+              "heading": "D. Ethelred II and the Danegeld",
+              "body": "Ethelred II succeeded Edward and came up with a strategy to stop the raids, called Danegeld.",
+              "bullets": [
+                "Danegeld basically meant Danish gold. The gold here, of course, meant money.",
+                "It was a brilliant strategy that aimed to pay the Vikings to stay off Anglo-Saxon territories instead of fighting them.",
+                "He got the gold from taxing the villagers.",
+                "The plan was a success, but it still had undesirable impacts."
+              ],
+              "comparison": {
+                "title": "Danegeld: pros and cons",
+                "headers": [
+                  "Pros",
+                  "Cons"
+                ],
+                "rows": [
+                  [
+                    "Effective (served its role)",
+                    "Riots and protests from the villagers against the tax, since it was only imposed on them and caused them financial difficulties"
+                  ],
+                  [
+                    "Led to the beginning of a taxing system that financed the army",
+                    "Financed the Danish troops"
+                  ]
+                ]
+              },
+              "memoryTip": "Danegeld = Danish gold: money paid so the Vikings would stay away."
+            },
+            {
+              "heading": "E. Cnut (Canute)",
+              "body": "Cnut took over after Ethelred II’s death. He was a Danish (a Viking) leader. To be crowned as king, Cnut had to compromise: he made a series of agreements with the Witan.",
+              "comparison": {
+                "title": "The agreement between Cnut and the Witan",
+                "headers": [
+                  "Condition (from the Witan)",
+                  "Exchange"
+                ],
+                "rows": [
+                  [
+                    "Stopping the raids",
+                    "Recognising Cnut as king"
+                  ],
+                  [
+                    "Stopping the confiscation of land",
+                    "Gaining the support of the Witan"
+                  ]
+                ]
+              }
+            },
+            {
+              "heading": "Why did the Witan agree to support Cnut?",
+              "body": "Because of two main reasons:",
+              "bullets": [
+                "The Witan and everyone else feared disorder.",
+                "Because of the agreement itself (this line is cut off at the bottom of the page in the notes)."
+              ]
+            },
+            {
+              "heading": "How Cnut ruled",
+              "body": "He had Norway, Denmark and England all under his authority.",
+              "bullets": [
+                "How did he manage them? He delegated power to locals.",
+                "He divided the country into “earldoms”, with an “earl” appointed over each one, and they were of Anglo-Saxon background.",
+                "He died in 1035, and with it ended the Danes’ authority over Britain."
+              ]
+            },
+            {
+              "heading": "F. Edward the Confessor (found in the book, not from the professor)",
+              "body": "Edward the Confessor:",
+              "bullets": [
+                "Was more interested in the church than in kingship.",
+                "Built a church in every village by the end of his reign.",
+                "Built the church of Westminster Abbey (a church fit for a king: Edward).",
+                "Died in 1066 without an obvious heir (he was childless).",
+                "Didn’t become king right after his father’s death."
+              ],
+              "note": "The church in Westminster Abbey was a Norman building, not a Saxon one. He spent most of his life in Normandy, and his mother was a Norman, a daughter of the King (Duke) of Normandy."
             }
           ],
           "cheat": [
-            "The Normans were descendants of Vikings settled in Normandy.",
-            "The three claimants named are Harold Godwinson, William Duke of Normandy, and Harald Hardrada.",
-            "Harold defeated Harald Hardrada in the north before losing to William at Hastings.",
-            "William was crowned in Westminster Abbey on Christmas Day, 1066.",
-            "Surprise, a tired army, underestimating the Normans, and Norman military organization were factors in Harold’s defeat."
+            "Viking probably meant pirates or people of the sea inlets; they were sailors and raiders from Denmark and mostly Norway, called Danes of the sea.",
+            "Why they invaded: per the professor, no specific motive (just food); per the book, Britain’s wealth.",
+            "Invasion in two steps: raids (burning churches and monasteries; London raided in 842 CE), then invasion in 865 CE.",
+            "Anglo-Saxon defeat: the Vikings’ great army and the Anglo-Saxons’ disunity.",
+            "Alfred the Great (Wessex): decisive battle 878 CE, London recaptured 886 CE, treaty dividing the country, burghs.",
+            "Athelstan: won at Brunanburh and became the first king to rule over Britain in 937 CE.",
+            "Edward (Athelstan’s son) was weak, so the Vikings resumed their attacks.",
+            "Ethelred II: Danegeld (paying the Vikings with gold from taxing villagers). Pro: effective. Cons: riots, and it financed the Danish troops.",
+            "Cnut: a Viking leader who agreed with the Witan to stop the raids and land confiscation in exchange for recognition. He ruled through earldoms and died in 1035.",
+            "Edward the Confessor: more interested in the church, built Westminster Abbey, died in 1066 childless."
           ],
           "practice": [
             {
-              "term": "The Norman Conquest",
-              "definition": "The Norman victory over Harold Godwinson in 1066, followed by William’s coronation as King of England.",
-              "example": "William was crowned at Westminster Abbey on Christmas Day in 1066."
+              "term": "Danegeld",
+              "definition": "A strategy by Ethelred II to stop the raids by paying the Vikings (Danish gold, meaning money) to stay off Anglo-Saxon territories.",
+              "example": "The money came from taxing the villagers, which led to riots and protests."
             },
             {
-              "term": "Witan",
-              "definition": "The council whose support backed Harold Godwinson’s claim.",
-              "example": "Harold had no royal blood but was supported by the Witan."
+              "term": "Burghs",
+              "definition": "Walled settlements made by King Alfred to keep the Vikings out and protect against raids.",
+              "example": "They later became market places."
+            },
+            {
+              "term": "Earldom",
+              "definition": "A division of the country under Cnut, with an earl of Anglo-Saxon background appointed over each one.",
+              "example": "Cnut used earldoms to delegate power to locals."
+            },
+            {
+              "term": "Alfred the Great",
+              "definition": "The King of Wessex, the only king of his time strong enough to keep the Vikings at bay.",
+              "example": "He won a decisive battle in 878 CE and recaptured London in 886 CE."
             }
           ],
           "lectureNumber": 5
         },
         {
-          "id": "civ-feudalism",
-          "title": "Feudalism, Landholding and Norman Rule",
-          "tag": "MEDIEVAL SOCIETY",
-          "source": "CIV L1 s1 lessons · handwritten notes, pp. 10–11",
-          "summary": "The feudal relationship between land and service, the social hierarchy, the Domesday survey, and changes to the court.",
+          "id": "civ-norman",
+          "title": "The Norman Invasion of Britain and the Succession Issue (1040–1066)",
+          "tag": "1066 · THE NORMAN CONQUEST",
+          "source": "CIV L1 s1 lessons · handwritten notes, p. 9",
+          "summary": "Who the Normans were, the three claimants to the throne, the decisive battles of 1066, and how the Norman conquest changed Britain.",
           "sections": [
             {
-              "heading": "What is feudalism?",
-              "body": "Feudalism was a system in medieval Europe in which lords owned land and vassals worked the land in exchange for protection and other services. The term is connected to the French word “feu”, referring to land."
+              "heading": "Who were the Normans?",
+              "body": "As their name suggests, they were people from the north (Normandy). They were the children and grandchildren of Vikings who had captured and settled in northern France. They soon became:",
+              "bullets": [
+                "French in their language.",
+                "Christian in their religion.",
+                "Still known for their fighting skills."
+              ]
             },
             {
-              "heading": "William I and the redistribution of land",
-              "body": "William I introduced feudalism after his coronation. Land was confiscated from native holders and granted to French nobles, supporters, and subordinates. The purpose included securing submission and fighting rebellion. Land grants were a way to reward loyalty and create a network of obligations."
+              "heading": "Cnut’s death",
+              "body": "Cnut died in 1035 and his son died shortly after, in 1040. The Vikings lost their kings and were confused, which sparked an era of uncertainty, deaths and confusion. But the issue was soon resolved after King Edward the Confessor ascended the throne."
             },
             {
-              "heading": "Feudal social hierarchy",
-              "body": "The feudal hierarchy is made up of the King, Barons, Knights, and Villeins. Land was granted down the hierarchy, while money, military support, food, and services moved in return. There were two basic principles: every man had a lord, and every lord had land.",
+              "heading": "The potential successors",
+              "body": "King Edward was accepted as king by the Witan for a simple reason: they feared chaos. But there was one problem: he was childless. So naturally, others who had some relation to Britain in any way started lining up for the throne. Among them, the most prominent ones were:",
+              "bullets": [
+                "Harold of Godwinson, from the earldom of Wessex.",
+                "William, Duke of Normandy (northern France).",
+                "Harold of Hadrada, King of Norway."
+              ]
+            },
+            {
+              "heading": "Their motives (arguments / claims): A. Harold of Godwinson",
+              "body": "Each contestant had their own claims. Harold of Godwinson’s were:",
+              "bullets": [
+                "He had no royal blood but was supported by the Witan.",
+                "He came from a powerful Anglo-Saxon family.",
+                "He had proven his ability and bravery."
+              ]
+            },
+            {
+              "heading": "Their motives: B. William, Duke of Normandy",
+              "body": "William’s claims were:",
+              "bullets": [
+                "He claimed he was a relative of King Edward (his cousin).",
+                "He claimed that King Edward promised him the throne.",
+                "Harold promised him not to try to take the throne during his visit to William in 1064."
+              ],
+              "note": "Harold didn’t deny William’s claim, but said he was forced, and because it was made unwillingly, he was not tied to it."
+            },
+            {
+              "heading": "Their motives: C. Harold of Hadrada",
+              "body": "Harold of Hadrada’s claims were:",
+              "bullets": [
+                "He was king.",
+                "He had the Danes’ support."
+              ]
+            },
+            {
+              "heading": "The decisive battle",
+              "body": "Harold was met by two dangers in 1066:",
+              "bullets": [
+                "By Hadrada (north): he won the battle and defeated the Danes in Yorkshire (Stamford Bridge).",
+                "By William (south): he lost and was killed during the battle."
+              ]
+            },
+            {
+              "heading": "Factors for Godwinson’s defeat",
+              "body": "The reasons for his defeat were:",
+              "bullets": [
+                "The attack was sudden and followed the first one immediately.",
+                "He didn’t wait for his whole army (the Anglo-Saxon army, the fyrd) to gather.",
+                "His army men were tired, but had no time to wait, since they marched to the south as soon as possible.",
+                "He thought he could beat them because William’s army was small.",
+                "The Norman soldiers were better armed, better organised and were mounted on horses."
+              ],
+              "memoryTip": "Sudden attack, no time to gather, tired army, underestimated William, and better-armed Normans on horses."
+            },
+            {
+              "heading": "After the battle",
+              "body": "After William’s win:",
+              "bullets": [
+                "He marched to London with his army.",
+                "London gave in quickly when he began to burn villages outside the city.",
+                "He was crowned king in Edward’s Westminster Abbey church, on Christmas Day, in 1066."
+              ]
+            },
+            {
+              "heading": "How the Norman conquest changed Britain",
+              "body": "The Norman invasion gave birth to a new era of Britain. It launched:",
+              "bullets": [
+                "Brutality",
+                "Absoluteness"
+              ],
+              "note": "It started when William was crowned, due to the Anglo-Saxon rebellion that lasted 5 years until 1070. The Norman army burned down every village, William took control, and the whole north was burned."
+            }
+          ],
+          "cheat": [
+            "The Normans: people from Normandy (northern France), the children and grandchildren of Vikings; they became French in language and Christian in religion.",
+            "Cnut died in 1035 and his son in 1040, which sparked an era of uncertainty until Edward the Confessor ascended the throne.",
+            "Edward was childless, so three claimants lined up: Harold of Godwinson, William Duke of Normandy, and Harold of Hadrada (King of Norway).",
+            "Harold of Godwinson: no royal blood, but supported by the Witan, from a powerful Anglo-Saxon family.",
+            "William claimed to be Edward’s cousin, said Edward promised him the throne, and said Harold promised not to take it (1064 visit).",
+            "In 1066, Harold beat Hadrada at Stamford Bridge (north) but lost to William (south) and was killed.",
+            "Harold lost because of a sudden attack, a tired army that didn’t wait to gather, underestimating William, and better-armed Normans on horses.",
+            "William was crowned in Westminster Abbey on Christmas Day, 1066.",
+            "The conquest launched brutality and absoluteness; the Anglo-Saxon rebellion lasted 5 years until 1070 and the north was burned."
+          ],
+          "practice": [
+            {
+              "term": "The Normans",
+              "definition": "People from Normandy in northern France, the children and grandchildren of Vikings who had captured and settled there.",
+              "example": "They became French in language and Christian in religion, but were still known for their fighting skills."
+            },
+            {
+              "term": "The fyrd",
+              "definition": "The Anglo-Saxon army.",
+              "example": "Harold didn’t wait for his whole army (the fyrd) to gather before facing William."
+            },
+            {
+              "term": "The Witan",
+              "definition": "The king’s council, whose support Harold of Godwinson had.",
+              "example": "The Witan accepted Edward as king because they feared chaos."
+            }
+          ],
+          "lectureNumber": 6
+        },
+        {
+          "id": "civ-feudalism",
+          "title": "National Policy and the Succession Issue (1066–)",
+          "tag": "1066 ONWARDS",
+          "source": "CIV L1 s1 lessons · handwritten notes, pp. 10–11",
+          "summary": "Feudalism: its definition, origins, hierarchy and homage, plus William’s land policy, taxation, the Domesday Book and the changes to the court and the Witan.",
+          "sections": [
+            {
+              "heading": "Feudalism: definition",
+              "body": "A system in medieval Europe where lords owned land, and vassals worked the land in exchange for protection and other services."
+            },
+            {
+              "heading": "Who introduced it?",
+              "body": "Once King William I was crowned, he introduced it."
+            },
+            {
+              "heading": "Why did he introduce it?",
+              "body": "To get the total submission of the people and to fight against rebellion."
+            },
+            {
+              "heading": "Feudalism was based on",
+              "body": "Confiscation of lands from the natives, to give them to the French nobles, William’s supporters and subordinates."
+            },
+            {
+              "heading": "How land was divided",
+              "body": "William was careful in the way he gave land to his nobles. He gave them land between the borders and made sure they were scattered. Of all the farmland in England, he had given:",
+              "bullets": [
+                "1/2 to the Norman nobles.",
+                "1/4 to the church (to ensure loyalty).",
+                "1/5 to himself.",
+                "Whenever a new area of land was captured, he gave small, separate pieces of land in different parts of the country, so that no noble could gather his fighting men easily or quickly rebel.",
+                "He gave them lands in troublesome borders."
+              ]
+            },
+            {
+              "heading": "Origins of feudalism",
+              "body": "Feudalism comes from the French word “feu”, which the Normans used to refer to land held in return for duty or service to a lord.",
+              "bullets": [
+                "The basis of feudal society was the holding of land.",
+                "Its main purpose was that all land was owned by the King, but it was held by others called “vassals”, in return for services and goods.",
+                "The King gave large estates to his main nobles in return for a promise to serve him in war for up to forty days."
+              ]
+            },
+            {
+              "heading": "Feudalism: the social hierarchy",
+              "body": "With the rise of feudalism, Britain saw a division of people into classes. Society became made up of four main classes:",
               "diagram": {
-                "title": "Feudal social hierarchy",
+                "title": "Feudalism social hierarchy",
                 "tiers": [
                   "King",
                   "Barons",
@@ -1506,49 +2275,89 @@ window.STUDIFY_DATA = {
                     "up": "Food and services"
                   }
                 ],
-                "explain": "Land passes down the pyramid: the King grants land to the Barons, the Barons to the Knights, and the Knights to the Villeins. In return, service passes back up: the Barons give the King money and knights, the Knights give the Barons support and military protection, and the Villeins give the Knights food and services."
+                "explain": "Land passes down the pyramid: the King grants land to the Barons, the Barons to the Knights, and the Knights to the Villeins. In return, the Barons give the King money and knights, the Knights give the Barons support and military protection, and the Villeins give the Knights food and services."
               }
             },
             {
-              "heading": "Homage and obligations",
-              "body": "Homage was the process in which a person pledged loyalty and service to their lord. A vassal knelt before the lord and made a formal pledge. There was also service in war for a period of up to forty days."
+              "heading": "Two basic principles of feudalism",
+              "body": "There were two basic principles:",
+              "bullets": [
+                "Every man had a lord.",
+                "Every lord had a land."
+              ],
+              "note": "The King was connected through this chain of people to the lowest man of the country. At each level, a man had to promise loyalty and service to his lord through homage."
+            },
+            {
+              "heading": "The homage",
+              "body": "The homage is the process each level, except the King, takes to pledge loyalty to their lord. It was usually done with the lord sitting on a chair and his vassal kneeling before him, his hands clasped between those of his lord.",
+              "memoryTip": "Homage = kneel before the lord, hands clasped between the lord’s hands."
+            },
+            {
+              "heading": "When a noble died",
+              "body": "If a noble died, usually his son took over after receiving the permission of the King and making a special payment. Unless he was a child, the King would often take the produce of the estate until the boy was old enough to look after the estate himself."
+            },
+            {
+              "heading": "Taxation and Fascism: to reduce the land distributed",
+              "body": "William thought about building forts and reducing the villages’ lands by building them directly on their land, to watch out for raids and rebel revolt. He took all the measures to protect himself, since he was an outsider."
+            },
+            {
+              "heading": "Taxation and Fascism: to enlarge his riches (plan economy)",
+              "body": "William gave out land all over England to his nobles. By 1086, he wanted to know:",
+              "bullets": [
+                "Exactly who owned each piece of land.",
+                "How much it was worth.",
+                "How much was produced.",
+                "How much he could tax them."
+              ],
+              "note": "He therefore sent a team to administer a complete economic survey of England. At each settlement, these kinds of questions were asked: How much land was there? Who owned it? How many families, ploughs and sheep were there?"
             },
             {
               "heading": "The Domesday Book",
-              "body": "William’s survey of England in 1086 was known as the Domesday Book. The survey aimed to record who owned each piece of land, its value, how much it produced, and how much tax could be collected. Questions included the amount of land, who owned it, and the numbers of families, ploughs, and sheep."
+              "body": "This kind of research was one of a kind in Europe and unpopular with its people, because it reminded them of judgement day or “doom”, which was on the walls of their churches. That is why they called it the “Domesday” Book.",
+              "memoryTip": "Domesday = “doom”: the survey reminded people of judgement day."
             },
             {
-              "heading": "Changes to the court and Witan",
-              "body": "William changed the English court to strengthen his power and replaced Witan elders with French nobles from Normandy."
+              "heading": "He divided the court and the Witan",
+              "body": "In an effort to strengthen his power, William made great changes to the English court:",
+              "bullets": [
+                "Witan: he replaced all of the Witan ealdormen with French nobles from Normandy."
+              ]
             }
           ],
           "cheat": [
-            "Feudalism = landholding in return for protection and services.",
-            "William I introduced feudalism after his coronation.",
-            "Hierarchy shown: King → Barons → Knights → Villeins.",
-            "Two principles: every man had a lord; every lord had land.",
-            "Homage = formal pledge of loyalty and service to a lord.",
-            "The Domesday Book was a survey conducted in 1086 to record land ownership, value, production, and taxation.",
-            "William replaced Witan elders with French nobles from Normandy."
+            "Feudalism: a medieval European system where lords owned land and vassals worked it in exchange for protection and other services.",
+            "William I introduced it after being crowned, to get total submission and fight rebellion, by confiscating land from the natives.",
+            "Land division: 1/2 to the Norman nobles, 1/4 to the church (to ensure loyalty), 1/5 to himself, in scattered pieces so no noble could rebel.",
+            "“Feudalism” comes from the French word “feu”; vassals served the King in war for up to forty days.",
+            "Hierarchy: King → Barons → Knights → Villeins. Two principles: every man had a lord; every lord had a land.",
+            "Homage: pledging loyalty to a lord, kneeling with hands clasped between the lord’s hands.",
+            "A noble’s son took over with the King’s permission and a special payment; if he was a child, the King took the estate’s produce.",
+            "By 1086 William ordered a complete economic survey: who owned each piece of land, its worth, its production, and how much he could tax. It was called the Domesday Book.",
+            "William replaced all of the Witan ealdormen with French nobles from Normandy."
           ],
           "practice": [
             {
               "term": "Feudalism",
-              "definition": "A medieval system in which lords held land and vassals provided service in return for land, protection, and other obligations.",
-              "example": "King, Barons, Knights, and Villeins form the hierarchy."
+              "definition": "A system in medieval Europe where lords owned land, and vassals worked the land in exchange for protection and other services.",
+              "example": "King, Barons, Knights and Villeins formed the hierarchy."
             },
             {
               "term": "Homage",
-              "definition": "A formal process in which a person pledged loyalty and service to their lord.",
-              "example": "A vassal kneeled before the lord to make the pledge."
+              "definition": "The process each level, except the King, takes to pledge loyalty to their lord.",
+              "example": "The vassal knelt before the lord with his hands clasped between those of his lord."
             },
             {
-              "term": "Domesday Book",
-              "definition": "A survey of England conducted in 1086 to record land ownership, value, production, and information relevant to taxation.",
-              "example": "The survey asked questions about land, owners, families, ploughs, and sheep."
+              "term": "The Domesday Book",
+              "definition": "The name given to William’s complete economic survey of England, done by 1086.",
+              "example": "It recorded who owned each piece of land, its worth, its production and how much William could tax."
+            },
+            {
+              "term": "Vassals",
+              "definition": "Those who held land owned by the King, in return for services and goods.",
+              "example": "Barons, knights and villeins."
             }
           ],
-          "lectureNumber": 6
+          "lectureNumber": 7
         }
       ],
       "exercises": [
@@ -1563,33 +2372,85 @@ window.STUDIFY_DATA = {
             "The Republic of Ireland"
           ],
           "answer": 3,
-          "explanation": "The Republic of Ireland is a separate country and is not part of the UK."
+          "explanation": "The Republic of Ireland is a separate country and is part of the European Union, unlike the UK."
         },
         {
           "id": "civ-ex2",
+          "title": "Match the tribe",
+          "prompt": "Which Celtic tribe lived in modern-day France and was also conquered by the Romans?",
+          "options": [
+            "The Britons",
+            "The Gauls",
+            "The Gaelic",
+            "The Jutes"
+          ],
+          "answer": 1,
+          "explanation": "The Gauls lived in modern-day France and were also conquered by the Romans."
+        },
+        {
+          "id": "civ-ex3",
           "title": "Put the events in order",
-          "prompt": "Which Roman attempt came first?",
+          "prompt": "Which Roman attempt to invade Britain came first?",
           "options": [
             "Claudius in 43 AD",
             "Caesar in 54 BC",
             "Caesar in 55 BC",
-            "Alfred’s campaign"
+            "Alfred in 886 CE"
           ],
           "answer": 2,
-          "explanation": "Caesar’s first attempt was in 55 BC, followed by the second attempt in 54 BC."
+          "explanation": "Caesar’s first attempt was in 55 BC, followed by the second in 54 BC. Claudius succeeded in 43 AD."
         },
         {
-          "id": "civ-ex3",
+          "id": "civ-ex4",
           "title": "Match the term",
-          "prompt": "Which term means a formal pledge of loyalty and service to a lord?",
+          "prompt": "Which term means a county, a territorial division within a country?",
           "options": [
+            "Manor",
             "Shire",
-            "Homage",
-            "Burh",
-            "Druid"
+            "Burgh",
+            "Earldom"
           ],
           "answer": 1,
-          "explanation": "Homage is a pledge of loyalty and service."
+          "explanation": "A shire is a county. A sheriff was the king’s local administrator over it."
+        },
+        {
+          "id": "civ-ex5",
+          "title": "Who am I?",
+          "prompt": "Who was the King of Wessex who won a decisive battle in 878 CE and recaptured London in 886 CE?",
+          "options": [
+            "Athelstan",
+            "Cnut",
+            "Alfred the Great",
+            "Ethelred II"
+          ],
+          "answer": 2,
+          "explanation": "Alfred the Great was the only king of his time strong enough to keep the Vikings at bay."
+        },
+        {
+          "id": "civ-ex6",
+          "title": "Who is the claimant?",
+          "prompt": "Which claimant said that King Edward had promised him the throne?",
+          "options": [
+            "Harold of Godwinson",
+            "William, Duke of Normandy",
+            "Harold of Hadrada",
+            "Cnut"
+          ],
+          "answer": 1,
+          "explanation": "William, Duke of Normandy claimed Edward was his cousin and promised him the throne."
+        },
+        {
+          "id": "civ-ex7",
+          "title": "Match the term",
+          "prompt": "Which term means pledging loyalty to a lord, with the vassal kneeling and his hands clasped between those of the lord?",
+          "options": [
+            "Homage",
+            "Danegeld",
+            "Domesday",
+            "Witan"
+          ],
+          "answer": 0,
+          "explanation": "Homage is the process each level, except the King, takes to pledge loyalty to their lord."
         }
       ],
       "planned": []

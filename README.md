@@ -4,7 +4,7 @@ A mobile-first static revision website designed for GitHub Pages. The current bu
 
 - Dark Emerald Depth and light Porcelain Mint themes.
 - Homepage identifying the audience: First Year · English Studies · Algeria · Academic Year 2026/2027.
-- Numbered lecture sequences for Literature S1 (Lectures 1–4), Civilization S1 (Lectures 1–6), and TTU S1 (Lectures 1–8, with Lecture 7 explicitly marked missing).
+- Numbered lecture sequences for Literature S1 (Lectures 1–4), Civilization S1 (Lectures 1–7), and TTU S1 (Lectures 1–8, with Lecture 7 explicitly marked missing).
 - Source-grounded lecture pages, Revision Sheets, written practice with hidden model answers, lesson quizzes, and comprehensive subject quizzes. Literature includes the four supplied illustrated lecture sheets as supplementary learning sources.
 - Occasional lilac key-idea cards and concise memory tricks in lectures, without turning every paragraph into a callout.
 - Clear green correct-answer and red incorrect-answer feedback in quizzes and exercises.
@@ -39,10 +39,10 @@ Progress is stored through the isolated `storage.js` adapter in `localStorage` o
 ## Content coverage and source limitations
 
 - **Literature S1:** Lecture 1 combines the supplied introduction-to-literature infographic with the literary forms and genres lecture summary. Lecture 2 covers elements of fiction, Lecture 3 covers the short story, and Lecture 4 covers figurative language. The four additional infographics were supplied as supplementary course sources. Poetry is explicitly marked as left for Semester 2 in the supplied programme and is therefore not numbered as an available Semester 1 lecture.
-- **Civilization S1:** content is transcribed and organized from handwritten class notes. Some handwriting is difficult to read and the notes are not a clean official programme PDF; verify the original notebook before relying on uncertain details.
+- **Civilization S1:** seven lectures in the exact order of the handwritten class notes: 1 Civilization Generally, 2 The Celts, 3 The Romans (43–430 AD), 4 The Anglo-Saxons (430–853 AD), 5 The Viking Invasion of Britain and the Question of Kingship (853–1040), 6 The Norman Invasion of Britain and the Succession Issue (1040–1066), 7 National Policy and the Succession Issue (1066–). Content is transcribed and organized from the notes. Some handwriting is difficult to read and the notes are not a clean official programme PDF; verify the original notebook before relying on uncertain details.
 - **TTU S1:** the supplied e-learning screenshots provide the course introduction/objectives (Lecture 1) and prerequisites (Lecture 2); the PDFs are numbered Lectures 3, 4, 5, 6, and 8. Lecture 7 is explicitly shown with a red MISSING badge because it does not appear in the official e-learning course materials supplied for this project. No Lecture 7 content has been invented. The references screenshot is not presented as a lecture.
 
-This updated build includes 108 multiple-choice questions and 9 short interactive exercises, based on the supplied course files and supplementary lecture infographics. Question banks are intentionally modest. The interface prioritizes unseen questions, then the least recently encountered questions. The current per-lesson pools do not guarantee five full attempts without repetition; more source-grounded questions should be added as further course materials become available.
+The Civilization pool alone now holds 108 multiple-choice questions across its 7 lectures (the Literature and TTU pools are unchanged), plus short interactive exercises, based on the supplied course files and supplementary lecture infographics. Question banks are intentionally modest. The interface prioritizes unseen questions, then the least recently encountered questions. The current per-lesson pools do not guarantee five full attempts without repetition; more source-grounded questions should be added as further course materials become available.
 
 ## Structure
 
