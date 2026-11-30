@@ -6,6 +6,9 @@ A mobile-first static revision website designed for GitHub Pages. The current bu
 - Homepage identifying the audience: First Year · English Studies · Algeria · Academic Year 2026/2027.
 - Numbered lecture sequences for Literature S1 (Lectures 1–4), Civilization S1 (Lectures 1–6), and TTU S1 (Lectures 1–8, with Lecture 7 explicitly marked missing).
 - Source-grounded lecture pages, revision cheat sheets, written practice with hidden model answers, lesson quizzes, and comprehensive subject quizzes. Literature includes the four supplied illustrated lecture sheets as supplementary learning sources.
+- Occasional lilac key-idea cards and concise memory tricks in lectures, without turning every paragraph into a callout.
+- Clear green correct-answer and red incorrect-answer feedback in quizzes and exercises.
+- Entire lecture rows are clickable, including on mobile.
 - Browser-local quiz history, answer exposure counts, scores, and a short revision queue for missed questions.
 - PWA manifest and service worker for installability and basic offline caching.
 - A Credits section as the final section of the homepage.

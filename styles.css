@@ -13,3 +13,30 @@
 
 /* Clearly distinguish the unavailable TTU Lecture 7 without making it look like a normal lesson. */
 .missing-badge{display:inline-flex;align-items:center;border:1px solid #d94b55;background:rgba(217,75,85,.12);color:#d94b55;border-radius:999px;padding:4px 9px;font-size:8px;font-weight:800;letter-spacing:1.1px}.missing-lecture .lesson-num{color:#d94b55}.missing-lecture h3{color:var(--text)}.missing-lecture .lesson-row-main p{max-width:680px}.missing-symbol{color:#d94b55;font-weight:700;font-size:18px}.planned-lecture .lesson-num{opacity:.7}
+
+/* Study aids: occasional warm-lilac highlights add a visual cue without changing the Studify palette. */
+.definition-card{margin:13px 0 14px;padding:15px 17px 13px;border:1px solid #d7c5f2;border-left:4px solid #a98ade;border-radius:12px;background:#f1eafb;color:#29213a;box-shadow:0 5px 18px rgba(91,63,135,.07)}
+.definition-card .callout-label{display:block;margin-bottom:5px;color:#7654a6;font-size:9px;font-weight:800;letter-spacing:1.25px}
+.definition-card p{margin:0;color:#29213a;font-size:13px;line-height:1.75}
+.memory-card{display:flex;align-items:flex-start;gap:11px;margin:13px 0 5px;padding:12px 14px;border:1px solid color-mix(in srgb,#e7b65c 45%,var(--line));border-radius:11px;background:color-mix(in srgb,#f5c86f 13%,var(--surface));}
+.memory-icon{flex:0 0 25px;width:25px;height:25px;display:grid;place-items:center;border-radius:8px;background:#f5d994;color:#684a13;font-size:14px}
+.memory-card b{display:block;color:var(--text);font-size:10px;letter-spacing:.3px;margin:1px 0 3px}
+.memory-card p{margin:0;color:var(--muted);font-size:11px;line-height:1.65}
+/* Quiz feedback uses unmistakable green/red states, separate from the brand emerald. */
+.answer-option.is-correct,.exercise-option.is-correct{border-color:#16b85b!important;background:rgba(22,184,91,.14)!important;box-shadow:inset 0 0 0 1px rgba(22,184,91,.12)}
+.answer-option.is-correct .option-letter,.exercise-option.is-correct>span{background:#16b85b;color:#fff}
+.answer-option.is-wrong,.exercise-option.is-wrong{border-color:#e5484d!important;background:rgba(229,72,77,.13)!important;box-shadow:inset 0 0 0 1px rgba(229,72,77,.12)}
+.answer-option.is-wrong .option-letter,.exercise-option.is-wrong>span{background:#e5484d;color:#fff}
+.feedback-title.correct,.exercise-feedback .correct{color:#16b85b!important}
+.feedback-title.incorrect,.exercise-feedback .incorrect{color:#e5484d!important}
+.quiz-feedback:has(.feedback-title.correct),.exercise-feedback:has(.correct){border:1px solid rgba(22,184,91,.35);background:rgba(22,184,91,.09)}
+.quiz-feedback:has(.feedback-title.incorrect),.exercise-feedback:has(.incorrect){border:1px solid rgba(229,72,77,.35);background:rgba(229,72,77,.09)}
+.review-status.correct{color:#16b85b;background:rgba(22,184,91,.14)}
+.review-status.incorrect{color:#e5484d;background:rgba(229,72,77,.13)}
+/* Make the complete lecture row an easy, accessible tap target. */
+.lesson-row-link{color:inherit;cursor:pointer;border-radius:12px;padding-left:10px;padding-right:10px;margin-left:-10px;margin-right:-10px;transition:background .18s,border-color .18s,transform .18s}
+.lesson-row-link:hover{background:color-mix(in srgb,var(--accent) 7%,var(--surface));transform:translateX(3px)}
+.lesson-row-link:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.lesson-row-link .row-arrow{display:grid;place-items:center;width:30px;height:30px;border:1px solid var(--line);border-radius:50%;color:var(--accent);font-size:16px;transition:background .18s,color .18s}
+.lesson-row-link:hover .row-arrow{background:var(--accent);color:#05231d}
+.credits-note{font-size:11px!important;color:var(--muted)!important}
