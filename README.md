@@ -59,6 +59,8 @@ The two provided visual reference images are included as design reference files 
 
 ## Learning supports
 
+Civilization lectures underline dates (`.date-mark`, applied at render time in `app.js`) and show hierarchy diagrams for the Celtic, Roman, Anglo-Saxon and feudal systems. A diagram is defined as a `diagram` object on its section in `data.js` and appears directly after that section.
+
 Lectures use selective memory cues, neutral side-by-side comparison tables, and lightly highlighted concrete examples where they clarify course material. Quizzes and exercises continue to provide active recall. These additions are clearly supplementary and do not replace the supplied course content.
 
 

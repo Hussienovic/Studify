@@ -227,7 +227,7 @@ window.STUDIFY_DATA = {
             },
             {
               "heading": "Literature and its two major forms",
-              "note": "The lecture states that first-year study will focus primarily on fiction.",
+              "note": "First-year study will focus primarily on fiction.",
               "comparison": {
                 "title": "Fiction vs. non-fiction",
                 "headers": [
@@ -248,7 +248,7 @@ window.STUDIFY_DATA = {
             },
             {
               "heading": "Prose, drama, and verse",
-              "note": "The source describes tragedy and comedy as the two major types of drama."
+              "note": "Tragedy and comedy are the two major types of drama."
             }
           ],
           "subtitle": "",
@@ -466,7 +466,7 @@ window.STUDIFY_DATA = {
             "Point of view = narrative perspective; first person uses “I”, third person uses “he/she/they”.",
             "Dynamic characters change; static characters stay the same.",
             "External conflict may be character vs. character, society, nature, or technology.",
-            "The supplementary infographic identifies second-person narration with “you”."
+            "Second-person narration uses “you”."
           ],
           "practice": [
             {
@@ -725,7 +725,7 @@ window.STUDIFY_DATA = {
           "cheat": [
             "A short story is a brief fictional narrative with few characters and a focused plot.",
             "Common characteristics: short length, few characters, one central conflict, one focused theme, and a surprising or satisfying ending.",
-            "Types shown in the infographic: fictional, realistic, fantastic, detective, and satirical.",
+            "Types: fictional, realistic, fantastic, detective, and satirical.",
             "Use the six elements of fiction to analyse a short story.",
             "Plot stages: exposition → rising action → climax → falling action → resolution.",
             "Point of view: first person (“I”), second person (“you”), third person (“he/she/they”)."
@@ -734,7 +734,7 @@ window.STUDIFY_DATA = {
             {
               "term": "Short story",
               "definition": "A brief fictional narrative with a limited number of characters and a focused plot.",
-              "example": "“The Gift” by O. Henry, as named in the supplied infographic."
+              "example": "“The Gift” by O. Henry."
             },
             {
               "term": "Climax",
@@ -743,7 +743,7 @@ window.STUDIFY_DATA = {
             },
             {
               "term": "Satirical short story",
-              "definition": "A type of short story described in the infographic as humorous and critical.",
+              "definition": "A type of short story that is humorous and critical.",
               "example": "A story that uses humour to criticize something."
             }
           ],
@@ -752,10 +752,10 @@ window.STUDIFY_DATA = {
               "heading": "The plot structure",
               "memoryTip": "Remember the five stages in order: E–R–C–F–R — Exposition, Rising action, Climax, Falling action, Resolution.",
               "example": {
-                "title": "Example from the supplied infographic",
+                "title": "Example",
                 "text": "A girl finds a lost wallet and returns it. The story follows a problem and ends happily."
               },
-              "note": "The infographic illustrates this with a girl who finds a lost wallet and returns it; the story ends happily."
+              "note": "This is illustrated by a girl who finds a lost wallet and returns it; the story ends happily."
             }
           ],
           "subtitle": "Reading, Analysing and Applying the Elements",
@@ -968,7 +968,7 @@ window.STUDIFY_DATA = {
             "Hyperbole = deliberate exaggeration; understatement = making something seem less important.",
             "Oxymoron = joining contradictory words.",
             "Synecdoche = using a part to represent the whole.",
-            "The supplied infographic examples include “Time is a thief” (metaphor), “The wind whispered” (personification), and “Bitter sweet” (oxymoron)."
+            "Examples include “Time is a thief” (metaphor), “The wind whispered” (personification), and “Bitter sweet” (oxymoron)."
           ],
           "practice": [
             {
@@ -1067,8 +1067,8 @@ window.STUDIFY_DATA = {
               }
             },
             {
-              "heading": "Examples from the supplementary infographic",
-              "note": "The original lecture PDF also discusses synecdoche using “young brains” to mean students. The programme lists metonymy/synecdoche, but the supplied lecture pages do not provide a full explanation of metonymy."
+              "heading": "Examples",
+              "note": "Synecdoche is also illustrated by “young brains”, meaning students."
             }
           ],
           "subtitle": "Interpreting Figures of Speech in Context",
@@ -1079,7 +1079,7 @@ window.STUDIFY_DATA = {
         {
           "id": "lit-ex1",
           "title": "Classify the form",
-          "prompt": "Which of these is an example of non-fiction in the supplied lecture?",
+          "prompt": "Which of these is an example of non-fiction?",
           "options": [
             "A novel",
             "A political essay",
@@ -1087,7 +1087,7 @@ window.STUDIFY_DATA = {
             "A play"
           ],
           "answer": 1,
-          "explanation": "The lecture names political essays and biographies as examples of non-fiction."
+          "explanation": "Political essays and biographies are examples of non-fiction."
         },
         {
           "id": "lit-ex2",
@@ -1100,7 +1100,7 @@ window.STUDIFY_DATA = {
             "Non-fiction"
           ],
           "answer": 2,
-          "explanation": "The lecture defines verse as writing arranged in lines rather than paragraphs."
+          "explanation": "Verse is writing arranged in lines rather than paragraphs."
         },
         {
           "id": "lit-ex3",
@@ -1113,13 +1113,13 @@ window.STUDIFY_DATA = {
             "Understatement"
           ],
           "answer": 0,
-          "explanation": "The sun is given a human action: staring. The lecture uses this as its personification example."
+          "explanation": "The sun is given a human action: staring. This is an example of personification."
         }
       ],
       "planned": [
         {
           "title": "Poetry",
-          "note": "The supplied programme marks this lesson as left for Semester 2. It is not included as an available Semester 1 lecture."
+          "note": "This lesson is left for Semester 2. It is not included as an available Semester 1 lecture."
         }
       ]
     },
@@ -1144,18 +1144,18 @@ window.STUDIFY_DATA = {
           "sections": [
             {
               "heading": "Language families",
-              "body": "The notes describe language families as groups of languages related through a common ancestry and sharing similarities.",
+              "body": "Language families are groups of languages related through a common ancestry and sharing similarities.",
               "bullets": [
                 "Structural features",
                 "Phonetic features",
                 "Lexical features",
-                "Grammar, vocabulary, and sound systems are mentioned as ways of identifying similarities."
+                "Grammar, vocabulary, and sound systems are ways of identifying similarities."
               ],
-              "note": "The notes give the Indo-European family as an example, divided into Anglo-Saxon and Latin branches."
+              "note": "The Indo-European family is an example, divided into Anglo-Saxon and Latin branches."
             },
             {
               "heading": "The British Isles and the UK",
-              "body": "The notes distinguish Ireland, Great Britain, and the United Kingdom.",
+              "body": "Ireland, Great Britain, and the United Kingdom are distinguished as follows:",
               "bullets": [
                 "Ireland: the island containing the Republic of Ireland and Northern Ireland.",
                 "Great Britain: the larger island containing England, Scotland, and Wales.",
@@ -1165,22 +1165,31 @@ window.STUDIFY_DATA = {
             },
             {
               "heading": "The Celts",
-              "body": "The class notes describe the Celts as people who came to Britain from Central Europe around 2000–430 BC. They record physical and psychological characteristics in the notes, and identify three groups:",
+              "body": "The Celts were people who came to Britain from Central Europe around 2000–430 BC. Physical and psychological characteristics are recorded, and three groups are identified:",
               "bullets": [
-                "The Picts: described in the notes as living in northern Britain and later conquered by the Romans.",
+                "The Picts: living in northern Britain and later conquered by the Romans.",
                 "The Britons: indigenous Celtic groups that inhabited Great Britain.",
-                "The Gaels: associated in the notes with Scotland, Ireland, and the Isle of Man."
+                "The Gaels: associated with Scotland, Ireland, and the Isle of Man."
               ]
             },
             {
               "heading": "Celtic achievements and society",
-              "body": "The notes group Celtic achievements into several aspects:",
+              "body": "Celtic achievements are grouped into several aspects:",
               "bullets": [
-                "Religious: Druids are described as high-ranking members of Celtic religious and political society, associated with sacrifice and organizing festivals.",
-                "Political: the notes describe a council consisting of the chief and elders, alongside common people.",
-                "Economic: trade networks, metalworking, craftsmanship, and iron tools are mentioned.",
-                "Social and cultural: agriculture, defensive structures, oral tradition, storytelling, and a shared language are noted."
-              ]
+                "Religious: Druids are high-ranking members of Celtic religious and political society, associated with sacrifice and organizing festivals.",
+                "Political: a council consisting of the chief and elders, alongside common people.",
+                "Economic: trade networks, metalworking, craftsmanship, and iron tools.",
+                "Social and cultural: agriculture, defensive structures, oral tradition, storytelling, and a shared language."
+              ],
+              "diagram": {
+                "title": "Celtic tribal political structure",
+                "tiers": [
+                  "Chief",
+                  "Council (elders)",
+                  "Common People"
+                ],
+                "explain": "The Celts had a tribal system of government. The chief stands at the top, the council made up of elders sits in the middle, and the common people form the base. It was a tribal system rather than a formal hierarchy, so the pyramid simply shows how the three groups were arranged."
+              }
             }
           ],
           "cheat": [
@@ -1188,19 +1197,19 @@ window.STUDIFY_DATA = {
             "Great Britain = England + Scotland + Wales.",
             "UK = Great Britain + Northern Ireland.",
             "Republic of Ireland is separate from the UK.",
-            "The notes identify Picts, Britons, and Gaels as Celtic groups.",
-            "Druids are described as high-ranking religious and political figures."
+            "Picts, Britons, and Gaels are identified as Celtic groups.",
+            "Druids are high-ranking religious and political figures."
           ],
           "practice": [
             {
               "term": "Great Britain",
               "definition": "The larger island containing England, Scotland, and Wales.",
-              "example": "The notes list London, Edinburgh, and Cardiff as the respective capitals."
+              "example": "London, Edinburgh, and Cardiff are the respective capitals."
             },
             {
               "term": "Language family",
               "definition": "A group of languages related through common ancestry and sharing similarities.",
-              "example": "The notes use the Indo-European family as an example."
+              "example": "The Indo-European family is an example."
             }
           ],
           "lectureNumber": 1
@@ -1214,20 +1223,20 @@ window.STUDIFY_DATA = {
           "sections": [
             {
               "heading": "Roman Britain",
-              "body": "The notes describe the Romans as an ancient civilization originating on the Italian Peninsula. They state that Roman forces invaded Britain in the 1st century AD and that the Romans remained for centuries."
+              "body": "The Romans were an ancient civilization originating on the Italian Peninsula. Roman forces invaded Britain in the 1st century AD, and the Romans remained for centuries."
             },
             {
               "heading": "Reasons for invading",
-              "body": "The notes identify a main reason and additional motivations:",
+              "body": "A main reason and additional motivations are identified:",
               "bullets": [
                 "Main reason: support for the Gauls (in modern France) against the Celts of Gaul, with food and protection sought in their lands.",
                 "Additional reasons: securing natural resources including minerals, controlling trade routes and access to natural harbours, and expanding the Roman Empire’s territorial domain.",
-                "The notes also mention socializing borders and protecting against other potential invaders."
+                "Also: socializing borders and protecting against other potential invaders."
               ]
             },
             {
               "heading": "Celtic resistance and Roman campaigns",
-              "body": "The notes say Celtic resistance was affected by divisions among tribes and a lack of unity and coordination. They describe Roman strategic manipulation of rivalries and mention three attempts:",
+              "body": "Celtic resistance was affected by divisions among tribes and a lack of unity and coordination. The Romans strategically manipulated rivalries, and there were three attempts:",
               "bullets": [
                 "First attempt: 55 BC, by Julius Caesar; ended in failure.",
                 "Second attempt: 54 BC, by Julius Caesar; ended in failure.",
@@ -1236,32 +1245,43 @@ window.STUDIFY_DATA = {
             },
             {
               "heading": "Effects of Roman rule",
-              "body": "The notes list political, social, cultural, economic, and religious effects.",
+              "body": "The effects were political, social, cultural, economic, and religious.",
               "bullets": [
                 "Political: administrative divisions, Roman citizenship for some people, Roman laws, and military fortifications including Hadrian’s Wall.",
                 "Social: public works such as roads, bridges, aqueducts, water supplies, and sanitation; a hierarchical system.",
                 "Cultural: spread of Roman culture and language, construction of theatres and coliseums, and Latin influence.",
                 "Economic: currency, public works supporting trade and transport, agricultural productivity, and administration of resources and finances.",
-                "Religious: Roman beliefs and practices spread; the notes mention Christianity being introduced in the 4th century under Emperor Constantine."
-              ]
+                "Religious: Roman beliefs and practices spread; Christianity was introduced in the 4th century under Emperor Constantine."
+              ],
+              "diagram": {
+                "title": "Roman social hierarchy in Britain",
+                "tiers": [
+                  "Emperor",
+                  "General Governor",
+                  "Deputies or Senators",
+                  "Common People"
+                ],
+                "axis": "Higher rank to lower rank",
+                "explain": "Roman rule introduced a hierarchical social system. The Emperor ranked highest, followed by the general governor, then the deputies or senators, with the common people at the base. Each level ranks below the one above it."
+              }
             },
             {
               "heading": "Roman withdrawal",
-              "body": "The notes explain that the Romans left Britain as the empire faced pressures elsewhere. They describe the withdrawal as connected to defending Rome and other territories and relocating forces."
+              "body": "The Romans left Britain as the empire faced pressures elsewhere. The withdrawal was connected to defending Rome and other territories and relocating forces."
             }
           ],
           "cheat": [
-            "The notes date Caesar’s first attempt to 55 BC and second attempt to 54 BC; both failed.",
+            "Caesar’s first attempt was in 55 BC and his second attempt in 54 BC; both failed.",
             "The successful Roman invasion is dated to 43 AD under Claudius.",
-            "The notes attribute Celtic defeat partly to lack of unity and coordination.",
+            "Celtic defeat is attributed partly to lack of unity and coordination.",
             "Roman effects are grouped as political, social, cultural, economic, and religious.",
-            "Hadrian’s Wall is mentioned among military fortifications."
+            "Hadrian’s Wall is among the military fortifications."
           ],
           "practice": [
             {
               "term": "Hadrian’s Wall",
-              "definition": "A military fortification mentioned in the notes as part of Roman defensive construction in Britain.",
-              "example": "It appears in the political effects of Roman rule in the notes."
+              "definition": "A military fortification forming part of Roman defensive construction in Britain.",
+              "example": "It appears among the political effects of Roman rule."
             }
           ],
           "lectureNumber": 2
@@ -1275,43 +1295,54 @@ window.STUDIFY_DATA = {
           "sections": [
             {
               "heading": "Who were the Anglo-Saxons?",
-              "body": "The notes describe the Anglo-Saxons as groups who occupied Britain from around 430 to 853 AD. They identify three groups:",
+              "body": "The Anglo-Saxons were groups who occupied Britain from around 430 to 853 AD. Three groups are identified:",
               "bullets": [
                 "Angles",
                 "Saxons",
                 "Jutes"
               ],
-              "note": "The notes describe them as farmers and warriors."
+              "note": "They were farmers and warriors."
             },
             {
               "heading": "Reasons and effects of invasion",
-              "body": "The notes give two main reasons for invasion: seeking a mild climate and fertile land, and the decline of the Roman Empire. They describe the withdrawal of Roman forces and the displacement of Romano-Britons."
+              "body": "There were two main reasons for invasion: seeking a mild climate and fertile land, and the decline of the Roman Empire. Roman forces withdrew and the Romano-Britons were displaced."
             },
             {
               "heading": "Settlement and kingdoms",
-              "body": "The notes describe settlements across Britain and the division of England into kingdoms, including Northumbria, Mercia, and Wessex, alongside smaller kingdoms such as Sussex, Middlesex, and Essex."
+              "body": "There were settlements across Britain, and England was divided into kingdoms, including Northumbria, Mercia, and Wessex, alongside smaller kingdoms such as Sussex, Middlesex, and Essex."
             },
             {
               "heading": "Society and landholding",
-              "body": "The notes describe a hierarchy involving the king, lords or ealdormen, soldiers, and workers on the land. They also describe the manor and shire as forms of local organization.",
+              "body": "The hierarchy involved the king, lords or ealdormen, soldiers, and workers on the land. The manor and shire were also forms of local organization.",
               "bullets": [
-                "A shire is described as a county or territorial division.",
-                "A sheriff is identified as the king’s local administrator.",
-                "A manor is described as a large estate with a manor house and services.",
+                "A shire is a county or territorial division.",
+                "A sheriff is the king’s local administrator.",
+                "A manor is a large estate with a manor house and services.",
                 "The lord of the manor held local responsibilities."
-              ]
+              ],
+              "diagram": {
+                "title": "Anglo-Saxon social hierarchy",
+                "tiers": [
+                  "King",
+                  "Lords (Ealdormen)",
+                  "Soldiers",
+                  "Workers on the Land"
+                ],
+                "axis": "Higher rank to lower rank",
+                "explain": "Anglo-Saxon society was organized into a hierarchy. The king ranked highest, followed by the lords (ealdormen), then the soldiers, with the workers on the land forming the base."
+              }
             },
             {
               "heading": "Open-field system",
-              "body": "The notes describe the open-field system as an agricultural method involving shared fields and crop rotation. Land was divided into strips and used for different crops, including spring crops and autumn crops; land was also used for animals to feed on."
+              "body": "The open-field system was an agricultural method involving shared fields and crop rotation. Land was divided into strips and used for different crops, including spring crops and autumn crops; land was also used for animals to feed on."
             },
             {
               "heading": "Cultural and religious changes",
-              "body": "The notes mention days of the week named after Germanic gods and describe the Anglo-Saxons’ gradual adoption of Christianity, with differences between groups who accepted or resisted it."
+              "body": "Days of the week were named after Germanic gods, and the Anglo-Saxons gradually adopted Christianity, with differences between groups who accepted or resisted it."
             }
           ],
           "cheat": [
-            "The notes date Anglo-Saxon occupation from around 430 to 853 AD.",
+            "Anglo-Saxon occupation is dated from around 430 to 853 AD.",
             "The three groups named are Angles, Saxons, and Jutes.",
             "Kingdoms named include Northumbria, Mercia, and Wessex.",
             "The social hierarchy includes king, lords/ealdormen, soldiers, and workers.",
@@ -1321,13 +1352,13 @@ window.STUDIFY_DATA = {
           "practice": [
             {
               "term": "Shire",
-              "definition": "A county or territorial division described in the notes.",
-              "example": "The notes show shires divided into smaller administrative areas."
+              "definition": "A county or territorial division.",
+              "example": "Shires were divided into smaller administrative areas."
             },
             {
               "term": "Open-field system",
               "definition": "An agricultural method in which land was organized into shared fields and strips, with crop rotation.",
-              "example": "The notes mention spring crops, autumn crops, and land for animals."
+              "example": "It involved spring crops, autumn crops, and land for animals."
             }
           ],
           "lectureNumber": 3
@@ -1337,40 +1368,40 @@ window.STUDIFY_DATA = {
           "title": "The Vikings and the Question of Kingship",
           "tag": "VIKING AGE",
           "source": "CIV L1 s1 lessons · handwritten notes, pp. 7–8",
-          "summary": "Viking identity, raids and settlement, Anglo-Saxon resistance, and the rulers named in the notes.",
+          "summary": "Viking identity, raids and settlement, Anglo-Saxon resistance, and the rulers involved.",
           "sections": [
             {
               "heading": "Who were the Vikings?",
-              "body": "The notes describe Vikings as raiders and traders, sailors and invaders, and associate their origins mainly with Denmark and Norway. They are described as strong and skilled seafarers."
+              "body": "The Vikings were raiders and traders, sailors and invaders, and their origins are associated mainly with Denmark and Norway. They were strong and skilled seafarers."
             },
             {
               "heading": "Why did they invade?",
-              "body": "The notes distinguish explanations attributed to a professor and to the course notes: the professor’s explanation is that there was no specific motive for targeting Britain; the notes also associate raids with the search for wealth and the attraction of Britain’s resources."
+              "body": "Two explanations are distinguished: the professor’s explanation is that there was no specific motive for targeting Britain; the other explanation associates raids with the search for wealth and the attraction of Britain’s resources."
             },
             {
               "heading": "How did they invade and settle?",
-              "body": "The notes describe raids as taking place in stages, first targeting coastal areas and religious sites, then developing into wider invasion. They list early settlements and kingdoms in eastern England and later describe the Vikings taking control over much of England."
+              "body": "Raids took place in stages, first targeting coastal areas and religious sites, then developing into wider invasion. The Vikings established early settlements and kingdoms in eastern England and later took control over much of England."
             },
             {
               "heading": "Anglo-Saxon resistance",
-              "body": "The notes describe resistance and the recovery of territory under rulers including Alfred the Great and Athelstan. They mention fortifications called burhs, which were used to protect settlements and resist raids."
+              "body": "Resistance and the recovery of territory took place under rulers including Alfred the Great and Athelstan. Fortifications called burhs were used to protect settlements and resist raids."
             },
             {
               "heading": "Later rulers and succession",
-              "body": "The notes mention Edward, Cnut, and Edward the Confessor in the discussion of later kingship and succession. They describe political agreements and competing claims to the throne."
+              "body": "Later kingship and succession involved Edward, Cnut, and Edward the Confessor. There were political agreements and competing claims to the throne."
             }
           ],
           "cheat": [
-            "The notes associate Viking origins mainly with Denmark and Norway.",
-            "The notes describe Vikings as raiders, traders, sailors, and invaders.",
-            "Burhs are described as fortified settlements associated with Alfred’s defence.",
+            "Viking origins are associated mainly with Denmark and Norway.",
+            "Vikings were raiders, traders, sailors, and invaders.",
+            "Burhs were fortified settlements associated with Alfred’s defence.",
             "Alfred the Great and Athelstan are named in the discussion of Anglo-Saxon resistance and kingship."
           ],
           "practice": [
             {
               "term": "Burhs",
-              "definition": "Fortifications or fortified settlements mentioned in the notes as a defensive measure against Viking raids.",
-              "example": "The notes associate their construction with Alfred the Great."
+              "definition": "Fortifications or fortified settlements used as a defensive measure against Viking raids.",
+              "example": "Their construction is associated with Alfred the Great."
             }
           ],
           "lectureNumber": 4
@@ -1384,11 +1415,11 @@ window.STUDIFY_DATA = {
           "sections": [
             {
               "heading": "Who were the Normans?",
-              "body": "The notes describe the Normans as people from Normandy in northern France, descended from Vikings who had captured and settled in the region. Over time, they became French in language and Christian in religion, while retaining a reputation for fighting skills."
+              "body": "The Normans were people from Normandy in northern France, descended from Vikings who had captured and settled in the region. Over time, they became French in language and Christian in religion, while retaining a reputation for fighting skills."
             },
             {
               "heading": "The succession issue",
-              "body": "After Cnut’s death in 1035 and the death of his son shortly afterwards, the notes describe a period of uncertainty. Edward the Confessor later ascended the throne. The notes identify three prominent potential successors:",
+              "body": "After Cnut’s death in 1035 and the death of his son shortly afterwards, there was a period of uncertainty. Edward the Confessor later ascended the throne. Three prominent potential successors are identified:",
               "bullets": [
                 "Harold Godwinson, from the powerful Anglo-Saxon family associated with Wessex.",
                 "William, Duke of Normandy, who claimed a family relationship with Edward and said Edward had promised him the throne.",
@@ -1397,11 +1428,11 @@ window.STUDIFY_DATA = {
             },
             {
               "heading": "The claims and the decisive battles",
-              "body": "The notes say Harold Godwinson had no royal blood but was supported by the Witan and had demonstrated ability and bravery. William claimed that Edward had promised him the throne; the notes also mention Harold’s visit to William in 1064 and an oath that Harold later said was made unwillingly. In 1066, Harold defeated Harald Hardrada in the north, but William defeated Harold at the Battle of Hastings in the south."
+              "body": "Harold Godwinson had no royal blood but was supported by the Witan and had demonstrated ability and bravery. William claimed that Edward had promised him the throne; there was also Harold’s visit to William in 1064 and an oath that Harold later said was made unwillingly. In 1066, Harold defeated Harald Hardrada in the north, but William defeated Harold at the Battle of Hastings in the south."
             },
             {
               "heading": "Why did Harold lose?",
-              "body": "The notes identify several factors:",
+              "body": "Several factors are identified:",
               "bullets": [
                 "The Norman attack was sudden and followed the northern battle.",
                 "Harold did not wait for his whole army; his men were tired after marching.",
@@ -1411,26 +1442,26 @@ window.STUDIFY_DATA = {
             },
             {
               "heading": "After the battle",
-              "body": "After his victory, William marched towards London. The notes say London gave in quickly after he began burning villages outside the city. William was crowned King in Westminster Abbey on Christmas Day in 1066. The notes describe harsh repression of resistance in the north."
+              "body": "After his victory, William marched towards London. London gave in quickly after he began burning villages outside the city. William was crowned King in Westminster Abbey on Christmas Day in 1066. Resistance in the north was harshly repressed."
             }
           ],
           "cheat": [
-            "The Normans are described as descendants of Vikings settled in Normandy.",
+            "The Normans were descendants of Vikings settled in Normandy.",
             "The three claimants named are Harold Godwinson, William Duke of Normandy, and Harald Hardrada.",
-            "The notes describe Harold defeating Harald Hardrada in the north before losing to William at Hastings.",
+            "Harold defeated Harald Hardrada in the north before losing to William at Hastings.",
             "William was crowned in Westminster Abbey on Christmas Day, 1066.",
-            "The notes list surprise, a tired army, underestimating the Normans, and Norman military organization as factors in Harold’s defeat."
+            "Surprise, a tired army, underestimating the Normans, and Norman military organization were factors in Harold’s defeat."
           ],
           "practice": [
             {
               "term": "The Norman Conquest",
               "definition": "The Norman victory over Harold Godwinson in 1066, followed by William’s coronation as King of England.",
-              "example": "The notes state that William was crowned at Westminster Abbey on Christmas Day in 1066."
+              "example": "William was crowned at Westminster Abbey on Christmas Day in 1066."
             },
             {
               "term": "Witan",
-              "definition": "The council whose support is mentioned in the notes as backing Harold Godwinson’s claim.",
-              "example": "The notes say Harold had no royal blood but was supported by the Witan."
+              "definition": "The council whose support backed Harold Godwinson’s claim.",
+              "example": "Harold had no royal blood but was supported by the Witan."
             }
           ],
           "lectureNumber": 5
@@ -1444,53 +1475,77 @@ window.STUDIFY_DATA = {
           "sections": [
             {
               "heading": "What is feudalism?",
-              "body": "The notes define feudalism as a system in medieval Europe in which lords owned land and vassals worked the land in exchange for protection and other services. The notes connect the term to the French word “feu”, referring to land."
+              "body": "Feudalism was a system in medieval Europe in which lords owned land and vassals worked the land in exchange for protection and other services. The term is connected to the French word “feu”, referring to land."
             },
             {
               "heading": "William I and the redistribution of land",
-              "body": "The notes say William I introduced feudalism after his coronation. Land was confiscated from native holders and granted to French nobles, supporters, and subordinates. The stated purpose included securing submission and fighting rebellion. The notes describe land grants as a way to reward loyalty and create a network of obligations."
+              "body": "William I introduced feudalism after his coronation. Land was confiscated from native holders and granted to French nobles, supporters, and subordinates. The purpose included securing submission and fighting rebellion. Land grants were a way to reward loyalty and create a network of obligations."
             },
             {
               "heading": "Feudal social hierarchy",
-              "body": "The hierarchy diagram in the notes shows the King, Barons, Knights, and Villeins. Land was granted down the hierarchy, while money, military support, food, and services moved in return. The notes state two basic principles: every man had a lord, and every lord had land."
+              "body": "The feudal hierarchy is made up of the King, Barons, Knights, and Villeins. Land was granted down the hierarchy, while money, military support, food, and services moved in return. There were two basic principles: every man had a lord, and every lord had land.",
+              "diagram": {
+                "title": "Feudal social hierarchy",
+                "tiers": [
+                  "King",
+                  "Barons",
+                  "Knights",
+                  "Villeins"
+                ],
+                "links": [
+                  {
+                    "down": "Grants land",
+                    "up": "Money + knights"
+                  },
+                  {
+                    "down": "Grants land",
+                    "up": "Support, military protection"
+                  },
+                  {
+                    "down": "Grants land",
+                    "up": "Food and services"
+                  }
+                ],
+                "explain": "Land passes down the pyramid: the King grants land to the Barons, the Barons to the Knights, and the Knights to the Villeins. In return, service passes back up: the Barons give the King money and knights, the Knights give the Barons support and military protection, and the Villeins give the Knights food and services."
+              }
             },
             {
               "heading": "Homage and obligations",
-              "body": "The notes describe homage as the process in which a person pledged loyalty and service to their lord. They describe a vassal kneeling before the lord and making a formal pledge. The notes also mention service in war for a period of up to forty days."
+              "body": "Homage was the process in which a person pledged loyalty and service to their lord. A vassal knelt before the lord and made a formal pledge. There was also service in war for a period of up to forty days."
             },
             {
               "heading": "The Domesday Book",
-              "body": "The notes describe William’s survey of England in 1086, known as the Domesday Book. The survey aimed to record who owned each piece of land, its value, how much it produced, and how much tax could be collected. Questions included the amount of land, who owned it, and the numbers of families, ploughs, and sheep."
+              "body": "William’s survey of England in 1086 was known as the Domesday Book. The survey aimed to record who owned each piece of land, its value, how much it produced, and how much tax could be collected. Questions included the amount of land, who owned it, and the numbers of families, ploughs, and sheep."
             },
             {
               "heading": "Changes to the court and Witan",
-              "body": "The notes state that William changed the English court to strengthen his power and replaced Witan elders with French nobles from Normandy."
+              "body": "William changed the English court to strengthen his power and replaced Witan elders with French nobles from Normandy."
             }
           ],
           "cheat": [
             "Feudalism = landholding in return for protection and services.",
-            "The notes say William I introduced feudalism after his coronation.",
+            "William I introduced feudalism after his coronation.",
             "Hierarchy shown: King → Barons → Knights → Villeins.",
             "Two principles: every man had a lord; every lord had land.",
             "Homage = formal pledge of loyalty and service to a lord.",
             "The Domesday Book was a survey conducted in 1086 to record land ownership, value, production, and taxation.",
-            "The notes say William replaced Witan elders with French nobles from Normandy."
+            "William replaced Witan elders with French nobles from Normandy."
           ],
           "practice": [
             {
               "term": "Feudalism",
               "definition": "A medieval system in which lords held land and vassals provided service in return for land, protection, and other obligations.",
-              "example": "The notes show the hierarchy of King, Barons, Knights, and Villeins."
+              "example": "King, Barons, Knights, and Villeins form the hierarchy."
             },
             {
               "term": "Homage",
               "definition": "A formal process in which a person pledged loyalty and service to their lord.",
-              "example": "The notes describe a vassal kneeling before the lord to make the pledge."
+              "example": "A vassal kneeled before the lord to make the pledge."
             },
             {
               "term": "Domesday Book",
               "definition": "A survey of England conducted in 1086 to record land ownership, value, production, and information relevant to taxation.",
-              "example": "The notes list questions about land, owners, families, ploughs, and sheep."
+              "example": "The survey asked questions about land, owners, families, ploughs, and sheep."
             }
           ],
           "lectureNumber": 6
@@ -1508,12 +1563,12 @@ window.STUDIFY_DATA = {
             "The Republic of Ireland"
           ],
           "answer": 3,
-          "explanation": "The notes state that the Republic of Ireland is a separate country and is not part of the UK."
+          "explanation": "The Republic of Ireland is a separate country and is not part of the UK."
         },
         {
           "id": "civ-ex2",
           "title": "Put the events in order",
-          "prompt": "Which Roman attempt came first, according to the notes?",
+          "prompt": "Which Roman attempt came first?",
           "options": [
             "Claudius in 43 AD",
             "Caesar in 54 BC",
@@ -1521,7 +1576,7 @@ window.STUDIFY_DATA = {
             "Alfred’s campaign"
           ],
           "answer": 2,
-          "explanation": "The notes date Caesar’s first attempt to 55 BC, followed by the second attempt in 54 BC."
+          "explanation": "Caesar’s first attempt was in 55 BC, followed by the second attempt in 54 BC."
         },
         {
           "id": "civ-ex3",
@@ -1534,7 +1589,7 @@ window.STUDIFY_DATA = {
             "Druid"
           ],
           "answer": 1,
-          "explanation": "The feudalism notes describe homage as a pledge of loyalty and service."
+          "explanation": "Homage is a pledge of loyalty and service."
         }
       ],
       "planned": []
@@ -1591,7 +1646,7 @@ window.STUDIFY_DATA = {
           "practice": [
             {
               "term": "Research Methodology (TTU)",
-              "definition": "The course introducing distinct methods and techniques of academic work to L1 EFL students, as described in the supplied course introduction.",
+              "definition": "The course introducing distinct methods and techniques of academic work to L1 EFL students.",
               "example": "The objectives include developing autonomy, engagement, and critical-thinking skills."
             }
           ],
@@ -1606,7 +1661,7 @@ window.STUDIFY_DATA = {
           "title": "Prerequisites",
           "tag": "GETTING STARTED",
           "source": "TTU.zip · TTU-LectureTwo(Probably).png",
-          "summary": "Review the prerequisite knowledge and techniques listed in the course e-learning materials.",
+          "summary": "Review the prerequisite knowledge and techniques for the course.",
           "sections": [
             {
               "heading": "Pré-requis",
@@ -1646,7 +1701,7 @@ window.STUDIFY_DATA = {
           "title": "What Is Research?",
           "tag": "RESEARCH FOUNDATIONS",
           "source": "TTU.zip · Lecture 3.pdf",
-          "summary": "Definitions and meanings of research, including definitions attributed to scholars in the supplied lecture.",
+          "summary": "Definitions and meanings of research, including definitions attributed to scholars.",
           "sections": [
             {
               "heading": "I. What is Research?",
@@ -1996,7 +2051,7 @@ window.STUDIFY_DATA = {
             "Commentary"
           ],
           "answer": 1,
-          "explanation": "The lecture lists diaries as primary sources because they are first-hand accounts."
+          "explanation": "Diaries are primary sources because they are first-hand accounts."
         },
         {
           "id": "ttu-ex2",
@@ -2022,7 +2077,7 @@ window.STUDIFY_DATA = {
             "Applied"
           ],
           "answer": 0,
-          "explanation": "The lecture describes objectivity as impartiality and faithfulness to facts."
+          "explanation": "Objectivity means impartiality and faithfulness to facts."
         }
       ],
       "planned": [
