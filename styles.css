@@ -40,3 +40,26 @@
 .lesson-row-link .row-arrow{display:grid;place-items:center;width:30px;height:30px;border:1px solid var(--line);border-radius:50%;color:var(--accent);font-size:16px;transition:background .18s,color .18s}
 .lesson-row-link:hover .row-arrow{background:var(--accent);color:#05231d}
 .credits-note{font-size:11px!important;color:var(--muted)!important}
+
+
+/* Targeted learning aids: comparison stays neutral; examples use a quiet cool tint. */
+.comparison-block{margin:15px 0 17px;padding:0}
+.comparison-block h3{font:700 12px 'Manrope',sans-serif;margin:0 0 9px;color:var(--text)}
+.comparison-scroll{overflow-x:auto;border:1px solid var(--line);border-radius:11px;background:var(--surface)}
+.comparison-table{width:100%;border-collapse:collapse;min-width:310px}
+.comparison-table th,.comparison-table td{padding:11px 13px;text-align:left;vertical-align:top;font-size:11px;line-height:1.65;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.comparison-table th:last-child,.comparison-table td:last-child{border-right:0}
+.comparison-table tr:last-child td{border-bottom:0}
+.comparison-table th{font-weight:750;color:var(--text);background:var(--surface-2)}
+.comparison-table td{color:var(--muted)}
+.example-card{margin:13px 0 15px;padding:12px 15px;border:1px solid #b9dce8;border-left:3px solid #68a9c0;border-radius:10px;background:#edf7fa;color:#263f49}
+.example-label{display:block;margin-bottom:5px;color:#477f94;font-size:9px;font-weight:800;letter-spacing:.65px;text-transform:uppercase}
+.example-card p{margin:0;color:#263f49;font-size:12px;line-height:1.7}
+.answer-option.is-correct{border-color:#159447;background:rgba(22,163,74,.12);box-shadow:inset 3px 0 0 #159447}
+.answer-option.is-correct .option-letter{background:#159447;color:#fff}
+.answer-option.is-wrong{border-color:#dc3636;background:rgba(220,38,38,.10);box-shadow:inset 3px 0 0 #dc3636}
+.answer-option.is-wrong .option-letter{background:#dc3636;color:#fff}
+.feedback-title.correct{color:#16833b}
+.feedback-title.incorrect{color:#cf3030}
+.review-status.correct{color:#16833b;background:rgba(22,163,74,.14)}
+.review-status.incorrect{color:#cf3030;background:rgba(220,38,38,.13)}

@@ -55,3 +55,8 @@ This updated build includes 108 multiple-choice questions and 9 short interactiv
 - `assets/` — brand icons and provided design reference images
 
 The two provided visual reference images are included as design reference files in `assets/`; the site does not display them as content.
+
+
+## Learning supports
+
+Lectures use selective memory cues, neutral side-by-side comparison tables, and lightly highlighted concrete examples where they clarify course material. Quizzes and exercises continue to provide active recall. These additions are clearly supplementary and do not replace the supplied course content.

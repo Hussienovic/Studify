@@ -35,7 +35,8 @@ window.STUDIFY_DATA = {
                 "To express feelings and develop imagination.",
                 "To criticize society.",
                 "To preserve culture."
-              ]
+              ],
+              "memoryTip": "There are 4 points in this list. First recall the number (4), then try to say all four purposes without looking."
             },
             {
               "heading": "The importance of literature",
@@ -66,7 +67,24 @@ window.STUDIFY_DATA = {
                 "Non-fiction: factual, non-imaginary writing intended to inform, educate, or demonstrate. Examples in the source include political essays and biographies.",
                 "Fiction: creative works that portray invented events, people, or places. A writer may draw on real-life events or rely on imagination. Examples include novels, short stories, and plays."
               ],
-              "note": "The lecture states that first-year study will focus primarily on fiction."
+              "note": "The lecture states that first-year study will focus primarily on fiction.",
+              "comparison": {
+                "title": "Fiction vs. non-fiction",
+                "headers": [
+                  "Fiction",
+                  "Non-fiction"
+                ],
+                "rows": [
+                  [
+                    "Imaginary or invented events, people, or places",
+                    "Based on facts and real people or events"
+                  ],
+                  [
+                    "Examples: novels, short stories, plays",
+                    "Examples: biographies and political essays"
+                  ]
+                ]
+              }
             },
             {
               "heading": "Prose, drama, and verse",
@@ -137,7 +155,8 @@ window.STUDIFY_DATA = {
                 "Climax: the highest point of tension, when the conflict reaches its peak.",
                 "Falling action: follows the climax and leads toward the ending.",
                 "Resolution (denouement): the conclusion, where the action dies down. Some stories instead have an open ending or cliffhanger."
-              ]
+              ],
+              "memoryTip": "Remember the order: E–R–C–F–R — Exposition, Rising action, Climax, Falling action, Resolution."
             },
             {
               "heading": "Conflict",
@@ -145,7 +164,24 @@ window.STUDIFY_DATA = {
               "bullets": [
                 "External conflict: the character faces an outside problem, such as an enemy, survival, or difficult life conditions.",
                 "Internal conflict: an inner struggle within the mind, heart, or personality, such as guilt, fear, or doubt."
-              ]
+              ],
+              "comparison": {
+                "title": "Internal vs. external conflict",
+                "headers": [
+                  "Internal conflict",
+                  "External conflict"
+                ],
+                "rows": [
+                  [
+                    "A struggle inside a character",
+                    "A struggle with an outside force"
+                  ],
+                  [
+                    "Examples: guilt, fear, doubt",
+                    "Examples: an enemy or difficult life conditions"
+                  ]
+                ]
+              }
             },
             {
               "heading": "Characters",
@@ -169,7 +205,25 @@ window.STUDIFY_DATA = {
               "bullets": [
                 "First-person point of view: a character narrates their own story, typically using “I”. Readers follow events through that character’s eyes and know what they know.",
                 "Third-person point of view: a separate narrator refers to characters as “he”, “she”, or “they”. The narrator may be omniscient (all-knowing) or limited (focused on the protagonist and what they see or think)."
-              ]
+              ],
+              "comparison": {
+                "title": "First person vs. third person",
+                "headers": [
+                  "First person",
+                  "Third person"
+                ],
+                "rows": [
+                  [
+                    "A character narrates their own story, usually using “I”",
+                    "A separate narrator refers to characters as “he”, “she”, or “they”"
+                  ],
+                  [
+                    "The reader follows what that character knows",
+                    "May be omniscient or limited"
+                  ]
+                ]
+              },
+              "memoryTip": "I = first person, you = second person, he/she/they = third person."
             },
             {
               "heading": "Character types",
@@ -179,7 +233,20 @@ window.STUDIFY_DATA = {
                 "Minor character: has a smaller role.",
                 "Dynamic character: changes during the story.",
                 "Static character: stays the same."
-              ]
+              ],
+              "comparison": {
+                "title": "Dynamic vs. static characters",
+                "headers": [
+                  "Dynamic",
+                  "Static"
+                ],
+                "rows": [
+                  [
+                    "Changes during the story",
+                    "Stays the same during the story"
+                  ]
+                ]
+              }
             },
             {
               "heading": "Types of external conflict",
@@ -296,7 +363,12 @@ window.STUDIFY_DATA = {
                 "Falling action: begins to resolve the problem.",
                 "Resolution: the ending."
               ],
-              "note": "The infographic illustrates this with a girl who finds a lost wallet and returns it; the story ends happily."
+              "note": "The infographic illustrates this with a girl who finds a lost wallet and returns it; the story ends happily.",
+              "example": {
+                "title": "Example from the supplied infographic",
+                "text": "A girl finds a lost wallet and returns it. The story follows a problem and ends happily."
+              },
+              "memoryTip": "Remember the five stages in order: E–R–C–F–R — Exposition, Rising action, Climax, Falling action, Resolution."
             },
             {
               "heading": "Point of view and theme",
@@ -345,7 +417,24 @@ window.STUDIFY_DATA = {
             },
             {
               "heading": "Literal and figurative language",
-              "body": "Literal language says exactly what it means. Figurative language (a figure of speech) uses a non-literal expression, such as comparison or exaggeration, to emphasize meaning, create a clearer image, beautify language, or create humour."
+              "body": "Literal language says exactly what it means. Figurative language (a figure of speech) uses a non-literal expression, such as comparison or exaggeration, to emphasize meaning, create a clearer image, beautify language, or create humour.",
+              "comparison": {
+                "title": "Literal vs. figurative language",
+                "headers": [
+                  "Literal language",
+                  "Figurative language"
+                ],
+                "rows": [
+                  [
+                    "Words mean exactly what they say",
+                    "Words are used in a non-literal way"
+                  ],
+                  [
+                    "“The sun is hot.”",
+                    "“Her smile was sunshine.”"
+                  ]
+                ]
+              }
             },
             {
               "heading": "Metaphor and simile",
@@ -353,7 +442,24 @@ window.STUDIFY_DATA = {
               "bullets": [
                 "Metaphor: a direct comparison without “like” or “as”. Example from the lecture: “This soldier is a true lion” — the comparison emphasizes courage.",
                 "Simile: a comparison using “like” or “as”. Example: “He is strong as an ox.”"
-              ]
+              ],
+              "comparison": {
+                "title": "Metaphor vs. simile",
+                "headers": [
+                  "Metaphor",
+                  "Simile"
+                ],
+                "rows": [
+                  [
+                    "Direct comparison",
+                    "Comparison using “like” or “as”"
+                  ],
+                  [
+                    "“Time is a thief.”",
+                    "“She is as kind as an angel.”"
+                  ]
+                ]
+              }
             },
             {
               "heading": "Personification",
@@ -361,11 +467,32 @@ window.STUDIFY_DATA = {
             },
             {
               "heading": "Hyperbole and understatement",
-              "body": "Hyperbole deliberately exaggerates to emphasize meaning, add importance, or create a comic effect. Example: “I’m dying of thirst.” Understatement makes a situation seem less important than it really is; it may be ironic or soften a serious situation. The lecture gives “I think I did OK in the exam” after getting the best mark as an example."
+              "body": "Hyperbole deliberately exaggerates to emphasize meaning, add importance, or create a comic effect. Example: “I’m dying of thirst.” Understatement makes a situation seem less important than it really is; it may be ironic or soften a serious situation. The lecture gives “I think I did OK in the exam” after getting the best mark as an example.",
+              "comparison": {
+                "title": "Hyperbole vs. understatement",
+                "headers": [
+                  "Hyperbole",
+                  "Understatement"
+                ],
+                "rows": [
+                  [
+                    "Exaggerates to emphasize",
+                    "Makes something seem less important than it is"
+                  ],
+                  [
+                    "“I’m dying of thirst.”",
+                    "“I think I did OK” after getting the best mark"
+                  ]
+                ]
+              }
             },
             {
               "heading": "Oxymoron and synecdoche",
-              "body": "Oxymoron joins two words that usually contradict each other in the same phrase, creating a new effect or meaning. Example: “a silent scream.” Synecdoche uses a part of something to describe the whole. The lecture gives “young brains” to mean students, emphasizing intelligence."
+              "body": "Oxymoron joins two words that usually contradict each other in the same phrase, creating a new effect or meaning. Example: “a silent scream.” Synecdoche uses a part of something to describe the whole. The lecture gives “young brains” to mean students, emphasizing intelligence.",
+              "example": {
+                "title": "Two different ways of using words",
+                "text": "“A silent scream” places contradictory words together (oxymoron). “All hands on deck!” uses a part (hands) to refer to people (synecdoche)."
+              }
             },
             {
               "heading": "Examples from the supplementary infographic",
