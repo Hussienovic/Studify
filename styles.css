@@ -111,3 +111,26 @@
 .lecture-overview p{margin:.45rem 0 0;color:var(--muted)}
 
 .section-note{margin:.35rem 0 0;color:var(--muted);font-size:.86rem;max-width:760px;line-height:1.55}
+
+/* Student-friendly lesson reading: one topic at a time, original wording retained. */
+.study-howto{display:flex;gap:13px;align-items:flex-start;margin:1.2rem 0 1.6rem;padding:15px 17px;border:1px solid color-mix(in srgb,var(--accent) 34%,var(--line));border-radius:15px;background:color-mix(in srgb,var(--accent) 7%,var(--surface));max-width:900px}
+.study-howto-icon{display:grid;place-items:center;flex:0 0 30px;width:30px;height:30px;border-radius:10px;background:color-mix(in srgb,var(--accent) 16%,var(--surface));color:var(--accent);font-size:16px}
+.study-howto b{display:block;color:var(--text);font:700 13px 'Manrope',sans-serif;margin:1px 0 4px}
+.study-howto p{margin:0;color:var(--muted);font-size:12px;line-height:1.65;max-width:720px}
+.study-chunk{margin:12px 0;border:1px solid var(--line);border-radius:14px;background:var(--surface);overflow:hidden}
+.study-chunk>summary{display:flex;align-items:center;gap:11px;padding:14px 15px;cursor:pointer;list-style:none;color:var(--text);font:700 13px/1.45 'Manrope',sans-serif}
+.study-chunk>summary::-webkit-details-marker{display:none}
+.study-chunk>summary::after{content:'＋';margin-left:auto;color:var(--accent);font-size:17px;font-weight:500}
+.study-chunk[open]>summary::after{content:'−'}
+.chunk-number{display:grid;place-items:center;flex:0 0 27px;width:27px;height:27px;border-radius:8px;background:var(--surface-2);color:var(--accent);font-size:10px}
+.chunk-toggle{margin-left:auto;color:var(--muted);font:500 10px 'Manrope',sans-serif}
+.study-chunk[open] .chunk-toggle{display:none}
+.chunk-content{padding:2px 16px 16px;border-top:1px solid var(--line)}
+.course-paragraph{max-width:790px;margin:14px 0;padding:0 0 12px;border-bottom:1px solid color-mix(in srgb,var(--line) 65%,transparent);font-size:14px;line-height:1.85;color:var(--text)}
+.course-paragraph:last-child{border-bottom:0;padding-bottom:0}
+.chunk-content .source-sub{margin:17px 0 8px;font-size:14px}
+.active-recall{display:flex;flex-direction:column;gap:4px;margin:16px 0 0;padding:11px 13px;border-left:3px solid var(--accent);border-radius:0 10px 10px 0;background:var(--surface-2);max-width:680px}
+.active-recall b{font:700 10px 'Manrope',sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.active-recall span{font-size:12px;line-height:1.55;color:var(--muted)}
+.lecture-section{align-items:start}
+@media(max-width:620px){.study-chunk>summary{padding:12px;font-size:12px}.chunk-content{padding:2px 12px 13px}.course-paragraph{font-size:13px;line-height:1.8}.study-howto{padding:12px}}
