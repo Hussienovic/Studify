@@ -1,4 +1,3 @@
-/* Course data is kept separate from the interface. Verbatim course blocks and separately authored study aids are stored independently. */
 window.STUDIFY_DATA = {
   "subjects": [
     {
@@ -10,14 +9,12 @@ window.STUDIFY_DATA = {
       "icon": "▤",
       "tone": "blue",
       "description": "Explore literary forms, the building blocks of fiction, and figures of speech.",
-      "source": "literature-courses-summery.pdf",
       "status": "Available",
       "lessons": [
         {
           "id": "lit-forms",
           "title": "Introduction to Literature",
           "tag": "FOUNDATIONS",
-          "source": "Supplied Lecture 1 infographic (image) – transcribed verbatim",
           "summary": "Understand what literature is, why it matters, what influences it, and how literary works are grouped into major forms and genres.",
           "sections": [
             {
@@ -258,7 +255,6 @@ window.STUDIFY_DATA = {
           "id": "lit-fiction",
           "title": "Elements of Fiction",
           "tag": "STORY ANALYSIS",
-          "source": "Supplied Lecture 2 infographic (image) – transcribed verbatim",
           "summary": "Identify the elements that construct a fictional story and understand how they work together.",
           "sections": [
             {
@@ -567,7 +563,6 @@ window.STUDIFY_DATA = {
           "lectureNumber": 3,
           "title": "The Short Story",
           "tag": "STORY ANALYSIS",
-          "source": "Supplied Lecture 3 infographic (image) – transcribed verbatim",
           "summary": "Understand the short story, recognize its characteristics and types, and apply the elements of fiction to a short narrative.",
           "sections": [
             {
@@ -765,7 +760,6 @@ window.STUDIFY_DATA = {
           "id": "lit-figures",
           "title": "Introduction to Figurative Language",
           "tag": "LANGUAGE",
-          "source": "Supplied Lecture 4 infographic (image) – transcribed verbatim",
           "summary": "Interpret figurative language in context and distinguish the figures of speech introduced in the course.",
           "sections": [
             {
@@ -1142,7 +1136,6 @@ window.STUDIFY_DATA = {
       "icon": "◉",
       "tone": "mint",
       "description": "Study language as a system and examine how English speech sounds are produced, classified, and transcribed.",
-      "source": "LINGPHO course pack · first-year material",
       "status": "Available",
       "lessons": [
         {
@@ -1236,7 +1229,6 @@ window.STUDIFY_DATA = {
               "example": "Use the examples given in the lecture."
             }
           ],
-          "source": "Linguistics (S1) – 2024/2025 · Dr. LOUNAOUCI",
           "displayType": "Lesson"
         },
         {
@@ -1336,7 +1328,6 @@ window.STUDIFY_DATA = {
               "example": "Use the examples given in the lecture."
             }
           ],
-          "source": "Linguistics (S1) – 2024/2025 · Dr. LOUNAOUCI",
           "displayType": "Lesson"
         },
         {
@@ -1448,7 +1439,6 @@ window.STUDIFY_DATA = {
               "example": "Use the examples given in the lecture."
             }
           ],
-          "source": "Linguistics (S1) – 2024/2025 · Dr. LOUNAOUCI",
           "aids": [
             {
               "comparison": {
@@ -1533,7 +1523,6 @@ window.STUDIFY_DATA = {
               "example": "Use the examples given in the lecture."
             }
           ],
-          "source": "Linguistics (S1) – 2024/2025 · Dr. LOUNAOUCI",
           "displayType": "Lesson"
         },
         {
@@ -1618,7 +1607,6 @@ window.STUDIFY_DATA = {
               "example": "Use the examples given in the lecture."
             }
           ],
-          "source": "Linguistics (S1) – 2024/2025 · Dr. LOUNAOUCI",
           "aids": [
             {
               "comparison": {
@@ -1806,7 +1794,6 @@ window.STUDIFY_DATA = {
               "example": "Use the examples given in the lecture."
             }
           ],
-          "source": "Linguistics (S1) – 2024/2025 · Dr. LOUNAOUCI",
           "displayType": "Lesson"
         },
         {
@@ -1918,7 +1905,6 @@ window.STUDIFY_DATA = {
               "example": "Use the examples given in the lecture."
             }
           ],
-          "source": "Linguistics (S1) – 2024/2025 · Dr. LOUNAOUCI",
           "aids": [
             {
               "comparison": {
@@ -2033,7 +2019,6 @@ window.STUDIFY_DATA = {
               "example": "Use the examples given in the lecture."
             }
           ],
-          "source": "Linguistics (S1) – 2024/2025 · Dr. LOUNAOUCI",
           "displayType": "Lesson"
         },
         {
@@ -2139,7 +2124,6 @@ window.STUDIFY_DATA = {
               "example": "Use the examples given in the lecture."
             }
           ],
-          "source": "Linguistics (S1) – 2024/2025 · Dr. LOUNAOUCI",
           "displayType": "Lesson"
         },
         {
@@ -2715,7 +2699,6 @@ window.STUDIFY_DATA = {
               "example": "Use the relevant examples from the course section."
             }
           ],
-          "source": "An Introduction to Phonetics · Dr. Lynda Dali Youcef · 1st Year",
           "placementNote": "The course objectives state that this first-year document covers material from both semesters, but it does not identify the semester for each unit. This unit is included provisionally and must be checked against the instructor's S1 programme.",
           "displayType": "Section"
         },
@@ -2789,7 +2772,7 @@ window.STUDIFY_DATA = {
               ]
             },
             {
-              "heading": "Supplementary handout: Vowels versus Consonants",
+              "heading": "Vowels versus Consonants",
               "blocks": [
                 {
                   "p": "Module: Phonetics Level: L1"
@@ -2830,7 +2813,7 @@ window.STUDIFY_DATA = {
               ]
             },
             {
-              "heading": "Supplementary handout: Phoneme and Allophone",
+              "heading": "Phoneme and Allophone",
               "blocks": [
                 {
                   "p": "Phoneme and Allophone"
@@ -2883,7 +2866,6 @@ window.STUDIFY_DATA = {
               "example": "Use the relevant examples from the course section."
             }
           ],
-          "source": "An Introduction to Phonetics · Dr. Lynda Dali Youcef · 1st Year",
           "placementNote": "The course objectives state that this first-year document covers material from both semesters, but it does not identify the semester for each unit. This unit is included provisionally and must be checked against the instructor's S1 programme.",
           "aids": [
             {
@@ -3050,7 +3032,7 @@ window.STUDIFY_DATA = {
               ]
             },
             {
-              "heading": "Supplementary handout: Active and Passive Articulators",
+              "heading": "Active and Passive Articulators",
               "blocks": [
                 {
                   "p": "Active and Passive Articulators"
@@ -3100,7 +3082,6 @@ window.STUDIFY_DATA = {
               "example": "Use the relevant examples from the course section."
             }
           ],
-          "source": "An Introduction to Phonetics · Dr. Lynda Dali Youcef · 1st Year",
           "placementNote": "The course objectives state that this first-year document covers material from both semesters, but it does not identify the semester for each unit. This unit is included provisionally and must be checked against the instructor's S1 programme.",
           "aids": [
             {
@@ -3308,7 +3289,6 @@ window.STUDIFY_DATA = {
               "example": "Use the relevant examples from the course section."
             }
           ],
-          "source": "An Introduction to Phonetics · Dr. Lynda Dali Youcef · 1st Year",
           "placementNote": "The course objectives state that this first-year document covers material from both semesters, but it does not identify the semester for each unit. This unit is included provisionally and must be checked against the instructor's S1 programme.",
           "displayType": "Section"
         },
@@ -3445,7 +3425,6 @@ window.STUDIFY_DATA = {
               "example": "Use the relevant examples from the course section."
             }
           ],
-          "source": "An Introduction to Phonetics · Dr. Lynda Dali Youcef · 1st Year",
           "placementNote": "The course objectives state that this first-year document covers material from both semesters, but it does not identify the semester for each unit. This unit is included provisionally and must be checked against the instructor's S1 programme.",
           "displayType": "Section"
         },
@@ -3789,7 +3768,7 @@ window.STUDIFY_DATA = {
               ]
             },
             {
-              "heading": "Supplementary handout: Places of Articulation",
+              "heading": "Places of Articulation",
               "blocks": [
                 {
                   "p": "Places of Articulation"
@@ -3869,7 +3848,7 @@ window.STUDIFY_DATA = {
               ]
             },
             {
-              "heading": "Supplementary handout: Place of Articulation (continuation)",
+              "heading": "Place of Articulation (continuation)",
               "blocks": [
                 {
                   "p": "Figure 18. Bilabial Sounds."
@@ -3961,7 +3940,6 @@ window.STUDIFY_DATA = {
               "example": "Use the relevant examples from the course section."
             }
           ],
-          "source": "An Introduction to Phonetics · Dr. Lynda Dali Youcef · 1st Year",
           "placementNote": "The course objectives state that this first-year document covers material from both semesters, but it does not identify the semester for each unit. This unit is included provisionally and must be checked against the instructor's S1 programme.",
           "aids": [
             {
@@ -4436,7 +4414,7 @@ window.STUDIFY_DATA = {
               ]
             },
             {
-              "heading": "Supplementary handout: English Vowels",
+              "heading": "English Vowels",
               "blocks": [
                 {
                   "p": "Module: Phonetics"
@@ -4486,7 +4464,6 @@ window.STUDIFY_DATA = {
               "example": "Use the relevant examples from the course section."
             }
           ],
-          "source": "An Introduction to Phonetics · Dr. Lynda Dali Youcef · 1st Year",
           "placementNote": "The course objectives state that this first-year document covers material from both semesters, but it does not identify the semester for each unit. This unit is included provisionally and must be checked against the instructor's S1 programme.",
           "aids": [
             {
@@ -4583,7 +4560,6 @@ window.STUDIFY_DATA = {
               "example": "Use the relevant examples from the course section."
             }
           ],
-          "source": "An Introduction to Phonetics · Dr. Lynda Dali Youcef · 1st Year",
           "placementNote": "The course objectives state that this first-year document covers material from both semesters, but it does not identify the semester for each unit. This unit is included provisionally and must be checked against the instructor's S1 programme.",
           "aids": [
             {
@@ -4704,7 +4680,6 @@ window.STUDIFY_DATA = {
               "example": "Use the relevant examples from the course section."
             }
           ],
-          "source": "An Introduction to Phonetics · Dr. Lynda Dali Youcef · 1st Year",
           "placementNote": "The course objectives state that this first-year document covers material from both semesters, but it does not identify the semester for each unit. This unit is included provisionally and must be checked against the instructor's S1 programme.",
           "aids": [
             {
@@ -4740,8 +4715,8 @@ window.STUDIFY_DATA = {
         {
           "id": "ling-supp-what-is",
           "title": "What is Linguistics?",
-          "tag": "SUPPLEMENTARY HANDOUT",
-          "summary": "An additional first-year handout defining linguistics and scientific criteria.",
+          "tag": "ADDITIONAL TOPIC",
+          "summary": "Linguistics: definitions and scientific criteria.",
           "semester": "1",
           "section": "Linguistics",
           "supplementary": true,
@@ -4796,15 +4771,14 @@ window.STUDIFY_DATA = {
             }
           ],
           "cheat": [
-            "An additional first-year handout defining linguistics and scientific criteria."
-          ],
-          "source": "Lect 1 Ling-1.doc"
+            "Linguistics: definitions and scientific criteria."
+          ]
         },
         {
           "id": "ling-supp-modern",
           "title": "Modern Linguistics",
-          "tag": "SUPPLEMENTARY HANDOUT",
-          "summary": "An additional handout on modern linguistics and its contrast with traditional grammar.",
+          "tag": "ADDITIONAL TOPIC",
+          "summary": "Modern linguistics and traditional grammar.",
           "semester": "1",
           "section": "Linguistics",
           "supplementary": true,
@@ -4838,15 +4812,14 @@ window.STUDIFY_DATA = {
             }
           ],
           "cheat": [
-            "An additional handout on modern linguistics and its contrast with traditional grammar."
-          ],
-          "source": "LING MODERN.doc"
+            "Modern linguistics and traditional grammar."
+          ]
         },
         {
           "id": "ling-supp-tls",
           "title": "Traditional Language Studies (TLS)",
-          "tag": "SUPPLEMENTARY HANDOUT",
-          "summary": "An additional handout on classical, medieval, pedagogical, and comparative grammar.",
+          "tag": "ADDITIONAL TOPIC",
+          "summary": "Classical, medieval, pedagogical, and comparative grammar.",
           "semester": "1",
           "section": "Linguistics",
           "supplementary": true,
@@ -4883,15 +4856,14 @@ window.STUDIFY_DATA = {
             }
           ],
           "cheat": [
-            "An additional handout on classical, medieval, pedagogical, and comparative grammar."
-          ],
-          "source": "lecture 4.doc"
+            "Classical, medieval, pedagogical, and comparative grammar."
+          ]
         },
         {
           "id": "ling-supp-communication",
           "title": "Language as a Means of Communication",
-          "tag": "SUPPLEMENTARY HANDOUT",
-          "summary": "An additional handout on communication and language.",
+          "tag": "ADDITIONAL TOPIC",
+          "summary": "Communication and language.",
           "semester": "1",
           "section": "Linguistics",
           "supplementary": true,
@@ -5219,15 +5191,14 @@ window.STUDIFY_DATA = {
             }
           ],
           "cheat": [
-            "An additional handout on communication and language."
-          ],
-          "source": "cour 6 linguistics.docx"
+            "Communication and language."
+          ]
         },
         {
           "id": "ling-supp-morphology",
           "title": "Language as Form: Morphology",
-          "tag": "SUPPLEMENTARY HANDOUT",
-          "summary": "An additional morphology handout about the definition of a word and word formation.",
+          "tag": "ADDITIONAL TOPIC",
+          "summary": "Morphology: the definition of a word and word formation.",
           "semester": "1",
           "section": "Linguistics",
           "supplementary": true,
@@ -5504,15 +5475,14 @@ window.STUDIFY_DATA = {
             }
           ],
           "cheat": [
-            "An additional morphology handout about the definition of a word and word formation."
-          ],
-          "source": "morphology course.docx"
+            "Morphology: the definition of a word and word formation."
+          ]
         },
         {
           "id": "ling-supp-morphemes",
           "title": "Morphemes and Other Morphological Building Blocks",
-          "tag": "SUPPLEMENTARY HANDOUT",
-          "summary": "An additional morphology handout about inflectional and derivational morphology.",
+          "tag": "ADDITIONAL TOPIC",
+          "summary": "Morphology: inflectional and derivational morphology.",
           "semester": "1",
           "section": "Linguistics",
           "supplementary": true,
@@ -5861,9 +5831,8 @@ window.STUDIFY_DATA = {
             }
           ],
           "cheat": [
-            "An additional morphology handout about inflectional and derivational morphology."
-          ],
-          "source": "morphemes.docx"
+            "Morphology: inflectional and derivational morphology."
+          ]
         }
       ],
       "exercises": [
@@ -6020,15 +5989,13 @@ window.STUDIFY_DATA = {
       "code": "CIV",
       "icon": "⌂",
       "tone": "gold",
-      "description": "Study British and American civilization through the existing class notes and the complete Anglo-Saxon Culture and Civilization handout.",
-      "source": "CIV L1 s1 lessons (1).pdf · handwritten class notes",
+      "description": "Study British and American civilization through clear lectures, examples, and revision materials.",
       "status": "Available",
       "lessons": [
         {
           "id": "civ-intro",
           "title": "Civilization Generally",
           "tag": "INTRODUCTION",
-          "source": "CIV L1 s1 lessons · handwritten notes, p. 1",
           "summary": "How the module is assessed, language families, the UK vs. Great Britain vs. Ireland, the UK leaving the EU, and the decline of the UK in power.",
           "sections": [
             {
@@ -6198,7 +6165,6 @@ window.STUDIFY_DATA = {
           "id": "civ-celts",
           "title": "The Celts",
           "tag": "IRON AGE",
-          "source": "CIV L1 s1 lessons · handwritten notes, p. 2",
           "summary": "Who the Celts were, why they invaded, their tribes, and their achievements: religious, social, cultural, political and economic.",
           "sections": [
             {
@@ -6352,7 +6318,6 @@ window.STUDIFY_DATA = {
           "id": "civ-romans",
           "title": "The Romans (43–430 AD)",
           "tag": "ROMAN BRITAIN",
-          "source": "CIV L1 s1 lessons · handwritten notes, pp. 3–4",
           "summary": "Who the Romans were, why they invaded, why the Celts were defeated, the three attempts, their vital aspects, and why they left.",
           "sections": [
             {
@@ -6547,7 +6512,6 @@ window.STUDIFY_DATA = {
           "id": "civ-anglosaxons",
           "title": "The Anglo-Saxons (430–853 AD)",
           "tag": "EARLY KINGDOMS",
-          "source": "CIV L1 s1 lessons · handwritten notes, pp. 5–6",
           "summary": "Who the Anglo-Saxons were, why they invaded, the fate of the Romano-Britons, and their social, political, economic, cultural and religious aspects.",
           "sections": [
             {
@@ -6775,7 +6739,6 @@ window.STUDIFY_DATA = {
           "id": "civ-vikings",
           "title": "The Viking Invasion of Britain and the Question of Kingship (853–1040)",
           "tag": "VIKING AGE",
-          "source": "CIV L1 s1 lessons · handwritten notes, pp. 7–8",
           "summary": "Who the Vikings were, how they invaded, and the line of rulers: Alfred the Great, Athelstan, Edward, Ethelred II, Cnut and Edward the Confessor.",
           "sections": [
             {
@@ -6985,7 +6948,6 @@ window.STUDIFY_DATA = {
           "id": "civ-norman",
           "title": "The Norman Invasion of Britain and the Succession Issue (1040–1066)",
           "tag": "1066 · THE NORMAN CONQUEST",
-          "source": "CIV L1 s1 lessons · handwritten notes, p. 9",
           "summary": "Who the Normans were, the three claimants to the throne, the decisive battles of 1066, and how the Norman conquest changed Britain.",
           "sections": [
             {
@@ -7112,7 +7074,6 @@ window.STUDIFY_DATA = {
           "id": "civ-feudalism",
           "title": "National Policy and the Succession Issue (1066–)",
           "tag": "1066 ONWARDS",
-          "source": "CIV L1 s1 lessons · handwritten notes, pp. 10–11",
           "summary": "Feudalism: its definition, origins, hierarchy and homage, plus William’s land policy, taxation, the Domesday Book and the changes to the court and the Witan.",
           "sections": [
             {
@@ -7322,9 +7283,6 @@ window.STUDIFY_DATA = {
                 },
                 {
                   "p": "Geographical Map of United Kingdom of Great Britain"
-                },
-                {
-                  "p": "SOURCE: https://geology.com/world/united-kingdom- satellite-image.shtml#google_vignette"
                 }
               ]
             }
@@ -7346,8 +7304,7 @@ window.STUDIFY_DATA = {
               "definition": "Select two facts from the lecture and explain them using the original course terminology.",
               "example": "Support your answer with details from the lecture."
             }
-          ],
-          "source": "Anglo-Saxon Culture and Civilization · Dr. Fatiha Belmerabet · LMD1 · Academic Year 2021–2022"
+          ]
         },
         {
           "id": "civ-poly-s1-02",
@@ -7495,18 +7452,6 @@ window.STUDIFY_DATA = {
                   "p": "Thanks to their use of iron and their developed techniques of farming, they imposed themselves on the Iberians. They came in successive waves and savagely killed and chased the Iberians and settled their lands by force. They brought with them their dialects and culture. In the end, they could mix and co-exist together and developed new dialects which some of them still exist like Erse, Gaelic, and welsh .the Celts did not trade with other people in Europe except their relative in the north of France who taught them to use coins instead of iron bars. They also helped them to push out the roman invasion of northern France. It is there where Julius Caesar saw for the first time the British Celts and decided to hold a military campaign to invade Britain later on."
                 },
                 {
-                  "p": "Celtic Tribe’s Houses"
-                },
-                {
-                  "p": "Source: https://celticlifeintl.com/the-celts-of-england/"
-                },
-                {
-                  "p": "Celtic Warriors"
-                },
-                {
-                  "p": "Source : https://celticlifeintl.com/the-celts-of-england/"
-                },
-                {
                   "h": "3. The Romans"
                 },
                 {
@@ -7543,13 +7488,7 @@ window.STUDIFY_DATA = {
                   "p": "Roman road in Britain"
                 },
                 {
-                  "p": "Source: https://www.odysseytraveller.com/articles/roman - roads-in-the-british-isles/"
-                },
-                {
                   "p": "A Romanized Celtic Warrior"
-                },
-                {
-                  "p": "Source : https://www.alamy.com/stock-photo/romans- celts.html?sortBy=relevant"
                 }
               ]
             }
@@ -7571,8 +7510,7 @@ window.STUDIFY_DATA = {
               "definition": "Select two facts from the lecture and explain them using the original course terminology.",
               "example": "Support your answer with details from the lecture."
             }
-          ],
-          "source": "Anglo-Saxon Culture and Civilization · Dr. Fatiha Belmerabet · LMD1 · Academic Year 2021–2022"
+          ]
         },
         {
           "id": "civ-poly-s1-03",
@@ -7706,9 +7644,6 @@ window.STUDIFY_DATA = {
                 },
                 {
                   "p": "Anglo-Saxon Warriors Landing on the Shores of Britain"
-                },
-                {
-                  "p": "Source: https://www.quora.com/Have-Anglo-Saxons-ever-nearly-been-driven-out- by-Celts-from-Britain"
                 }
               ]
             }
@@ -7730,8 +7665,7 @@ window.STUDIFY_DATA = {
               "definition": "Select two facts from the lecture and explain them using the original course terminology.",
               "example": "Support your answer with details from the lecture."
             }
-          ],
-          "source": "Anglo-Saxon Culture and Civilization · Dr. Fatiha Belmerabet · LMD1 · Academic Year 2021–2022"
+          ]
         },
         {
           "id": "civ-poly-s1-04",
@@ -7859,9 +7793,6 @@ window.STUDIFY_DATA = {
                 },
                 {
                   "p": "The Raid on Lindisfarne"
-                },
-                {
-                  "p": "Source:https://www.thecollector.com/danes-or-vikings- in-england/"
                 }
               ]
             }
@@ -7883,8 +7814,7 @@ window.STUDIFY_DATA = {
               "definition": "Select two facts from the lecture and explain them using the original course terminology.",
               "example": "Support your answer with details from the lecture."
             }
-          ],
-          "source": "Anglo-Saxon Culture and Civilization · Dr. Fatiha Belmerabet · LMD1 · Academic Year 2021–2022"
+          ]
         },
         {
           "id": "civ-poly-s1-05",
@@ -7999,13 +7929,7 @@ window.STUDIFY_DATA = {
                   "p": "The reenactment of the Battle of Hastings; with a reconstruction image suggesting what the original Windsor castle constructed by William the Conqueror may have looked like in 1085"
                 },
                 {
-                  "p": "Source: https://www.thecollector.com/7-norman- castles-built-by-william-the-conquerer/"
-                },
-                {
                   "p": "Bayeaux Tapestry: Scene depicting Bishop Odo of Bayeux wielding a staff of authority (baculum) during the Battle of Hastings, rallying and encouraging the fighters."
-                },
-                {
-                  "p": "Source :https://fr.wikipedia.org/wiki/Tapisserie_de_Ba yeux"
                 }
               ]
             }
@@ -8027,8 +7951,7 @@ window.STUDIFY_DATA = {
               "definition": "Select two facts from the lecture and explain them using the original course terminology.",
               "example": "Support your answer with details from the lecture."
             }
-          ],
-          "source": "Anglo-Saxon Culture and Civilization · Dr. Fatiha Belmerabet · LMD1 · Academic Year 2021–2022"
+          ]
         },
         {
           "id": "civ-poly-s1-06",
@@ -8087,8 +8010,7 @@ window.STUDIFY_DATA = {
               "definition": "Select two facts from the lecture and explain them using the original course terminology.",
               "example": "Support your answer with details from the lecture."
             }
-          ],
-          "source": "Anglo-Saxon Culture and Civilization · Dr. Fatiha Belmerabet · LMD1 · Academic Year 2021–2022"
+          ]
         },
         {
           "id": "civ-poly-s1-07",
@@ -8116,16 +8038,10 @@ window.STUDIFY_DATA = {
                   "p": "Henry VII (1485-1509)"
                 },
                 {
-                  "p": "Source: https://www.whobegatwhom.co.uk/ind2169.html"
-                },
-                {
                   "h": "2. Henry VIII and the Church of England"
                 },
                 {
                   "p": "Henry VIII (1509-1547) was the son of Henry VII. He began his reign by fighting France and Scotland and could subdue the latter. In 1521, he received from the Pope, the title of ‘Fidei Defensor’, for writing a treatise in which he defended Catholicism. However, six years later, he asked the Pope for permission to divorce his first of six wives, Catherine of Aragon. The Pope refused and Henry broke all religious relations with the Catholic Pope in Rome and declared himself the sole head of the Church in England in 1534. To do this he was encouraged by his Bishop Thomas Cranmer. He abolished the monasteries, confiscated their goods, and persecuted the papists. The Catholic humanist, Thomas More, was executed in 1535. This event is known as the reformation, by which the official religion of England became Protestantism instead of Catholicism. Thus, England became independent from Rome in religious matters. The Pope could no longer appoint the archbishops and other clergies from Rome and control England through them. The reign of Henry VIII coincided with a tremendous cultural and intellectual event in Europe and, of course, in England, which was the Renaissance. Henry VIII"
-                },
-                {
-                  "p": "Source: https://fr.vikidia.org/wiki/Fichier:Henry_VIII.jpg"
                 },
                 {
                   "h": "3. Edward VI"
@@ -8140,9 +8056,6 @@ window.STUDIFY_DATA = {
                   "p": "Mary I or Mary Tudor (1553-1558), daughter of Henry VIII and Catherine of Aragon, was a passionate Roman Catholic. In 1554, she married the future Philip II of Spain and re-established the Papal authority in England. The Protestants were persecuted and she burned more than 300 of them in three years. Bishop Cranmer was burnt alive in 1556. Under the reign of Mary I, the French recaptured Calais, which had been under English rule for 211 years. Mary Tudor"
                 },
                 {
-                  "p": "Source:https://en.wikipedia.org/wiki/Mary_Tudor,_Queen_of_France#/media/Fi le:1496_Mary_Tudor.jpg"
-                },
-                {
                   "h": "5. Queen Elizabeth I (1558-1603)"
                 },
                 {
@@ -8150,9 +8063,6 @@ window.STUDIFY_DATA = {
                 },
                 {
                   "p": "Portrait of Queen Elizabeth I by Segar, 1585"
-                },
-                {
-                  "p": "Source:https://fr.wikipedia.org/wiki/%C3%89lisabeth_Ire_(reine_d%27An gleterre)"
                 }
               ]
             }
@@ -8174,8 +8084,7 @@ window.STUDIFY_DATA = {
               "definition": "Select two facts from the lecture and explain them using the original course terminology.",
               "example": "Support your answer with details from the lecture."
             }
-          ],
-          "source": "Anglo-Saxon Culture and Civilization · Dr. Fatiha Belmerabet · LMD1 · Academic Year 2021–2022"
+          ]
         },
         {
           "id": "civ-poly-s1-08",
@@ -8285,8 +8194,7 @@ window.STUDIFY_DATA = {
               "definition": "Select two facts from the lecture and explain them using the original course terminology.",
               "example": "Support your answer with details from the lecture."
             }
-          ],
-          "source": "Anglo-Saxon Culture and Civilization · Dr. Fatiha Belmerabet · LMD1 · Academic Year 2021–2022"
+          ]
         },
         {
           "id": "civ-poly-s2-01",
@@ -8429,8 +8337,7 @@ window.STUDIFY_DATA = {
               "definition": "Select two facts from the lecture and explain them using the original course terminology.",
               "example": "Support your answer with details from the lecture."
             }
-          ],
-          "source": "Anglo-Saxon Culture and Civilization · Dr. Fatiha Belmerabet · LMD1 · Academic Year 2021–2022"
+          ]
         },
         {
           "id": "civ-poly-s2-02",
@@ -8540,8 +8447,7 @@ window.STUDIFY_DATA = {
               "definition": "Select two facts from the lecture and explain them using the original course terminology.",
               "example": "Support your answer with details from the lecture."
             }
-          ],
-          "source": "Anglo-Saxon Culture and Civilization · Dr. Fatiha Belmerabet · LMD1 · Academic Year 2021–2022"
+          ]
         },
         {
           "id": "civ-poly-s2-03",
@@ -8618,8 +8524,7 @@ window.STUDIFY_DATA = {
               "definition": "Select two facts from the lecture and explain them using the original course terminology.",
               "example": "Support your answer with details from the lecture."
             }
-          ],
-          "source": "Anglo-Saxon Culture and Civilization · Dr. Fatiha Belmerabet · LMD1 · Academic Year 2021–2022"
+          ]
         },
         {
           "id": "civ-poly-s2-04",
@@ -8756,15 +8661,14 @@ window.STUDIFY_DATA = {
               "definition": "Select two facts from the lecture and explain them using the original course terminology.",
               "example": "Support your answer with details from the lecture."
             }
-          ],
-          "source": "Anglo-Saxon Culture and Civilization · Dr. Fatiha Belmerabet · LMD1 · Academic Year 2021–2022"
+          ]
         },
         {
           "id": "civ-poly-s2-05",
           "lectureNumber": 4,
           "title": "Slavery in the New World",
           "tag": "ANGLO-SAXON CULTURE AND CIVILIZATION",
-          "summary": "The definition of slavery and the types of slavery discussed in the handout.",
+          "summary": "The definition of slavery and its types.",
           "semester": "2",
           "section": "American Civilization · Approved Polycopié",
           "verbatim": true,
@@ -8824,14 +8728,14 @@ window.STUDIFY_DATA = {
             }
           ],
           "cheat": [
-            "The definition of slavery and the types of slavery discussed in the handout.",
+            "The definition of slavery and its types.",
             "Use the lecture headings and chronological sequence to revise the material."
           ],
           "practice": [
             {
               "question": "Explain the main historical developments discussed in Slavery in the New World.",
               "term": "Slavery in the New World",
-              "definition": "The definition of slavery and the types of slavery discussed in the handout.",
+              "definition": "The definition of slavery and its types.",
               "example": "Use a named event, person, place, or date from the lecture."
             },
             {
@@ -8840,8 +8744,7 @@ window.STUDIFY_DATA = {
               "definition": "Select two facts from the lecture and explain them using the original course terminology.",
               "example": "Support your answer with details from the lecture."
             }
-          ],
-          "source": "Anglo-Saxon Culture and Civilization · Dr. Fatiha Belmerabet · LMD1 · Academic Year 2021–2022"
+          ]
         },
         {
           "id": "civ-poly-s2-06",
@@ -8908,9 +8811,6 @@ window.STUDIFY_DATA = {
                   "p": "Depiction of the Triangular Trade of Slaves, Sugar, and Rum with New England Instead of Europe as the Third Corner"
                 },
                 {
-                  "p": "Source: https://en.wikipedia.org/wiki/Triangular_trade"
-                },
-                {
                   "h": "5. Effects"
                 },
                 {
@@ -8954,8 +8854,7 @@ window.STUDIFY_DATA = {
               "definition": "Select two facts from the lecture and explain them using the original course terminology.",
               "example": "Support your answer with details from the lecture."
             }
-          ],
-          "source": "Anglo-Saxon Culture and Civilization · Dr. Fatiha Belmerabet · LMD1 · Academic Year 2021–2022"
+          ]
         }
       ],
       "exercises": [
@@ -9092,7 +8991,7 @@ window.STUDIFY_DATA = {
         {
           "id": "civ-poly-ex-04",
           "title": "Remember the date",
-          "prompt": "In which year does the handout date the founding of Pennsylvania?",
+          "prompt": "In which year does the lecture date the founding of Pennsylvania?",
           "options": [
             "1681",
             "1620",
@@ -9105,7 +9004,7 @@ window.STUDIFY_DATA = {
         {
           "id": "civ-poly-ex-05",
           "title": "Classify a type of slavery",
-          "prompt": "Which of the following is listed as a type of slavery in the handout?",
+          "prompt": "Which of the following is listed as a type of slavery?",
           "options": [
             "Chattel Slavery",
             "The Heptarchy",
@@ -9150,14 +9049,12 @@ window.STUDIFY_DATA = {
       "icon": "T",
       "tone": "mint",
       "description": "Build academic study skills and understand research, methods, and sources.",
-      "source": "TTU.zip · supplied lecture PDFs and images",
       "status": "Available",
       "lessons": [
         {
           "id": "ttu-intro",
           "title": "Course Introduction and Objectives",
           "tag": "GETTING STARTED",
-          "source": "TTU.zip · TTU-Intro.png and TTU-LectureOne(Probably).png",
           "summary": "An introduction to Research Methodology for L1 EFL students at the University of Oran 2.",
           "sections": [
             {
@@ -9207,7 +9104,6 @@ window.STUDIFY_DATA = {
           "lectureNumber": 2,
           "title": "Prerequisites",
           "tag": "GETTING STARTED",
-          "source": "TTU.zip · TTU-LectureTwo(Probably).png",
           "summary": "Review the prerequisite knowledge and techniques for the course.",
           "sections": [
             {
@@ -9247,7 +9143,6 @@ window.STUDIFY_DATA = {
           "id": "ttu-research",
           "title": "What Is Research?",
           "tag": "RESEARCH FOUNDATIONS",
-          "source": "TTU.zip · Lecture 3.pdf",
           "summary": "Definitions and meanings of research, including definitions attributed to scholars.",
           "sections": [
             {
@@ -9311,7 +9206,6 @@ window.STUDIFY_DATA = {
           "id": "ttu-academic",
           "title": "Scientific and Academic Research",
           "tag": "RESEARCH METHODS",
-          "source": "TTU.zip · Lecture 4.pdf",
           "summary": "Understand the purposes and settings of scientific and academic research.",
           "sections": [
             {
@@ -9367,7 +9261,6 @@ window.STUDIFY_DATA = {
           "id": "ttu-aims",
           "title": "Aims and Characteristics of Research",
           "tag": "RESEARCH FOUNDATIONS",
-          "source": "TTU.zip · Lecture 5.pdf",
           "summary": "Understand why research is conducted and the qualities of well-organized research.",
           "sections": [
             {
@@ -9449,7 +9342,6 @@ window.STUDIFY_DATA = {
           "id": "ttu-types",
           "title": "Types of Research",
           "tag": "RESEARCH METHODS",
-          "source": "TTU.zip · Lecture 6.pdf",
           "summary": "Distinguish descriptive, analytical, applied, fundamental, quantitative, qualitative, and empirical research.",
           "sections": [
             {
@@ -9509,7 +9401,6 @@ window.STUDIFY_DATA = {
           "id": "ttu-sources",
           "title": "Sources of Data Collection",
           "tag": "DATA COLLECTION",
-          "source": "TTU.zip · Lecture 8.pdf",
           "summary": "Distinguish primary and secondary sources and recognize examples of each.",
           "sections": [
             {

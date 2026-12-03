@@ -134,3 +134,31 @@
 .active-recall span{font-size:12px;line-height:1.55;color:var(--muted)}
 .lecture-section{align-items:start}
 @media(max-width:620px){.study-chunk>summary{padding:12px;font-size:12px}.chunk-content{padding:2px 12px 13px}.course-paragraph{font-size:13px;line-height:1.8}.study-howto{padding:12px}}
+
+/* Simple, stable lesson layout: no accordion movement or animated scrolling. */
+html{scroll-behavior:auto!important}
+.compact-topic{margin:12px 0 18px;padding:15px 17px;border:1px solid var(--line);border-radius:14px;background:var(--surface)}
+.compact-topic h3:empty{display:none}
+.compact-topic h3{font:700 14px/1.45 'Manrope',sans-serif;margin:0 0 10px}
+.compact-topic .course-paragraph,.lecture-section .course-paragraph{font-size:13px;line-height:1.72;margin:0 0 9px;color:var(--text)}
+.compact-topic .course-paragraph:last-of-type{margin-bottom:0}
+.compact-topic .active-recall{margin-top:12px}
+
+/* Continuous lecture layout: no accordion, pause/recall or forced step-by-step UI. */
+.lecture-body .lecture-section{align-items:start}
+.lecture-body .lecture-section>div{min-width:0}
+.lecture-body .source-sub{margin:22px 0 10px}
+.lecture-body .course-paragraph{margin:0 0 12px;line-height:1.78}
+.lecture-support{margin:28px 0 8px;padding-top:20px;border-top:1px solid var(--line)}
+.lecture-support>h2{font-size:17px;margin:0 0 14px}
+.bottom-quiz{margin-top:24px}
+
+.revision-intro{font-size:12px;color:var(--muted);max-width:700px;margin:0 0 22px;line-height:1.7}
+.revision-topics{padding:10px 0 4px;border-bottom:1px solid var(--line)}
+.revision-topics b{font-size:10px;color:var(--accent);letter-spacing:.6px}
+.revision-topics p{font-size:10px;line-height:1.7;color:var(--muted);margin:5px 0 8px}
+.semester-master-sheet .cheat-card{margin:13px 0}
+.revision-recap{padding:12px 0 8px;border-bottom:1px solid var(--line)}
+.revision-recap>b{font-size:10px;letter-spacing:.6px;color:var(--accent)}
+.revision-recap p{font-size:11px;line-height:1.7;color:var(--muted);margin:8px 0}
+.revision-recap strong{color:var(--text);font-weight:700}
