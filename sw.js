@@ -1,4 +1,4 @@
-const VERSION='v11-2026-12-03';
+const VERSION='v13-2026-12-07';
 const CACHE='studify-static-'+VERSION;
 const ASSETS=['./','./index.html','./styles.css','./data.js','./storage.js','./app.js','./manifest.webmanifest','./assets/favicon.svg','./assets/icon-192.png','./assets/icon-512.png'];
 const CODE=/\.(?:html|js|css|webmanifest)$/;

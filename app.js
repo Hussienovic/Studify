@@ -830,6 +830,33 @@
   function renderNotFound(){shell('<div class="page-intro"><div class="eyebrow">NOT FOUND</div><h1>That page isn’t here.</h1><p>Try returning to your subjects.</p><a class="button primary" href="#home">Go home →</a></div>')}
   function init(){renderSubjects();updateStats();if(location.hash&&location.hash!=='#home')route();}
   init();
+
+  // Progressive Web App installation prompt; native APK/EXE packages are not published yet.
+  let deferredInstallPrompt = null;
+  const installButton = document.getElementById('installStudify');
+  const installFeedback = document.getElementById('installFeedback');
+  const isAppleMobile = /iphone|ipad|ipod/i.test(navigator.userAgent);
+  window.addEventListener('beforeinstallprompt', event => { event.preventDefault(); deferredInstallPrompt = event; });
+  window.addEventListener('appinstalled', () => {
+    deferredInstallPrompt = null;
+    if (installButton) installButton.textContent = 'Studify installed ✓';
+    if (installFeedback) installFeedback.textContent = 'Studify is now installed on this device.';
+  });
+  if (installButton) installButton.addEventListener('click', async () => {
+    if (deferredInstallPrompt) {
+      deferredInstallPrompt.prompt();
+      const choice = await deferredInstallPrompt.userChoice;
+      if (installFeedback) installFeedback.textContent = choice.outcome === 'accepted' ? 'Installation accepted. Follow your browser’s instructions to finish.' : 'No problem — you can install Studify whenever you like.';
+      deferredInstallPrompt = null;
+    } else if (isAppleMobile) {
+      if (installFeedback) installFeedback.textContent = 'In Safari, tap Share, choose “Add to Home Screen”, then tap Add.';
+    } else if (window.matchMedia('(display-mode: standalone)').matches || navigator.standalone) {
+      if (installFeedback) installFeedback.textContent = 'Studify is already running as an installed app.';
+    } else if (installFeedback) {
+      installFeedback.textContent = 'Open this page in Chrome or Edge and use “Install app” from the address bar or browser menu.';
+    }
+  });
+
   if('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('./sw.js').catch(()=>{});
 
   if('serviceWorker' in navigator && location.protocol.startsWith('http')){
