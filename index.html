@@ -9,6 +9,14 @@
   <link rel="manifest" href="manifest.webmanifest" />
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
   <link rel="stylesheet" href="styles.css" />
+  <script>
+    // Capture the browser install event as early as possible so the app script cannot miss it.
+    window.__studifyInstallPromptEvent = null;
+    window.addEventListener('beforeinstallprompt', event => {
+      event.preventDefault();
+      window.__studifyInstallPromptEvent = event;
+    });
+  </script>
 </head>
 <body>
   <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>

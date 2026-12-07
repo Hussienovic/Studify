@@ -832,28 +832,47 @@
   init();
 
   // Progressive Web App installation prompt; native APK/EXE packages are not published yet.
-  let deferredInstallPrompt = null;
+  let deferredInstallPrompt = window.__studifyInstallPromptEvent || null;
   const installButton = document.getElementById('installStudify');
   const installFeedback = document.getElementById('installFeedback');
   const isAppleMobile = /iphone|ipad|ipod/i.test(navigator.userAgent);
-  window.addEventListener('beforeinstallprompt', event => { event.preventDefault(); deferredInstallPrompt = event; });
+  const isStandalone = window.matchMedia('(display-mode: standalone)').matches || navigator.standalone;
+  window.addEventListener('beforeinstallprompt', event => {
+    event.preventDefault();
+    deferredInstallPrompt = event;
+    window.__studifyInstallPromptEvent = event;
+  });
   window.addEventListener('appinstalled', () => {
     deferredInstallPrompt = null;
+    window.__studifyInstallPromptEvent = null;
     if (installButton) installButton.textContent = 'Studify installed ✓';
     if (installFeedback) installFeedback.textContent = 'Studify is now installed on this device.';
   });
   if (installButton) installButton.addEventListener('click', async () => {
-    if (deferredInstallPrompt) {
-      deferredInstallPrompt.prompt();
-      const choice = await deferredInstallPrompt.userChoice;
-      if (installFeedback) installFeedback.textContent = choice.outcome === 'accepted' ? 'Installation accepted. Follow your browser’s instructions to finish.' : 'No problem — you can install Studify whenever you like.';
-      deferredInstallPrompt = null;
-    } else if (isAppleMobile) {
-      if (installFeedback) installFeedback.textContent = 'In Safari, tap Share, choose “Add to Home Screen”, then tap Add.';
-    } else if (window.matchMedia('(display-mode: standalone)').matches || navigator.standalone) {
+    if (isStandalone) {
       if (installFeedback) installFeedback.textContent = 'Studify is already running as an installed app.';
-    } else if (installFeedback) {
-      installFeedback.textContent = 'Open this page in Chrome or Edge and use “Install app” from the address bar or browser menu.';
+      return;
+    }
+    if (deferredInstallPrompt) {
+      try {
+        deferredInstallPrompt.prompt();
+        const choice = await deferredInstallPrompt.userChoice;
+        if (installFeedback) installFeedback.textContent = choice.outcome === 'accepted'
+          ? 'Installation accepted. Follow your browser’s instructions to finish.'
+          : 'Installation was cancelled. You can try again from your browser menu.';
+      } catch (error) {
+        if (installFeedback) installFeedback.textContent = 'The browser could not open the install prompt. Try the browser menu instructions below.';
+        console.warn('Studify install prompt failed', error);
+      } finally {
+        deferredInstallPrompt = null;
+        window.__studifyInstallPromptEvent = null;
+      }
+    } else if (isAppleMobile) {
+      if (installFeedback) installFeedback.textContent = 'Open this page in Safari, tap Share, choose “Add to Home Screen”, then tap Add.';
+    } else if (/android/i.test(navigator.userAgent)) {
+      if (installFeedback) installFeedback.textContent = 'In Chrome, tap ⋮ (the three dots) and choose “Install app” or “Add to Home screen”. If neither appears, this browser may not support installation.';
+    } else {
+      if (installFeedback) installFeedback.textContent = 'In Chrome or Edge, open the browser menu and choose “Install Studify” or “Apps → Install this site as an app”. If that option is missing, check that you are visiting the HTTPS website.';
     }
   });
 
