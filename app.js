@@ -12,11 +12,12 @@
   let activeLesson = null;
 
   function save(){ window.StudifyStorage.save(state); updateStats(); }
-  function setTheme(theme){ state.theme=theme; document.documentElement.dataset.theme=theme; $('#themeIcon').textContent=theme==='dark'?'☾':'☀'; document.querySelector('meta[name="theme-color"]').content=theme==='dark'?'#080a0c':'#f5f8f6'; save(); }
+  function setTheme(theme){ state.theme=theme; document.documentElement.dataset.theme=theme; $('#themeIcon').innerHTML=theme==='dark'?'<path d="M20.5 15.5A8.5 8.5 0 0 1 8.5 3.5 8.5 8.5 0 1 0 20.5 15.5Z"/>':'<circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/>'; document.querySelector('meta[name="theme-color"]').content=theme==='dark'?'#101c1a':'#effcf6'; save(); }
   document.documentElement.dataset.theme=state.theme || 'dark';
-  $('#themeIcon').textContent=(state.theme || 'dark')==='dark'?'☾':'☀';
-  document.querySelector('meta[name="theme-color"]').content=(state.theme || 'dark')==='dark'?'#080a0c':'#f5f8f6';
+  $('#themeIcon').innerHTML=(state.theme || 'dark')==='dark'?'<path d="M20.5 15.5A8.5 8.5 0 0 1 8.5 3.5 8.5 8.5 0 1 0 20.5 15.5Z"/>':'<circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/>';
+  document.querySelector('meta[name="theme-color"]').content=(state.theme || 'dark')==='dark'?'#101c1a':'#effcf6';
   $('#themeToggle').addEventListener('click',()=>setTheme(state.theme==='dark'?'light':'dark'));
+  const searchInput=$('#siteSearch'); if(searchInput) searchInput.addEventListener('input',()=>{const term=searchInput.value.trim().toLowerCase();document.querySelectorAll('.subject-card').forEach(card=>{const subject=DATA.subjects.find(s=>s.id===card.dataset.subject);card.hidden=!!term&&!((subject?.name+' '+subject?.description).toLowerCase().includes(term));});});
   $('#menuToggle').addEventListener('click',()=>$('#mobileNav').classList.toggle('open'));
   $('#mobileNav').addEventListener('click',e=>{if(e.target.closest('a'))$('#mobileNav').classList.remove('open')});
   window.addEventListener('hashchange', route);
@@ -675,7 +676,34 @@
   function q(id,text,options,answer,explanation,lesson){return {id,text,options,answer,explanation,lesson};}
 
   function renderHome(){ app.innerHTML = homeMarkup; renderSubjects(); updateStats(); window.scrollTo(0,0); }
-  function renderSubjects(){ const grid=$('#subjectGrid'); if(!grid)return; grid.innerHTML=DATA.subjects.map((s,i)=>`<a class="subject-card ${s.tone}" href="#subject/${s.id}"><div class="subject-card-head"><span class="subject-icon">${s.icon}</span><span class="subject-index">0${i+1}</span></div><div><span class="subject-semester">Semestre 1 · Semestre 2</span><h3>${s.name}</h3><p>${s.description}</p></div><div class="subject-card-foot"><span>Explore subject</span><span class="arrow">↗</span></div></a>`).join(''); }
+  function renderSubjects(){
+    const grid=$('#subjectGrid'); if(!grid)return;
+    const icons={
+      literature:'<svg viewBox="0 0 48 48"><path d="M5 10c7-3 13-2 19 2v27c-6-4-12-5-19-2V10Zm38 0c-7-3-13-2-19 2v27c6-4 12-5 19-2V10Z"/></svg>',
+      lingpho:'<svg viewBox="0 0 48 48"><path d="M7 10c0-4 4-7 9-7h17c5 0 8 3 8 7v17c0 5-3 8-8 8H22l-10 8v-9c-3-1-5-4-5-7V10Z"/><circle cx="17" cy="19" r="2"/><circle cx="25" cy="19" r="2"/><circle cx="33" cy="19" r="2"/></svg>',
+      civilization:'<svg viewBox="0 0 48 48"><path d="M5 16 24 6l19 10H5ZM9 20h5v17H9zm12 0h6v17h-6zm13 0h5v17h-5zM5 41h38v3H5z"/></svg>',
+      ttu:'<svg viewBox="0 0 48 48"><path d="M6 7h36v7H27v31h-7V14H6z"/></svg>',
+      'written-expression':'<svg viewBox="0 0 48 48"><path d="m8 34 23-26 9 8-23 26-11 3zM28 12l9 8"/></svg>',
+      grammar:'<svg viewBox="0 0 48 48"><path d="M7 38V10h7v11h13V10h7v28h-7V27H14v11z"/></svg>',
+      'algerian-history':'<svg viewBox="0 0 48 48"><path d="M25 4 34 8l7 8-2 9 5 7-9 9-12-2-9 2-8-8 2-10-3-8 10-7z"/></svg>'
+    };
+    const tones={literature:'literature',lingpho:'lingpho',civilization:'civilization',ttu:'ttu','written-expression':'written','grammar':'grammar','algerian-history':'history'};
+    const cards=DATA.subjects.map((s,i)=>{
+      const total=s.lessons?.length||0;
+      const done=(state.completedLessonIds||[]).filter(id=>s.lessons.some(l=>l.id===id)).length;
+      const pct=total?Math.round(done/total*100):0;
+      return `<a class="subject-card tone-${tones[s.id]||'literature'}" href="#subject/${s.id}" data-subject="${s.id}">
+        <span class="card-art"></span><div class="subject-card-head"><span class="subject-icon">${icons[s.id]||icons.literature}</span><span class="card-arrow"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></span></div>
+        <div class="subject-card-main"><h3>${s.name}</h3><p>${total} Lectures</p></div>
+        <div class="subject-progress"><span><i style="width:${pct}%"></i></span><small>${done}/${total} Completed · ${pct}%</small></div>
+      </a>`;
+    }).join('');
+    grid.innerHTML=cards;
+    document.querySelectorAll('.subject-filters button').forEach(btn=>btn.addEventListener('click',()=>{
+      document.querySelectorAll('.subject-filters button').forEach(b=>b.classList.toggle('active',b===btn));
+      grid.querySelectorAll('.subject-card').forEach(card=>{card.hidden=btn.dataset.filter==='exercises' && !DATA.subjects.find(s=>s.id===card.dataset.subject)?.lessons?.some(l=>l.practice?.length||questionPools[l.id]?.length);});
+    }));
+  }
   function updateStats(){const attempts=state.attempts.length, answered=state.answeredIds.length, history=Object.values(state.questionHistory), totalResponses=history.reduce((n,h)=>n+h.count,0), correct=history.reduce((n,h)=>n+h.correct,0); const a=$('#statAttempts'),b=$('#statAnswered'),c=$('#statAccuracy'); if(a)a.textContent=attempts; if(b)b.textContent=answered; if(c)c.textContent=totalResponses?Math.round(correct/totalResponses*100)+'%':'—'; const queue=$('#revisionQueue'); if(queue){const missed=Object.entries(state.questionHistory).filter(([,h])=>h.incorrect>0).sort((a,b)=>(b[1].last||0)-(a[1].last||0)).slice(0,5);const revisionItems=(state.revision||[]).filter(r=>r.nextIndex<r.dueDates.length).sort((a,b)=>a.dueDates[a.nextIndex].localeCompare(b.dueDates[b.nextIndex])).slice(0,5);queue.innerHTML=`<div class="queue-head"><div><div class="eyebrow">YOUR REVISION LIST</div><h3>${missed.length?'Worth another look.':'Keep your learning fresh.'}</h3></div><span>${missed.length} questions · ${revisionItems.length} lessons</span></div>${missed.map(([id,h])=>{const q=Object.values(questionPools).flat().find(item=>item.id===(h.questionId||id.split('::').pop()));return `<div class="queue-row"><span class="queue-mark">↻</span><div><b>${q?q.text:'Question to revisit'}</b><small>${h.lesson} · ${h.incorrect} incorrect ${h.incorrect===1?'answer':'answers'}</small></div><a href="#subject/${h.subject}">Review →</a></div>`}).join('')}${revisionItems.map(r=>{const due=r.dueDates[r.nextIndex];const dueLabel=new Date(due+'T00:00:00').toLocaleDateString(undefined,{day:'numeric',month:'short'});return `<div class="queue-row"><span class="queue-mark">◷</span><div><b>${r.title}</b><small>${r.subjectName} · Suggested review ${dueLabel}</small></div><a href="#lesson/${r.subject}/${r.lesson}">Open lesson →</a></div>`}).join('')}${!missed.length&&!revisionItems.length?'<div class="queue-empty"><span>✦</span><div><b>Your revision list is clear.</b><small>Questions you get wrong and lessons to revisit will appear here.</small></div></div>':''}`;}}
   function subject(id){return DATA.subjects.find(s=>s.id===id)}
 
