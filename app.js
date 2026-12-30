@@ -672,7 +672,390 @@
     ]
 
   };
+
+  // Source-based question banks added for the supplied Semester 1 files.
+  questionPools['we-sentence'] = [
+    q('we-sentence-q01',"How many letters are in the English alphabet?", ["24", "25", "26", "28"], 2, "The English alphabet consists of 26 letters.", "Introduction to the Sentence"),
+    q('we-sentence-q02',"Which group contains the vowels?", ["A, E, I, O, U", "A, E, I, O, Y", "All letters except consonants", "A, I, U only"], 0, "The five vowels listed are A, E, I, O, U.", "Introduction to the Sentence"),
+    q('we-sentence-q03',"What is a word?", ["A complete paragraph", "A meaningful combination of letters", "A group of clauses", "A punctuation mark"], 1, "A meaningful combination of letters is called a word.", "Introduction to the Sentence"),
+    q('we-sentence-q04',"What is a sentence?", ["Any group of letters", "A group of words conveying a complete thought", "A single verb", "A group without meaning"], 1, "A sentence conveys a complete thought or makes complete sense.", "Introduction to the Sentence"),
+    q('we-sentence-q05',"What does the subject indicate?", ["The action only", "The person or thing about which something is said", "The punctuation", "The sentence tense"], 1, "The subject indicates the person or thing about which something is said.", "Introduction to the Sentence"),
+    q('we-sentence-q06',"In “Birds fly”, what is the subject?", ["fly", "Birds", "Birds fly", "None"], 1, "“Birds” is the subject.", "Introduction to the Sentence"),
+    q('we-sentence-q07',"What does the predicate tell us?", ["Something about the subject", "The title of a text", "The number of words", "The speaker’s identity"], 0, "The predicate is the part that tells something about the subject.", "Introduction to the Sentence"),
+    q('we-sentence-q08',"In “Joe is playing with toys”, which is the predicate?", ["Joe", "is playing with toys", "toys", "playing"], 1, "The predicate is “is playing with toys”.", "Introduction to the Sentence"),
+  ];
+  questionPools['we-types'] = [
+    q('we-types-q01',"Which sentence communicates a command?", ["I am studying.", "Go away.", "What time is it?", "I’m so excited!"], 1, "“Go away” is a command.", "Types of Sentences"),
+    q('we-types-q02',"Which sentence type asks for information?", ["Statement", "Command", "Question", "Exclamation"], 2, "A question asks something.", "Types of Sentences"),
+    q('we-types-q03',"What two elements does a clause contain?", ["A noun and adjective", "A subject and a verb", "Two verbs", "A phrase and a sentence"], 1, "A clause contains both a subject and a verb.", "Types of Sentences"),
+    q('we-types-q04',"An independent clause is:", ["An incomplete thought", "A complete thought that can stand alone", "A phrase without a verb", "A subordinating conjunction"], 1, "An independent clause can stand alone as a sentence.", "Types of Sentences"),
+    q('we-types-q05',"Which is a dependent clause?", ["I usually buy popcorn.", "They went home.", "When I go to the movies.", "She likes English."], 2, "“When I go to the movies” is incomplete on its own.", "Types of Sentences"),
+    q('we-types-q06',"Which word is a subordinating conjunction?", ["Although", "Book", "Quickly", "And"], 0, "Although is listed among subordinating conjunctions.", "Types of Sentences"),
+    q('we-types-q07',"Which sentence combines a dependent and independent clause?", ["When I go to the movies, I usually buy popcorn.", "When I go to the movies.", "I usually buy popcorn.", "Popcorn and movies."], 0, "The first clause is dependent; the second is independent.", "Types of Sentences"),
+    q('we-types-q08',"Which conjunction expresses a condition?", ["Because", "If", "Although", "Before"], 1, "If introduces a condition.", "Types of Sentences"),
+  ];
+  questionPools['we-phrases-clauses'] = [
+    q('we-phrases-clauses-q01',"What must a clause contain?", ["A subject-verb unit", "Only a noun", "No verb", "A preposition only"], 0, "A clause is a group of words with a subject-verb unit.", "Phrases vs. Clauses"),
+    q('we-phrases-clauses-q02',"A phrase is a group of words:", ["With a subject-verb unit", "Without a subject-verb unit", "That always has two clauses", "That must be a sentence"], 1, "A phrase does not contain a subject-verb unit.", "Phrases vs. Clauses"),
+    q('we-phrases-clauses-q03',"Which is a clause?", ["The bus to Eastmont Mall", "The bus goes to Eastmont Mall", "In the blue jacket", "After the movie"], 1, "“The bus goes…” contains a subject and verb.", "Phrases vs. Clauses"),
+    q('we-phrases-clauses-q04',"Which question helps identify the subject?", ["Where is the comma?", "Who or what does the action of the verb?", "How many syllables?", "What is the adjective?"], 1, "Ask who or what does the action of the verb.", "Phrases vs. Clauses"),
+    q('we-phrases-clauses-q05',"An -ing phrase requires what to become a clause in the notes?", ["A form of “to be”", "A modal verb", "A plural noun", "A conjunction only"], 0, "The notes state that -ing phrases require a form of “to be”.", "Phrases vs. Clauses"),
+    q('we-phrases-clauses-q06',"Relative pronoun phrases begin with:", ["because, although, if", "who, which, that", "and, but, or", "is, am, are"], 1, "They begin with who, which or that.", "Phrases vs. Clauses"),
+    q('we-phrases-clauses-q07',"In “People who are happy…”, “who are happy” is presented as:", ["A relative pronoun phrase", "An independent clause", "A complete sentence", "A coordinating conjunction"], 0, "The notes classify it as a relative pronoun phrase.", "Phrases vs. Clauses"),
+    q('we-phrases-clauses-q08',"The “Is it true that” test is used to distinguish:", ["Tenses", "Phrases and clauses", "Nouns and verbs", "Questions and commands"], 1, "The test helps identify whether a group is a clause or phrase.", "Phrases vs. Clauses"),
+  ];
+  questionPools['we-independent-dependent'] = [
+    q('we-independent-dependent-q01',"Which clause can stand alone?", ["Dependent", "Independent", "Relative phrase", "Prepositional phrase"], 1, "An independent clause expresses a complete thought.", "Independent vs. Dependent Clauses"),
+    q('we-independent-dependent-q02',"A dependent clause contains:", ["No subject or verb", "A subject and verb but an incomplete thought", "Only a noun", "Two independent clauses"], 1, "It has a subject and verb but does not express a complete thought.", "Independent vs. Dependent Clauses"),
+    q('we-independent-dependent-q03',"Which is dependent?", ["Mary broke my cellphone.", "I bought a new phone.", "Because Mary broke my cellphone.", "The phone is new."], 2, "The “Because…” clause needs an independent clause.", "Independent vs. Dependent Clauses"),
+    q('we-independent-dependent-q04',"What makes a clause dependent?", ["A subordinating word", "A capital letter", "A full stop", "A direct object"], 0, "Subordinating words make clauses dependent.", "Independent vs. Dependent Clauses"),
+    q('we-independent-dependent-q05',"Which sentence is correctly complete?", ["Because I was tired.", "Although she studied hard.", "When the teacher arrived.", "Because I was tired, I went to bed early."], 3, "The final example attaches the dependent clause to an independent clause.", "Independent vs. Dependent Clauses"),
+    q('we-independent-dependent-q06',"Where can a dependent clause appear?", ["Only at the end", "Before or after an independent clause", "Only as a title", "It cannot be combined"], 1, "Both dependent + independent and independent + dependent structures are shown.", "Independent vs. Dependent Clauses"),
+    q('we-independent-dependent-q07',"Which word can introduce a dependent clause?", ["Although", "Book", "Quickly", "Very"], 0, "Although is a subordinator.", "Independent vs. Dependent Clauses"),
+    q('we-independent-dependent-q08',"What is the role of the independent clause?", ["Complete the thought", "Make the sentence incomplete", "Remove the subject", "Replace the verb"], 0, "It provides the complete thought.", "Independent vs. Dependent Clauses"),
+  ];
+  questionPools['we-sentence-structures'] = [
+    q('we-sentence-structures-q01',"A simple sentence contains:", ["One independent clause", "Two independent clauses", "Only dependent clauses", "Two dependent clauses"], 0, "A simple sentence contains one independent clause.", "Types of Sentences: Structures and Functions"),
+    q('we-sentence-structures-q02',"A compound sentence contains:", ["One dependent clause", "Two independent clauses linked by a coordinating conjunction", "One independent clause only", "No clauses"], 1, "Compound sentences link two independent clauses.", "Types of Sentences: Structures and Functions"),
+    q('we-sentence-structures-q03',"Which list contains FANBOYS?", ["For, and, nor, but, or, yet, so", "If, when, because, although", "Who, which, that", "Is, am, are, was"], 0, "FANBOYS are for, and, nor, but, or, yet, so.", "Types of Sentences: Structures and Functions"),
+    q('we-sentence-structures-q04',"A complex sentence contains:", ["Two independent clauses only", "One independent and one or more dependent clauses", "Only phrases", "No conjunctions"], 1, "That is the definition given for a complex sentence.", "Types of Sentences: Structures and Functions"),
+    q('we-sentence-structures-q05',"A compound-complex sentence contains:", ["One independent clause only", "One or more independent and one or more dependent clauses", "Only dependent clauses", "A phrase and a word"], 1, "It contains both independent and dependent clauses.", "Types of Sentences: Structures and Functions"),
+    q('we-sentence-structures-q06',"Which is a complex sentence?", ["Bill rode his bike to school.", "She went to class even though she was sick.", "I like apples, but my sister loves bananas.", "Birds sing."], 1, "It contains an independent clause and a dependent clause.", "Types of Sentences: Structures and Functions"),
+    q('we-sentence-structures-q07',"Which function combines similar ideas?", ["Combining similar ideas", "Giving a command only", "Listing nouns", "Asking a question"], 0, "The notes list combining similar ideas as a function.", "Types of Sentences: Structures and Functions"),
+    q('we-sentence-structures-q08',"Which conjunction is coordinating?", ["Because", "Although", "Yet", "Unless"], 2, "Yet is one of the FANBOYS.", "Types of Sentences: Structures and Functions"),
+  ];
+  questionPools['we-sentence-patterns'] = [
+    q('we-sentence-patterns-q01',"Which pattern is Subject + Verb?", ["SV", "SVDO", "SVOO", "SVC"], 0, "Pattern 1 is SV.", "Sentence Patterns"),
+    q('we-sentence-patterns-q02',"“Dogs chase cats” follows which pattern?", ["SV", "SVDO", "SVOO", "SVC"], 1, "Dogs = subject, chase = verb, cats = direct object.", "Sentence Patterns"),
+    q('we-sentence-patterns-q03',"Which pattern includes an indirect and a direct object?", ["SV", "SVDO", "SVOO", "SVC"], 2, "Pattern 3 is SVOO.", "Sentence Patterns"),
+    q('we-sentence-patterns-q04',"“She is a doctor” follows which pattern?", ["SV", "SVDO", "SVOO", "SVC"], 3, "“A doctor” is the complement.", "Sentence Patterns"),
+    q('we-sentence-patterns-q05',"Which sentence is SV?", ["Birds sing.", "She reads books.", "She gave him a gift.", "The soup smells delicious."], 0, "Birds (subject) + sing (verb).", "Sentence Patterns"),
+    q('we-sentence-patterns-q06',"Which sentence is SVOO?", ["The baby sleeps.", "Tom sent Mary a letter.", "He became angry.", "Dogs chase cats."], 1, "Mary is the indirect object; a letter is the direct object.", "Sentence Patterns"),
+    q('we-sentence-patterns-q07',"In SVC, C stands for:", ["Conjunction", "Complement", "Clause", "Condition"], 1, "C stands for complement.", "Sentence Patterns"),
+    q('we-sentence-patterns-q08',"Which pattern is “The weather is cold”?", ["SV", "SVDO", "SVOO", "SVC"], 3, "“Cold” is a complement.", "Sentence Patterns"),
+  ];
+  questionPools['gr-parts-speech'] = [
+    q('gr-parts-speech-q01',"How many main parts of speech are noted?", ["6", "7", "8", "10"], 2, "The notes state that English has 8 main parts of speech.", "Parts of Speech"),
+    q('gr-parts-speech-q02',"Which is a proper noun?", ["city", "London", "water", "advice"], 1, "London is the proper noun example.", "Parts of Speech"),
+    q('gr-parts-speech-q03',"Which is an uncountable noun?", ["chair", "chairs", "water", "book"], 2, "Water, advice and information are given as uncountable examples.", "Parts of Speech"),
+    q('gr-parts-speech-q04',"Which is an auxiliary verb?", ["Believe", "Have", "Quickly", "Careful"], 1, "Be, do and have are listed as auxiliary verbs.", "Parts of Speech"),
+    q('gr-parts-speech-q05',"Which is a modal verb?", ["Study", "Must", "Eat", "Know"], 1, "Can, must, should and will are modal verbs.", "Parts of Speech"),
+    q('gr-parts-speech-q06',"In “He is a careful driver”, careful is:", ["An adverb", "An adjective", "A noun", "A preposition"], 1, "Careful describes the noun driver.", "Parts of Speech"),
+    q('gr-parts-speech-q07',"In “He drives carefully”, carefully is:", ["An adjective", "A noun", "An adverb", "A conjunction"], 2, "Carefully modifies the verb drives.", "Parts of Speech"),
+    q('gr-parts-speech-q08',"Why must a word be considered in its sentence?", ["One word can have different jobs", "Words never change roles", "Every word is a noun", "Sentence context is irrelevant"], 0, "The notes show “book” as both a verb and a noun.", "Parts of Speech"),
+  ];
+  questionPools['gr-present-tenses'] = [
+    q('gr-present-tenses-q01',"Which tense uses V/V+s?", ["Present simple", "Present continuous", "Present perfect", "Present perfect continuous"], 0, "Present simple uses V/V+s.", "Present Tenses"),
+    q('gr-present-tenses-q02',"Which form makes the present continuous?", ["have + V3", "am/is/are + V-ing", "had + V3", "will + V"], 1, "Present continuous uses am/is/are + V-ing.", "Present Tenses"),
+    q('gr-present-tenses-q03',"Which tense links a past action to now?", ["Past simple", "Present perfect", "Future simple", "Present continuous"], 1, "Present perfect is used for a past action linked to now.", "Present Tenses"),
+    q('gr-present-tenses-q04',"Which form is present perfect continuous?", ["have/has been + V-ing", "have/has + V3", "am/is/are + V-ing", "had been + V-ing"], 0, "That is the form in the notes.", "Present Tenses"),
+    q('gr-present-tenses-q05',"“She studies every day” illustrates:", ["Present simple", "Present continuous", "Present perfect", "Present perfect continuous"], 0, "It describes a habit.", "Present Tenses"),
+    q('gr-present-tenses-q06',"Which word pairs with a starting point?", ["For", "Since", "During", "While"], 1, "Since is used with a starting point such as Monday.", "Present Tenses"),
+    q('gr-present-tenses-q07',"“For three days” uses:", ["Since", "For", "At", "By"], 1, "For is used with a period.", "Present Tenses"),
+    q('gr-present-tenses-q08',"“She has finished her homework” is:", ["Present simple", "Present continuous", "Present perfect", "Past perfect"], 2, "Have/has + V3 is present perfect.", "Present Tenses"),
+  ];
+  questionPools['gr-past-tenses'] = [
+    q('gr-past-tenses-q01',"Which form is past simple?", ["V2", "have + V3", "will + V", "be + V3"], 0, "Past simple uses V2.", "Past Tenses"),
+    q('gr-past-tenses-q02',"Past continuous uses:", ["had + V3", "was/were + V-ing", "will have + V3", "have been + V-ing"], 1, "That is the stated form.", "Past Tenses"),
+    q('gr-past-tenses-q03',"Which tense describes an action before another past action?", ["Past simple", "Past continuous", "Past perfect", "Future perfect"], 2, "Past perfect uses had + V3.", "Past Tenses"),
+    q('gr-past-tenses-q04',"Past perfect continuous uses:", ["had been + V-ing", "had + V3", "was + V-ing", "will be + V-ing"], 0, "That is the form in the notes.", "Past Tenses"),
+    q('gr-past-tenses-q05',"In “The train had left before I arrived”, the first action uses:", ["Past simple", "Past perfect", "Past continuous", "Present perfect"], 1, "The train had left earlier.", "Past Tenses"),
+    q('gr-past-tenses-q06',"V3 means:", ["Third person singular", "Past participle", "Past simple", "Present form"], 1, "V3 is the past participle.", "Past Tenses"),
+    q('gr-past-tenses-q07',"Which sequence is correct?", ["go, gone, went", "go, went, gone", "went, go, gone", "gone, went, go"], 1, "The notes give go, went, gone.", "Past Tenses"),
+    q('gr-past-tenses-q08',"“I was reading when he called” illustrates:", ["Past continuous", "Past perfect", "Past simple only", "Future continuous"], 0, "Was reading is past continuous.", "Past Tenses"),
+  ];
+  questionPools['gr-future-forms'] = [
+    q('gr-future-forms-q01',"Future simple uses:", ["will + V", "will be + V-ing", "will have + V3", "had + V3"], 0, "Future simple uses will + V.", "Future Forms"),
+    q('gr-future-forms-q02',"Which form describes an action in progress at a future moment?", ["Future simple", "Future continuous", "Future perfect", "Past continuous"], 1, "Future continuous uses will be + V-ing.", "Future Forms"),
+    q('gr-future-forms-q03',"Future perfect uses:", ["will + V", "will have + V3", "will have been + V-ing", "be + V3"], 1, "That is the stated form.", "Future Forms"),
+    q('gr-future-forms-q04',"Which form expresses duration up to a future time?", ["Future simple", "Future continuous", "Future perfect continuous", "Past perfect"], 2, "Future perfect continuous uses will have been + V-ing.", "Future Forms"),
+    q('gr-future-forms-q05',"“I will help you” is an example of:", ["Future simple", "Future perfect", "Future continuous", "Past simple"], 0, "Will + V is future simple.", "Future Forms"),
+    q('gr-future-forms-q06',"Which expression is used for plans in the notes?", ["used to", "be going to", "had better", "would rather"], 1, "For plans, use be going to.", "Future Forms"),
+    q('gr-future-forms-q07',"“By June, I will have graduated” is:", ["Future continuous", "Future perfect", "Future simple", "Present perfect"], 1, "It describes completion before a future time.", "Future Forms"),
+    q('gr-future-forms-q08',"Which form is correct for future continuous?", ["will be working", "will have worked", "will work", "worked"], 0, "Will be + V-ing.", "Future Forms"),
+  ];
+  questionPools['gr-sentence-structure'] = [
+    q('gr-sentence-structure-q01',"Usual English word order is:", ["Verb + Subject + Object", "Subject + Verb + Object", "Object + Verb + Subject", "Subject + Object + Verb"], 1, "The notes state Subject + Verb + Object.", "Sentence Structure"),
+    q('gr-sentence-structure-q02',"In “Ali reads a book”, “Ali” is:", ["Object", "Verb", "Subject", "Adverbial"], 2, "Ali is the subject.", "Sentence Structure"),
+    q('gr-sentence-structure-q03',"What does C stand for in the patterns?", ["Conjunction", "Complement", "Condition", "Clause"], 1, "C = complement.", "Sentence Structure"),
+    q('gr-sentence-structure-q04',"What does A stand for?", ["Adverbial", "Adjective", "Article", "Auxiliary"], 0, "A = adverbial.", "Sentence Structure"),
+    q('gr-sentence-structure-q05',"Which is the question pattern shown?", ["Subject + verb + not", "Wh- + auxiliary + subject + verb", "Verb + object + subject", "Object + subject + auxiliary"], 1, "The notes give (Wh-) + auxiliary + subject + verb.", "Sentence Structure"),
+    q('gr-sentence-structure-q06',"Which is a negative sentence?", ["Where do you live?", "He does not like coffee.", "Ali reads a book.", "We painted the wall white."], 1, "It uses auxiliary + not + verb.", "Sentence Structure"),
+    q('gr-sentence-structure-q07',"“We painted the wall white” includes:", ["A complement", "No object", "Only a subject", "No verb"], 0, "White functions as a complement.", "Sentence Structure"),
+    q('gr-sentence-structure-q08',"In “I put the keys on the table”, the final phrase is:", ["Subject", "Verb", "Adverbial", "Direct object"], 2, "The notes label this as A, an adverbial.", "Sentence Structure"),
+  ];
+  questionPools['gr-passive-voice'] = [
+    q('gr-passive-voice-q01',"When is the passive used?", ["When the action is more important than who does it", "Only when there is no verb", "Only in questions", "When the subject is unknown in every case"], 0, "The action is more important than the agent.", "Passive Voice"),
+    q('gr-passive-voice-q02',"What is the passive form?", ["have + V3", "be + past participle", "will + V", "do + V-ing"], 1, "Passive = be + past participle (V3).", "Passive Voice"),
+    q('gr-passive-voice-q03',"What happens to the object in passive transformation?", ["It disappears", "It becomes the subject", "It becomes the verb", "It becomes an adverb"], 1, "The object becomes the subject.", "Passive Voice"),
+    q('gr-passive-voice-q04',"What tense should “be” take?", ["Always present", "The same tense as the active verb", "Always past", "Future only"], 1, "Put be in the same tense, then add V3.", "Passive Voice"),
+    q('gr-passive-voice-q05',"When should “by + agent” be added?", ["Always", "Only if useful", "Never", "Only in questions"], 1, "Add by + agent only if it is useful.", "Passive Voice"),
+    q('gr-passive-voice-q06',"Which is the passive of “Tom wrote the letter”?", ["Tom was written by the letter.", "The letter was written by Tom.", "The letter wrote Tom.", "The letter is writing Tom."], 1, "The object “the letter” becomes the subject.", "Passive Voice"),
+    q('gr-passive-voice-q07',"Which verb has no passive according to the notes?", ["Write", "Sleep", "Build", "Make"], 1, "Sleep is an intransitive verb with no object.", "Passive Voice"),
+    q('gr-passive-voice-q08',"Which is the past participle in “was written”?", ["was", "written", "the", "by"], 1, "Written is V3.", "Passive Voice"),
+  ];
+  questionPools['gr-conditionals'] = [
+    q('gr-conditionals-q01',"A conditional has which two parts?", ["Subject and predicate", "If-clause and main clause", "Noun and adjective", "Two phrases"], 1, "The if-clause is the condition and the main clause is the result.", "Conditionals"),
+    q('gr-conditionals-q02',"Which is a zero conditional example?", ["If I have time, I will call you.", "If you heat ice, it melts.", "If I were rich, I would travel.", "If she had studied, she would have passed."], 1, "The zero conditional example expresses a general result.", "Conditionals"),
+    q('gr-conditionals-q03',"Which form is used in the first conditional example?", ["If + present, will + V", "If + past, would + V", "If + past perfect, would have + V3", "If + present, present continuous"], 0, "If I have time, I will call you.", "Conditionals"),
+    q('gr-conditionals-q04',"Second conditional is illustrated by:", ["If you heat ice, it melts.", "If I were rich, I would travel.", "If she had studied, she would have passed.", "If I have time, I will call you."], 1, "The example uses past simple + would + V.", "Conditionals"),
+    q('gr-conditionals-q05',"Third conditional example:", ["If you heat ice, it melts.", "If I were rich, I would travel.", "If she had studied, she would have passed.", "If I had slept well, I would not be tired now."], 2, "The third conditional refers to an unreal past condition.", "Conditionals"),
+    q('gr-conditionals-q06',"Unless means:", ["Because", "If not", "Although", "When"], 1, "Unless = if not.", "Conditionals"),
+    q('gr-conditionals-q07',"Which is the common mistake to avoid?", ["Using a comma", "Putting will after if for a simple future condition", "Using an if-clause", "Having a main clause"], 1, "Do not put will after “if” for a simple future condition.", "Conditionals"),
+    q('gr-conditionals-q08',"When is a comma used in the note?", ["When the if-clause comes first", "Only in the main clause", "Never", "After every verb"], 0, "Use a comma when the if-clause comes first.", "Conditionals"),
+  ];
+  questionPools['gr-sentence-types'] = [
+    q('gr-sentence-types-q01',"A simple sentence has:", ["One independent clause", "Two independent clauses", "One dependent clause only", "Two dependent clauses"], 0, "One independent clause.", "Types of Sentences"),
+    q('gr-sentence-types-q02',"A compound sentence has:", ["One independent clause", "Two independent clauses", "One dependent clause", "No clause"], 1, "Two independent clauses.", "Types of Sentences"),
+    q('gr-sentence-types-q03',"A complex sentence has:", ["One independent and one dependent clause", "Two independent clauses only", "No independent clause", "Only phrases"], 0, "One independent + one dependent clause.", "Types of Sentences"),
+    q('gr-sentence-types-q04',"A compound-complex sentence has:", ["One independent clause only", "Two or more independent and one or more dependent clauses", "One dependent clause only", "No clauses"], 1, "That is the definition in the notes.", "Types of Sentences"),
+    q('gr-sentence-types-q05',"What does FANBOYS stand for?", ["For, and, nor, but, or, yet, so", "If, when, because, although", "Who, which, that", "Be, do, have, can"], 0, "FANBOYS are coordinating conjunctions.", "Types of Sentences"),
+    q('gr-sentence-types-q06',"Which is a sentence fragment risk in the example?", ["I was tired, but I finished my work.", "Because it was raining.", "The sun is shining.", "We left when the bell rang."], 1, "A dependent clause cannot stand alone.", "Types of Sentences"),
+    q('gr-sentence-types-q07',"“I stayed home because it was raining” is:", ["Simple", "Compound", "Complex", "Compound-complex"], 2, "It has one independent clause and one dependent clause.", "Types of Sentences"),
+    q('gr-sentence-types-q08',"Which is compound?", ["The sun is shining.", "I was tired, but I finished my work.", "I stayed home because it was raining.", "Because I was tired."], 1, "It joins two independent clauses with but.", "Types of Sentences"),
+  ];
+  questionPools['lp-source-language'] = [
+    q('lp-source-language-q01',"Linguistics is the scientific study of:", ["Language", "Literature only", "History", "Translation only"], 0, "Linguistics studies language.", "Language and Linguistics"),
+    q('lp-source-language-q02',"Language is described as:", ["A system of arbitrary symbols used to communicate", "A list of grammar rules only", "A written alphabet only", "A single accent"], 0, "The notes define language as a system of arbitrary symbols.", "Language and Linguistics"),
+    q('lp-source-language-q03',"Who is called the father of modern linguistics?", ["Noam Chomsky", "Ferdinand de Saussure", "Edward Sapir", "Leonard Bloomfield"], 1, "Ferdinand de Saussure is called the father of modern linguistics.", "Language and Linguistics"),
+    q('lp-source-language-q04',"A dialect is:", ["Only pronunciation", "A regional or social variety of a language", "The human ability to speak", "A writing system"], 1, "That is the distinction in the notebook.", "Language and Linguistics"),
+    q('lp-source-language-q05',"An accent concerns:", ["Word meaning", "The way of pronouncing", "Sentence structure", "Word formation"], 1, "An accent is only the way of pronouncing.", "Language and Linguistics"),
+    q('lp-source-language-q06',"Who defined language as a system of signs that express ideas?", ["Saussure", "Sapir", "Chomsky", "Hockett"], 0, "Saussure (1916).", "Language and Linguistics"),
+    q('lp-source-language-q07',"Who described language as a set of sentences built from finite elements?", ["Sapir", "Chomsky", "Saussure", "Hockett"], 1, "Chomsky (1957).", "Language and Linguistics"),
+    q('lp-source-language-q08',"Linguists primarily:", ["Judge language", "Describe how language works", "Correct all dialects", "Study only spelling"], 1, "The notes say linguists describe language; they do not judge it.", "Language and Linguistics"),
+  ];
+  questionPools['lp-branches'] = [
+    q('lp-branches-q01',"Micro-linguistics studies:", ["Language itself", "Language and society only", "The brain only", "Teaching only"], 0, "Micro-linguistics studies language itself.", "Branches of Linguistics"),
+    q('lp-branches-q02',"Macro-linguistics studies:", ["Only phonemes", "Language with another field", "Only syntax", "Only spelling"], 1, "Macro-linguistics connects language with another field.", "Branches of Linguistics"),
+    q('lp-branches-q03',"Which branch studies word structure?", ["Syntax", "Morphology", "Phonetics", "Pragmatics"], 1, "Morphology studies word structure.", "Branches of Linguistics"),
+    q('lp-branches-q04',"Which branch studies sentence structure?", ["Syntax", "Semantics", "Phonology", "Sociolinguistics"], 0, "Syntax studies sentence structure.", "Branches of Linguistics"),
+    q('lp-branches-q05',"Sociolinguistics relates language to:", ["Society", "Brain", "Sound waves", "Word endings"], 0, "Sociolinguistics focuses on society.", "Branches of Linguistics"),
+    q('lp-branches-q06',"Psycholinguistics relates language to:", ["Society", "Mind", "Teaching", "Culture only"], 1, "Psycholinguistics focuses on the mind.", "Branches of Linguistics"),
+    q('lp-branches-q07',"Which level studies how people mean something in context?", ["Phonetics", "Pragmatics", "Morphology", "Syntax"], 1, "Pragmatics concerns speaker meaning in context.", "Branches of Linguistics"),
+    q('lp-branches-q08',"Which branch studies speech sounds themselves?", ["Phonetics", "Semantics", "Morphology", "Syntax"], 0, "Phonetics studies sounds themselves.", "Branches of Linguistics"),
+  ];
+  questionPools['lp-morphology'] = [
+    q('lp-morphology-q01',"Morphology studies:", ["The structure of words", "The structure of society", "Pitch movement", "Sentence meaning only"], 0, "Morphology is the study of word structure.", "Morphology and Morphemes"),
+    q('lp-morphology-q02',"A morpheme is:", ["The smallest meaningful or grammatical unit", "A syllable", "A sentence", "A phonetic symbol only"], 0, "That is the definition in the notebook.", "Morphology and Morphemes"),
+    q('lp-morphology-q03',"How many morphemes are in “cats”?", ["One", "Two", "Three", "Four"], 1, "Cat + s are two morphemes.", "Morphology and Morphemes"),
+    q('lp-morphology-q04',"How many morphemes are in “elephant” according to the notes?", ["One", "Two", "Three", "Four"], 0, "The notes say elephant has three syllables but one morpheme.", "Morphology and Morphemes"),
+    q('lp-morphology-q05',"A free morpheme:", ["Must attach to another form", "Can stand alone", "Is always a suffix", "Has no meaning"], 1, "Free morphemes can stand alone.", "Morphology and Morphemes"),
+    q('lp-morphology-q06',"A prefix appears:", ["After the root", "Before the root", "Inside the root", "At the end of a sentence"], 1, "A prefix comes before the root.", "Morphology and Morphemes"),
+    q('lp-morphology-q07',"An infix appears:", ["Before the root", "After the root", "Inside the root", "Between sentences"], 2, "An infix is inserted inside the root.", "Morphology and Morphemes"),
+    q('lp-morphology-q08',"The root is:", ["The centre that cannot be divided", "Any suffix", "The final inflection", "A whole sentence"], 0, "The root is the indivisible centre.", "Morphology and Morphemes"),
+  ];
+  questionPools['lp-word-formation'] = [
+    q('lp-word-formation-q01',"Derivation generally:", ["Creates a new word", "Only marks tense", "Never changes meaning", "Adds punctuation"], 0, "Derivation forms a new word.", "Word Formation, Inflection and Allomorphs"),
+    q('lp-word-formation-q02',"Inflection:", ["Changes word class every time", "Does not change word class", "Creates a new root", "Removes all affixes"], 1, "The notes contrast inflection with derivation.", "Word Formation, Inflection and Allomorphs"),
+    q('lp-word-formation-q03',"An allomorph is:", ["A variant of the same morpheme", "A complete sentence", "A vowel chart", "A type of clause"], 0, "That is the definition in the notes.", "Word Formation, Inflection and Allomorphs"),
+    q('lp-word-formation-q04',"In “disagreements”, dis- is:", ["Inflectional", "Derivational", "The root", "A free suffix"], 1, "The notes label dis- derivational.", "Word Formation, Inflection and Allomorphs"),
+    q('lp-word-formation-q05',"In “disagreements”, agree is:", ["The free root", "An inflection", "A prefix", "A suffix"], 0, "Agree is the root.", "Word Formation, Inflection and Allomorphs"),
+    q('lp-word-formation-q06',"Which suffix is inflectional in “disagreements”?", ["dis-", "-ment", "-s", "agree"], 2, "The plural -s is inflectional.", "Word Formation, Inflection and Allomorphs"),
+    q('lp-word-formation-q07',"The /ɪz/ allomorph is used after:", ["Hissing sounds", "All vowels", "Only /m/", "Only /l/"], 0, "The notebook lists s, z, sh and ch.", "Word Formation, Inflection and Allomorphs"),
+    q('lp-word-formation-q08',"Which ending has a special /ɪd/ form?", ["-s", "-ed", "-ing", "-ness"], 1, "The notes show /ɪd/ after /t/ and /d/.", "Word Formation, Inflection and Allomorphs"),
+  ];
+  questionPools['lp-ipa'] = [
+    q('lp-ipa-q01',"What does IPA stand for?", ["International Phonetic Alphabet", "International Pronunciation Association", "Integrated Phonology Alphabet", "International Phoneme Analysis"], 0, "IPA stands for International Phonetic Alphabet.", "The International Phonetic Alphabet"),
+    q('lp-ipa-q02',"When was it first published according to the notes?", ["1888", "1916", "1921", "1957"], 0, "The notes give 1888.", "The International Phonetic Alphabet"),
+    q('lp-ipa-q03',"A phoneme is:", ["A sound that can change meaning", "A spelling rule", "A syllable", "A word class"], 0, "That is the definition in the notebook.", "The International Phonetic Alphabet"),
+    q('lp-ipa-q04',"A minimal pair differs in:", ["A sound that changes meaning", "Number of letters only", "Punctuation", "Stress only"], 0, "Pin and bin are the example minimal pair.", "The International Phonetic Alphabet"),
+    q('lp-ipa-q05',"Which brackets indicate broad phonemic transcription?", ["[ ]", "/ /", "( )", "{ }"], 1, "Slashes indicate phonemic (broad) transcription.", "The International Phonetic Alphabet"),
+    q('lp-ipa-q06',"Which brackets indicate narrow phonetic transcription?", ["[ ]", "/ /", "< >", "{ }"], 0, "Square brackets indicate phonetic (narrow) transcription.", "The International Phonetic Alphabet"),
+    q('lp-ipa-q07',"RP is noted as having how many phonemes?", ["24", "40", "44", "48"], 2, "The notes state 44 phonemes.", "The International Phonetic Alphabet"),
+    q('lp-ipa-q08',"How many vowels in RP are stated?", ["12", "20", "24", "44"], 1, "20 vowels and 24 consonants.", "The International Phonetic Alphabet"),
+  ];
+  questionPools['lp-speech-organs'] = [
+    q('lp-speech-organs-q01',"Phonetics studies:", ["How speech sounds are produced, travel and heard", "Only spelling", "Only sentence meaning", "Only word history"], 0, "The notes name articulatory, acoustic and auditory phonetics.", "Organs of Speech and Sound Production"),
+    q('lp-speech-organs-q02',"Which system sends air from the lungs?", ["Phonatory", "Respiratory", "Articulatory", "Auditory"], 1, "The respiratory system sends out air.", "Organs of Speech and Sound Production"),
+    q('lp-speech-organs-q03',"Which system gives voice through the larynx and vocal folds?", ["Respiratory", "Phonatory", "Articulatory", "Acoustic"], 1, "The phonatory system gives voice.", "Organs of Speech and Sound Production"),
+    q('lp-speech-organs-q04',"Which system shapes sounds using the mouth and nose?", ["Articulatory", "Respiratory", "Phonatory", "Auditory"], 0, "The articulatory system shapes the sound.", "Organs of Speech and Sound Production"),
+    q('lp-speech-organs-q05',"Speech organs are also called:", ["Morphemes", "Articulators", "Phonemes", "Allophones"], 1, "Speech organs are called articulators.", "Organs of Speech and Sound Production"),
+    q('lp-speech-organs-q06',"Which is an active articulator?", ["Tongue", "Upper teeth", "Hard palate", "Alveolar ridge"], 0, "The tongue moves; it is active.", "Organs of Speech and Sound Production"),
+    q('lp-speech-organs-q07',"Which is passive in the notes?", ["Lower lip", "Tongue", "Upper teeth", "Jaw"], 2, "Upper teeth are listed as passive.", "Organs of Speech and Sound Production"),
+    q('lp-speech-organs-q08',"Acoustic phonetics concerns:", ["How sounds travel", "How sounds are heard", "How sounds are produced", "How words are built"], 0, "Acoustic phonetics studies how sounds travel.", "Organs of Speech and Sound Production"),
+  ];
+  questionPools['lp-vowels'] = [
+    q('lp-vowels-q01',"A vowel is produced:", ["With no blockage of the air", "With complete blockage", "Only through the nose", "Without voicing"], 0, "A vowel is a voiced sound made with no blockage of air.", "Vowels"),
+    q('lp-vowels-q02',"Which is used to describe vowel tongue position?", ["Front, central, back", "Voiced, voiceless", "Stop, fricative", "Past, present, future"], 0, "Tongue position is front, central or back.", "Vowels"),
+    q('lp-vowels-q03',"Which is NOT one of the vowel description dimensions listed?", ["Tongue height", "Tongue position", "Lip shape", "Sentence length"], 3, "The notes list height, position and lip shape.", "Vowels"),
+    q('lp-vowels-q04',"The notebook chart presents how many pure vowels?", ["8", "10", "12", "20"], 2, "It labels the chart as 12 pure vowels.", "Vowels"),
+    q('lp-vowels-q05',"Close, mid and open refer to:", ["Tongue height", "Voicing", "Manner", "Stress"], 0, "These are tongue-height categories.", "Vowels"),
+    q('lp-vowels-q06',"Front, central and back refer to:", ["Tongue position", "Lip shape", "Voicing", "Intonation"], 0, "These are tongue-position categories.", "Vowels"),
+    q('lp-vowels-q07',"A vowel is described as:", ["Voiced", "Always voiceless", "Blocked", "A consonant"], 0, "The definition specifies a voiced sound.", "Vowels"),
+    q('lp-vowels-q08',"Lip shape is used to describe:", ["Vowels", "Sentence types", "Morphemes", "Clauses"], 0, "Lip shape is one of the vowel dimensions.", "Vowels"),
+  ];
+  questionPools['lp-consonants'] = [
+    q('lp-consonants-q01',"A consonant is made when air is:", ["Blocked or narrowed", "Never moved", "Unvoiced only", "Released without shaping"], 0, "The definition says air is blocked or narrowed.", "Consonants"),
+    q('lp-consonants-q02',"Which three features classify consonants?", ["Voicing, place, manner", "Height, position, lip shape", "Subject, verb, object", "Stress, tone, pitch"], 0, "The notes give voicing, place and manner.", "Consonants"),
+    q('lp-consonants-q03',"Which is a voiceless example?", ["/b/", "/z/", "/p/", "/m/"], 2, "/p/ is listed among voiceless consonants.", "Consonants"),
+    q('lp-consonants-q04',"Which is voiced?", ["/s/", "/t/", "/k/", "/b/"], 3, "/b/ is listed among voiced consonants.", "Consonants"),
+    q('lp-consonants-q05',"How can you test voicing?", ["Touch your throat and say /s/ then /z/", "Count syllables", "Whisper both words", "Look at spelling"], 0, "The notebook suggests this throat test.", "Consonants"),
+    q('lp-consonants-q06',"The example /z/ is described as:", ["Voiced alveolar fricative", "Voiceless bilabial stop", "Voiced velar stop", "Voiceless dental fricative"], 0, "That is the example shown in the notebook.", "Consonants"),
+    q('lp-consonants-q07',"Place of articulation concerns:", ["Where the constriction occurs", "How long a word is", "The meaning of a sentence", "The spelling of a vowel"], 0, "Place describes where the sound is articulated.", "Consonants"),
+    q('lp-consonants-q08',"Manner of articulation concerns:", ["How airflow is restricted", "The word meaning", "The spelling", "The number of syllables"], 0, "Manner describes how the airflow is modified.", "Consonants"),
+  ];
+  questionPools['lp-stress'] = [
+    q('lp-stress-q01',"Stress is:", ["Extra force on a syllable", "A rise in sentence meaning", "A consonant type", "A word ending"], 0, "Stress makes a syllable louder, longer and often higher.", "Stress"),
+    q('lp-stress-q02',"Which mark is placed before the stressed syllable in IPA?", ["ˈ", "/", "[", ":"], 0, "The primary stress mark is placed before the stressed syllable.", "Stress"),
+    q('lp-stress-q03',"Two-syllable nouns and adjectives often stress:", ["The first syllable", "The second syllable", "The last letter", "Both equally"], 0, "The notes give TAble and HAPpy.", "Stress"),
+    q('lp-stress-q04',"Many two-syllable verbs often stress:", ["The first syllable", "The second syllable", "The final consonant only", "No syllable"], 1, "Examples include reLAX and deCIDE.", "Stress"),
+    q('lp-stress-q05',"The suffix -tion often has stress on:", ["The syllable before it", "The first letter", "The suffix only", "The final word"], 0, "The notes show inforMAtion.", "Stress"),
+    q('lp-stress-q06',"Content words are usually:", ["Stressed", "Always silent", "Unstressed", "Pronounced as schwa"], 0, "Nouns, main verbs, adjectives and adverbs are usually stressed.", "Stress"),
+    q('lp-stress-q07',"Function words are usually:", ["Weak", "Always stressed", "Longer", "Louder"], 0, "Function words are usually weak.", "Stress"),
+    q('lp-stress-q08',"The example sentence for sentence stress is:", ["I WANT to GO to the SHOP.", "I am a student.", "Where do you live?", "Tea and milk."], 0, "That is the example in the notebook.", "Stress"),
+  ];
+  questionPools['lp-intonation'] = [
+    q('lp-intonation-q01',"Intonation is:", ["The rise and fall of voice pitch", "The spelling of words", "The structure of morphemes", "The length of a paragraph"], 0, "That is the definition in the notes.", "Intonation"),
+    q('lp-intonation-q02',"Falling tone is used for:", ["Statements, wh-questions and orders", "Yes/no questions only", "Unfinished ideas only", "Doubt only"], 0, "The notes associate falling tone with statements, wh-questions and orders.", "Intonation"),
+    q('lp-intonation-q03',"Rising tone is used for:", ["Statements only", "Yes/no questions and unfinished ideas", "Orders only", "Strong surprise only"], 1, "The notes give yes/no questions and unfinished ideas.", "Intonation"),
+    q('lp-intonation-q04',"Fall-rise can express:", ["Doubt, reservation and politeness", "Only anger", "Only commands", "Certainty only"], 0, "Those are the meanings listed.", "Intonation"),
+    q('lp-intonation-q05',"Rise-fall can express:", ["Surprise and strong feeling", "Doubt only", "A neutral statement", "An unfinished idea"], 0, "The notes associate it with surprise and strong feeling.", "Intonation"),
+    q('lp-intonation-q06',"A tone unit has one main stressed syllable called:", ["The nucleus", "The onset", "The coda", "The phoneme"], 0, "The nucleus is where pitch changes.", "Intonation"),
+    q('lp-intonation-q07',"In a list, the pattern shown is:", ["Rise, rise, then fall", "Fall, fall, then rise", "Only rising", "Only falling"], 0, "The notebook shows rise, rise, then fall.", "Intonation"),
+    q('lp-intonation-q08',"Intonation can show:", ["Grammar, attitude and feelings", "Only spelling", "Only word class", "Only tense"], 0, "The notes say it shows grammar, attitude and feelings.", "Intonation"),
+  ];
+  questionPools['hist-byzantine'] = [
+    q('hist-byzantine-q01',"من قاد البيزنطيين لاستعادة أملاك روما؟", ["بيليساريوس ثم سليمان الخصي", "موسى بن نصير", "حسان بن النعمان", "جرجير"], 0, "تذكر المحاضرة بيليساريوس ثم سليمان الخصي.", "الاحتلالات والمقاومات"),
+    q('hist-byzantine-q02',"ما المذهب الذي سعوا إلى نشره؟", ["المذهب التثليثي", "المذهب الإباضي", "المذهب الحنفي", "المذهب المالكي"], 0, "ورد في النص نشر مذهبهم التثليثي.", "الاحتلالات والمقاومات"),
+    q('hist-byzantine-q03',"أين اقتصر سلطانهم الفعلي؟", ["بعض المراكز الساحلية والنقاط المحصنة", "كل بلاد المغرب", "الأندلس فقط", "الصحراء الكبرى فقط"], 0, "اقتصر نفوذهم على مراكز ساحلية ونقاط محصنة.", "الاحتلالات والمقاومات"),
+    q('hist-byzantine-q04',"من قاوم البيزنطيين منذ البداية؟", ["الأمازيغ", "الرومان", "الوندال", "الفرس"], 0, "واجه الأمازيغ البيزنطيين منذ البداية.", "الاحتلالات والمقاومات"),
+    q('hist-byzantine-q05',"في أي سنة برزت ثورة قطزيناس؟", ["535 م", "597 م", "647 م", "711 م"], 0, "وردت ثورة قطزيناس سنة 535 م.", "الاحتلالات والمقاومات"),
+    q('hist-byzantine-q06',"من هو الوالي الأخير المذكور؟", ["جرجير", "بيليساريوس", "قطزيناس", "أرثياس"], 0, "جرجير هو الوالي الأخير المذكور.", "الاحتلالات والمقاومات"),
+    q('hist-byzantine-q07',"في أي سنة بدأ الفتح الإسلامي المذكور؟", ["535 م", "597 م", "647 م", "750 م"], 2, "تذكر المحاضرة الفتح الإسلامي عام 647 م.", "الاحتلالات والمقاومات"),
+    q('hist-byzantine-q08',"أين قضى الفتح الإسلامي على دويلة جرجير؟", ["سبيطلة", "القيروان", "طنجة", "تلمسان"], 0, "قضى على دويلته في سبيطلة.", "الاحتلالات والمقاومات"),
+  ];
+  questionPools['hist-islamic-conquests'] = [
+    q('hist-islamic-conquests-q01',"ما المدينة التي أصبحت مركز الولاية بعد الاستقلال عن مصر؟", ["القيروان", "طنجة", "تلمسان", "سجلماسة"], 0, "استقل المغرب بولاية مركزها القيروان.", "الفتوحات الإسلامية والتنظيم الإداري"),
+    q('hist-islamic-conquests-q02',"من قام بالتنظيم الإداري والمالي والمعماري المذكور؟", ["حسان بن النعمان", "موسى بن نصير", "جرجير", "بيليساريوس"], 0, "ينسب النص هذه الأعمال إلى حسان بن النعمان.", "الفتوحات الإسلامية والتنظيم الإداري"),
+    q('hist-islamic-conquests-q03',"أي ديوان ورد في النص؟", ["ديوان الجند", "ديوان الشعر", "ديوان التجارة البحرية فقط", "ديوان القضاء"], 0, "ورد ديوان الجند ضمن الدواوين الأساسية.", "الفتوحات الإسلامية والتنظيم الإداري"),
+    q('hist-islamic-conquests-q04',"من أسس مدينة تونس وفق النص؟", ["حسان بن النعمان", "موسى بن نصير", "قطزيناس", "جرجير"], 0, "ينسب النص تأسيس مدينة تونس إلى حسان بن النعمان.", "الفتوحات الإسلامية والتنظيم الإداري"),
+    q('hist-islamic-conquests-q05',"من قسّم بلدان المغرب إلى ولايات مستقلة؟", ["موسى بن نصير", "حسان بن النعمان", "بيليساريوس", "سليمان الخصي"], 0, "ينسب النص التقسيم إلى موسى بن نصير.", "الفتوحات الإسلامية والتنظيم الإداري"),
+    q('hist-islamic-conquests-q06',"ما عاصمة المغرب الأقصى؟", ["طنجة", "تلمسان", "القيروان", "برقة"], 0, "عاصمة المغرب الأقصى هي طنجة.", "الفتوحات الإسلامية والتنظيم الإداري"),
+    q('hist-islamic-conquests-q07',"ما عاصمة غربي المغرب الأوسط؟", ["طنجة", "تلمسان", "القيروان", "سجلماسة"], 1, "عاصمته تلمسان.", "الفتوحات الإسلامية والتنظيم الإداري"),
+    q('hist-islamic-conquests-q08',"ما عاصمة شرقي المغرب الأوسط؟", ["القيروان", "طنجة", "سجلماسة", "تلمسان"], 0, "عاصمته القيروان.", "الفتوحات الإسلامية والتنظيم الإداري"),
+  ];
+  questionPools['lit-source-intro'] = [
+    q('lit-source-intro-q01',"The word literature comes etymologically from which Latin word meaning ‘letter’?", ["littera", "literātus", "lingua", "litterae"], 0, "Littera means letter.", "Introducing Literature — Ikram Bouziane"),
+    q('lit-source-intro-q02',"Which quality is listed as distinguishing literature?", ["Originality", "Only factual accuracy", "Short length", "Use of technical terms"], 0, "The source lists excellence, originality and artistic merit.", "Introducing Literature — Ikram Bouziane"),
+    q('lit-source-intro-q03',"Literature can be:", ["Only written", "Only oral", "Oral or written", "Only performed"], 2, "The source states it can be oral or written.", "Introducing Literature — Ikram Bouziane"),
+    q('lit-source-intro-q04',"Which is listed as a characteristic of literature?", ["Timeless, permanent and universal", "Always anonymous", "Always fictional", "Always written in verse"], 0, "The source lists literature as timeless, permanent and universal.", "Introducing Literature — Ikram Bouziane"),
+    q('lit-source-intro-q05',"Which is an importance of literature?", ["Enhancing grammar, vocabulary and sentence structure", "Replacing all academic research", "Avoiding cultural issues", "Removing critical thinking"], 0, "It enhances language skills.", "Introducing Literature — Ikram Bouziane"),
+    q('lit-source-intro-q06',"Which function highlights social and political issues?", ["Social and Political", "Moral", "Historical", "Entertainment"], 0, "The social and political function highlights these issues.", "Introducing Literature — Ikram Bouziane"),
+    q('lit-source-intro-q07',"Which function preserves and spreads cultural heritage?", ["Ideological", "Cultural", "Linguistic", "Educational"], 1, "The cultural function preserves and spreads cultural heritage.", "Introducing Literature — Ikram Bouziane"),
+    q('lit-source-intro-q08',"How many functions of literature are listed in this source lesson?", ["6", "7", "8", "11"], 2, "The source lists eight functions.", "Introducing Literature — Ikram Bouziane"),
+  ];
+  questionPools['lit-source-genres'] = [
+    q('lit-source-genres-q01',"Fiction refers to:", ["Invented stories", "Only factual records", "Academic essays only", "News reports"], 0, "Fiction refers to invented stories.", "Literary Genres — Ikram Bouziane"),
+    q('lit-source-genres-q02',"A novel is described as a lengthy prose work of over:", ["10,000 words", "25,000 words", "50,000 words", "100,000 words"], 2, "The source specifies over 50,000 words.", "Literary Genres — Ikram Bouziane"),
+    q('lit-source-genres-q03',"A novella is:", ["Shorter than a short story", "Shorter than a novel but longer than a short story", "A poem for performance", "A factual biography"], 1, "That is the definition in the source.", "Literary Genres — Ikram Bouziane"),
+    q('lit-source-genres-q04',"A short story typically focuses on:", ["Many unrelated events", "A single event with few characters", "A full life history", "A political argument"], 1, "The source describes it as a brief prose narrative.", "Literary Genres — Ikram Bouziane"),
+    q('lit-source-genres-q05',"Folktales are often:", ["Passed down orally", "Written only for academic research", "Nonfiction reports", "Stage directions"], 0, "Folktales are passed down orally.", "Literary Genres — Ikram Bouziane"),
+    q('lit-source-genres-q06',"Lyric poetry expresses:", ["Feelings or thoughts from a single speaker", "Only historical events", "A stage performance", "A long chain of events"], 0, "That is the source definition.", "Literary Genres — Ikram Bouziane"),
+    q('lit-source-genres-q07',"Verse drama is intended for:", ["A newspaper", "Performance on stage", "A biography", "A short story collection"], 1, "Verse drama is poetry intended for performance on stage.", "Literary Genres — Ikram Bouziane"),
+    q('lit-source-genres-q08',"Drama involves actors portraying characters for:", ["An audience", "A single reader only", "A dictionary", "A research survey"], 0, "Drama involves performances for an audience.", "Literary Genres — Ikram Bouziane"),
+  ];
+
+  questionPools['lit-source-elements'] = [
+    q('lit-source-elements-q01','What is characterization?', ['How writers reveal characters','The time and place of a story','The central message','The sequence of events'],0,'Writers reveal characters through description, actions and interactions.','Elements of Literature — Ikram Bouziane'),
+    q('lit-source-elements-q02','Which type of irony contrasts what a character believes with what the reader knows?', ['Verbal','Situational','Dramatic','Structural'],2,'Dramatic irony is the difference between a character’s belief and the reader’s knowledge.','Elements of Literature — Ikram Bouziane'),
+    q('lit-source-elements-q03','Which is the correct plot sequence given in the source?', ['Climax, exposition, resolution, rising action','Exposition, rising action, climax, resolution','Resolution, climax, exposition, rising action','Setting, tone, theme, plot'],1,'The source lists exposition, rising action, climax and resolution.','Elements of Literature — Ikram Bouziane'),
+    q('lit-source-elements-q04','What does setting include?', ['Time, place and social context','Only the narrator','Only the plot','The writer’s attitude only'],0,'Setting includes time, place and social context.','Elements of Literature — Ikram Bouziane'),
+    q('lit-source-elements-q05','What is the central idea or message of a story?', ['Tone','Style','Theme','Symbolism'],2,'Theme is the central idea or message.','Elements of Literature — Ikram Bouziane'),
+    q('lit-source-elements-q06','Alliteration is the repetition of:', ['Vowel sounds','Consonant sounds, often at word beginnings','Whole sentences','Rhythmic pauses'],1,'Alliteration repeats consonant sounds, often at the beginning of words.','Elements of Literature — Ikram Bouziane'),
+    q('lit-source-elements-q07','Which term describes descriptive language appealing to the senses?', ['Imagery','Rhyme','Stanza','Caesura'],0,'Imagery appeals to sight, sound, touch, taste and smell.','Elements of Literature — Ikram Bouziane'),
+    q('lit-source-elements-q08','What are stage directions?', ['Instructions for actors’ movements, expressions and actions','The audience’s reaction','The poem’s rhyme scheme','The central theme'],0,'Stage directions guide actors’ movements, expressions and actions.','Elements of Literature — Ikram Bouziane')
+  ];
   function q(id,text,options,answer,explanation,lesson){return {id,text,options,answer,explanation,lesson};}
+
+  // Build a lesson-specific recall bank from the exact course text. Correct answers
+  // are verbatim source statements; distractors are statements from other lessons
+  // in the same subject, so each question checks whether the learner remembers
+  // which material belongs to the current lecture.
+  function sourceFacts(lesson){
+    const chunks=[];
+    const add=v=>{if(typeof v==='string'&&v.trim())chunks.push(v.trim());};
+    (Array.isArray(lesson.text)?lesson.text:[lesson.text||'']).forEach(add);
+    (lesson.sections||[]).forEach(sec=>{
+      add(sec.heading); add(sec.body); (sec.bullets||[]).forEach(add);
+      (sec.blocks||[]).forEach(b=>{add(b.h);add(b.p);(b.ol||[]).forEach(add);if(b.table){(b.table.headers||[]).forEach(add);(b.table.rows||[]).forEach(r=>r.forEach(add));}});
+      if(sec.comparison){(sec.comparison.headers||[]).forEach(add);(sec.comparison.rows||[]).forEach(r=>r.forEach(add));}
+    });
+    const out=[];
+    chunks.forEach(chunk=>{
+      String(chunk).split(/\r?\n+/).forEach(line=>{
+        line=line.replace(/^\s*(?:[•*–—-]|\d+[.)]|[A-Z][.)])\s*/,'').trim();
+        if(!line||/^(source|references?|activities|exercises?|answers?|correction)\s*:?$/i.test(line))return;
+        // Split long paragraphs into independently testable source statements.
+        (line.match(/[^.!?؟؛]+[.!?؟؛]?/gu)||[line]).forEach(part=>{
+          part=part.trim().replace(/^[:;,\s]+|[:;,\s]+$/g,'');
+          if(part.length>=15&&part.length<=320&&!/^https?:/i.test(part)&&!/^source\s*:/i.test(part))out.push(part);
+          // Preserve compact list entries and definitions that are separated by colons.
+          else if(part.length>320){part.split(/;\s+|,\s+(?=[A-Z])/).forEach(x=>{x=x.trim();if(x.length>=15&&x.length<=320)out.push(x);});}
+        });
+      });
+    });
+    // Short technical lectures often present compact comma-separated feature
+    // lists. Keep those source phrases as separate recall units when they are
+    // independently meaningful; no new course facts are introduced.
+    out.slice().forEach(statement=>{
+      statement.split(/,\s+|;\s+|:\s+/).forEach(fragment=>{
+        fragment=fragment.trim().replace(/[.;:,]+$/,'');
+        if(fragment.length>=15&&fragment.length<=140)out.push(fragment);
+      });
+    });
+    return [...new Set(out)];
+  }
+  function installLectureQuizBanks(){
+    const randomOrder=arr=>{const copy=arr.slice();for(let i=copy.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[copy[i],copy[j]]=[copy[j],copy[i]];}return copy;};
+    const legacyMap={
+      literature:{'s1-lit-1':['lit-forms'],'s1-lit-2':['lit-fiction','lit-short-story'],'s1-lit-3':['lit-figures']},
+      lingpho:{'s1-li-1':['linguistics-01'],'s1-li-2':['linguistics-02'],'s1-li-3':['linguistics-03'],'s1-ph-1':['phonetics-01'],'s1-ph-2':['phonetics-02'],'s1-ph-3':['phonetics-03'],'s1-ph-4':['phonetics-04'],'s1-ph-5':['phonetics-05'],'s1-ph-6':['phonetics-06']},
+      civilization:{'civ-intro':['civ-intro'],'civ-celts':['civ-celts'],'civ-romans':['civ-romans'],'civ-anglosaxons':['civ-anglosaxons'],'civ-vikings':['civ-vikings'],'civ-norman':['civ-norman'],'civ-feudalism':['civ-feudalism']},
+      ttu:{'ttu-intro':['ttu-intro'],'ttu-prerequisites':['ttu-prerequisites'],'ttu-research':['ttu-research'],'ttu-academic':['ttu-academic'],'ttu-aims':['ttu-aims'],'ttu-types':['ttu-types'],'ttu-sources':['ttu-sources']},
+      'written-expression':{'s1-we-1':['we-sentence'],'s1-we-2':['we-types'],'s1-we-3':['we-phrases-clauses'],'s1-we-4':['we-independent-dependent'],'s1-we-5':['we-sentence-structures'],'s1-we-6':['we-sentence-patterns']},
+      grammar:{'s1-gr-parts':['gr-parts-speech'],'s1-gr-tenses':['gr-present-tenses','s1-gr-tenses'],'s1-gr-structure':['gr-sentence-structure'],'s1-gr-cond':['gr-conditionals'],'s1-gr-passive':['gr-passive-voice']},
+      'algerian-history':{'s1-alg-3':['hist-byzantine'],'s1-alg-5':['hist-islamic-conquests']}
+    };
+    DATA.subjects.forEach(sub=>{
+      const mappings=legacyMap[sub.id]||{};
+      sub.lessons.forEach(l=>{if(!(questionPools[l.id]||[]).length){const mapped=(mappings[l.id]||[]).flatMap(k=>questionPools[k]||[]);if(mapped.length)questionPools[l.id]=mapped;}});
+      const lectureItems=sub.lessons.filter(l=>!l.supplementary && (l.section||'Lectures')!=='Exercises' && !/^(exercise|practice|test|correction|revision)$/i.test(l.displayType||''));
+      const allFacts=lectureItems.map(l=>({lesson:l,facts:sourceFacts(l)}));
+      allFacts.forEach(({lesson:l,facts},idx)=>{
+        const pool=questionPools[l.id]||[];
+        const usable=[...pool];
+        const otherFacts=allFacts.filter(x=>x.lesson.id!==l.id).flatMap(x=>x.facts.map(f=>({text:f,lesson:x.lesson.title})));
+        const uniqueFacts=facts.slice();
+        // A lecture must have a full practice set. For compact source notes, use
+        // separately stated list items/definitions first; never fabricate facts.
+        const target=Math.max(15,usable.length);
+        const generated=[];
+        const stems=[
+          `Which statement is specifically supported by “${l.title}”?`,
+          `According to “${l.title}”, which of the following is accurate?`,
+          `Which detail belongs to the lecture “${l.title}”?`,
+          `Choose the statement that correctly reflects “${l.title}”.`,
+          `Which point should be remembered from “${l.title}”?`
+        ];
+        const seen=new Set(usable.map(x=>x.text));
+        for(let i=0;i<uniqueFacts.length&&usable.length+generated.length<target;i++){
+          const fact=uniqueFacts[i];
+          if(seen.has(fact))continue;
+          const distractors=[];
+          for(let j=0;j<otherFacts.length&&distractors.length<3;j++){
+            const candidate=otherFacts[(i*7+j*11+idx)%otherFacts.length];
+            if(candidate.text!==fact&&!distractors.includes(candidate.text)&&candidate.text.length<=320)distractors.push(candidate.text);
+          }
+          if(distractors.length<3)continue;
+          const options=randomOrder([fact,...distractors]);
+          generated.push(q(`${l.id}-recall-${String(generated.length+1).padStart(2,'0')}`,stems[(i+idx)%stems.length],options,options.indexOf(fact),`This statement is taken directly from the source material for “${l.title}”. Review the related paragraph or section to reinforce the detail.`,l.title));
+          seen.add(fact);
+        }
+        questionPools[l.id]=usable.concat(generated);
+      });
+    });
+  }
+  installLectureQuizBanks();
 
   function renderHome(){ app.innerHTML = homeMarkup; renderSubjects(); updateStats(); window.scrollTo(0,0); }
   function renderSubjects(){ const grid=$('#subjectGrid'); if(!grid)return; grid.innerHTML=DATA.subjects.map((s,i)=>`<a class="subject-card ${s.tone}" href="#subject/${s.id}"><div class="subject-card-head"><span class="subject-icon">${s.icon}</span><span class="subject-index">0${i+1}</span></div><div><span class="subject-semester">Semestre 1 · Semestre 2</span><h3>${s.name}</h3><p>${s.description}</p></div><div class="subject-card-foot"><span>Explore subject</span><span class="arrow">↗</span></div></a>`).join(''); }
@@ -769,6 +1152,44 @@
     return `${example?`<div class="example-card"><span class="example-label">Study example</span><p>${example}</p></div>`:''}${memory?`<div class="memory-card"><span class="memory-icon">✳</span><div><b>Memory trick</b><p>${memory}</p></div></div>`:''}`;
   }
 
+  questionPools['s1-gr-tenses']=[
+    q('s1-gr-tenses-q1',"Form of the past simple?",["had + V3", "V2", "was / were + V-ing", "have / has + V3"],1,"Official page answer: V2",'Tenses'),
+    q('s1-gr-tenses-q2',"Which tense shows an action in progress at a past moment?",["Past simple", "Past perfect", "Past continuous", "Present continuous"],2,"Official page answer: Past continuous",'Tenses'),
+    q('s1-gr-tenses-q3',"\"The train had left before I arrived.\" uses the\u2026",["past simple", "past continuous", "present perfect", "past perfect"],3,"Official page answer: past perfect",'Tenses'),
+    q('s1-gr-tenses-q4',"Form of the past perfect continuous?",["had been + V-ing", "have been + V-ing", "will have been + V-ing", "was + V3"],0,"Official page answer: had been + V-ing",'Tenses'),
+    q('s1-gr-tenses-q5',"Use of the present simple?",["Happening now", "Habits and facts", "Before another past action", "Predictions"],1,"Official page answer: Habits and facts",'Tenses'),
+    q('s1-gr-tenses-q6',"\"She is studying now.\" is\u2026",["present simple", "present perfect", "present continuous", "future continuous"],2,"Official page answer: present continuous",'Tenses'),
+    q('s1-gr-tenses-q7',"Form of the present perfect?",["had + V3", "am / is / are + V-ing", "will + V", "have / has + V3"],3,"Official page answer: have / has + V3",'Tenses'),
+    q('s1-gr-tenses-q8',"Which present tense is used for something that started before and is still going on?",["Present perfect continuous", "Present simple", "Present continuous", "Past continuous"],0,"Official page answer: Present perfect continuous",'Tenses'),
+    q('s1-gr-tenses-q9',"\"since\" is followed by\u2026",["a period", "a starting point", "a past participle", "an agent"],1,"Official page answer: a starting point",'Tenses'),
+    q('s1-gr-tenses-q10',"Which phrase takes \"for\"?",["Monday", "last Monday", "3 days", "2020"],2,"Official page answer: 3 days",'Tenses'),
+    q('s1-gr-tenses-q11',"Form of the future continuous?",["will + V", "will have + V3", "am + V-ing", "will be + V-ing"],3,"Official page answer: will be + V-ing",'Tenses'),
+    q('s1-gr-tenses-q12',"\"By June, I will have graduated.\" is\u2026",["future perfect", "future simple", "future continuous", "present perfect"],0,"Official page answer: future perfect",'Tenses'),
+    q('s1-gr-tenses-q13',"Which is a use of the future simple?",["Duration up to a past moment", "Decisions now, predictions, promises", "Habits and facts", "Finished action at a past time"],1,"Official page answer: Decisions now, predictions, promises",'Tenses'),
+    q('s1-gr-tenses-q14',"For plans, the lesson says to use\u2026",["will have been", "had been", "be going to", "used to"],2,"Official page answer: be going to",'Tenses'),
+    q('s1-gr-tenses-q15',"V3 means the\u2026",["past form", "present form", "-ing form", "past participle"],3,"Official page answer: past participle",'Tenses'),
+  ];
+  function textPages(l){
+    const x=t=>String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+    const box='border:1px solid;border-radius:12px;padding:12px;margin:14px 0';let h='',rows=[],open=false;
+    const table=()=>{if(rows.length){h+='<div style="overflow-x:auto"><table style="border-collapse:collapse;width:100%">'+rows.map((r,n)=>'<tr>'+r.split('|').map(c=>`<td style="border:1px solid #8886;padding:8px;${n?'':'font-weight:700'}">${x(c)}</td>`).join('')+'</tr>').join('')+'</table></div>';rows=[];}};
+    const close=()=>{table();if(open){h+='</div>';open=false;}};
+    if(l.trick)h+=`<div style="${box}"><b>Memory tricks (study aid)</b><ul>${l.trick.map(v=>`<li>${x(v)}</li>`).join('')}</ul></div>`;
+    const lines=l.text.join('\n').split('\n').reduce((o,v)=>{const p=o[o.length-1]||'';if(p.length>40&&!/[.:?!|)]$/.test(p)&&/^[a-z(]|^[A-Z][a-z]+[ ,]/.test(v)&&!/^(## |\d)/.test(p))o[o.length-1]=p+' '+v;else o.push(v);return o;},[]);
+    lines.forEach(raw=>{const s=raw.trim();if(!s)return;if(s.includes('|'))return rows.push(s);table();let m;
+      const clean=s.replace(/^##\s*/, '').replace(/^[-–]\s*/, '');
+      const markdownHeading=s.startsWith('## '), alphaHeading=/^[A-Z]\.\s+/.test(s), numberedHeading=/^(\d+\.)+\d*\s+[A-Z][^.]{0,55}$/.test(s);
+      const colonHeading=/^[^•\-–].{1,68}:$/.test(clean) && !/^https?:/i.test(clean);
+      const labelHeading=/^(Objectives?|Introduction|General introduction|Definition|Conclusion|Examples?|Types?|Characteristics|Importance|Functions|Uses|Notes|Summary|Practice|Exercise|Activity|Remember|Key idea|Main points|Warm[- ]?up|Pre[- ]?writing|While[- ]?writing|Post[- ]?writing)\s*:?$/i.test(clean);
+      if(markdownHeading||alphaHeading||numberedHeading||colonHeading||labelHeading){
+        close();const t=clean.replace(/:$/,'');
+        if(/^(Remember|Key Idea|Careful|Example|Common mistake)/i.test(t)){h+=`<div style="${box}"><b>${x(t)}</b>`;open=true;}
+        else h+=`<h3 class="source-sub" style="margin:22px 0 9px;padding-bottom:7px;border-bottom:1px solid #8884">${x(t)}</h3>`;
+      }else if(m=s.match(/^(\d{1,2})[.)]\s*(.+)/))h+=`<div style="display:flex;gap:10px;margin:8px 0"><b style="min-width:26px;height:26px;border:1px solid;border-radius:50%;text-align:center">${m[1]}</b><span>${x(m[2])}</span></div>`;
+      else if(m=s.match(/^[•–✓\-]\s*(.+)/))h+=`<div style="display:flex;gap:10px;margin:6px 0 6px 6px"><b>•</b><span>${x(m[1])}</span></div>`;
+      else h+=`<p style="margin:8px 0;line-height:1.75;overflow-wrap:anywhere">${x(s)}</p>`;
+    });close();return `<div dir="${l.rtl?'rtl':'ltr'}" class="source-text-lesson">${h}</div>`;
+  }
   function verbatimSections(l,sid,aidSeen){
     const aids=(l.aids||[]).slice(),used=new Set();
     const body=l.sections.map((sec,i)=>{
@@ -788,7 +1209,7 @@
     const s=subject(sid),l=lesson(s,lid);if(!s||!l)return renderNotFound();activeSubject=s;activeLesson=l;
     const md=s.id==='civilization'?markDates:x=>x;
     const aidSeen=new Set();
-    const sectionHtml=l.verbatim?verbatimSections(l,sid,aidSeen):l.sections.map((sec,i)=>{
+    const sectionHtml=l.text?textPages(l):l.pages?l.pages.map((p,i)=>`<figure style="margin:0 0 16px"><img src="${p}" loading="lazy" alt="${l.title}, page ${i+1}" style="width:100%;height:auto"></figure>`).join(''):l.verbatim?verbatimSections(l,sid,aidSeen):l.sections.map((sec,i)=>{
       const h=sec.heading.toLowerCase();const body=sec.body||'';
       const blockGroups=sec.blocks?groupCourseBlocks(sec.blocks):[];
       const blockContent=blockGroups.map(g=>{const text=g.title+' '+g.blocks.map(b=>b.p||b.h||'').join(' ');return `${g.title==='Introduction'?'':`<h3 class="source-sub">${g.title}</h3>`}${compactBlocks(g.blocks)}${contextualStudyAid(text,sid,aidSeen)}`;}).join('');
@@ -814,13 +1235,12 @@
     }).join('');
     shell(`<div class="page-intro"><div class="eyebrow">${s.name.toUpperCase()} · QUICK REVISION</div><h1>Revision Sheets<span class="heading-period">.</span></h1><p>One complete semester review for last-minute revision, with every lecture and its key topics in one place.</p></div>${html}`);
   }
-  function renderExercises(sid){const s=subject(sid);if(!s)return renderNotFound();const exercises=s.exercises||[];shell(`<div class="page-intro"><div class="eyebrow">${s.name.toUpperCase()} · APPLY WHAT YOU KNOW</div><h1>Quizzes &amp; exercises<span class="heading-period">.</span></h1><p>Short activities to help you identify, classify, and connect the ideas from your lectures.</p></div><div class="exercise-list">${exercises.map((ex,i)=>`<article class="exercise-card" data-exercise="${ex.id}"><div class="lesson-tag">EXERCISE ${String(i+1).padStart(2,'0')}</div><h2>${ex.title}</h2><p>${ex.prompt}</p><div class="exercise-options">${ex.options.map((opt,j)=>`<button class="exercise-option" data-answer="${j}"><span>${String.fromCharCode(65+j)}</span>${opt}</button>`).join('')}</div><div class="exercise-feedback hidden"></div><button class="button secondary exercise-check" disabled>Check answer →</button></article>`).join('')}</div>`);app.querySelectorAll('[data-exercise]').forEach(card=>{let selected=null;const check=card.querySelector('.exercise-check');card.querySelectorAll('[data-answer]').forEach(btn=>btn.addEventListener('click',()=>{if(check.dataset.checked)return;selected=Number(btn.dataset.answer);card.querySelectorAll('[data-answer]').forEach(x=>x.classList.remove('selected'));btn.classList.add('selected');check.disabled=false;}));check.addEventListener('click',()=>{const ex=exercises.find(x=>x.id===card.dataset.exercise);if(!check.dataset.checked){const ok=selected===ex.answer;const fb=card.querySelector('.exercise-feedback');fb.classList.remove('hidden');fb.innerHTML=`<b class="${ok?'correct':'incorrect'}">${ok?'Correct.':'Not quite.'}</b><p>${ex.explanation}</p>`;card.querySelectorAll('[data-answer]').forEach((b,j)=>{b.disabled=true;if(j===ex.answer)b.classList.add('is-correct');if(j===selected&&!ok)b.classList.add('is-wrong')});check.dataset.checked='1';check.textContent='Completed ✓';}});});}
+  function renderExercises(sid){const s=subject(sid);if(!s)return renderNotFound();const exercises=s.exercises||[],sets=s.exerciseSets||[];const esc=t=>String(t||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');const sourceSets=sets.map((set,i)=>`<article class="exercise-card exercise-source-card"><div class="lesson-tag">COURSE EXERCISE ${String(i+1).padStart(2,'0')}</div><h2>${esc(set.title)}</h2><div class="exercise-source-text" style="white-space:pre-wrap;line-height:1.8">${esc(set.content)}</div></article>`).join('');shell(`<div class="page-intro"><div class="eyebrow">${s.name.toUpperCase()} · APPLY WHAT YOU KNOW</div><h1>Quizzes &amp; exercises<span class="heading-period">.</span></h1><p>Practice tasks, activities, tests and quizzes kept separately from lecture notes.</p></div>${sourceSets}<div class="exercise-list">${exercises.map((ex,i)=>`<article class="exercise-card" data-exercise="${ex.id}"><div class="lesson-tag">EXERCISE ${String(i+1).padStart(2,'0')}</div><h2>${ex.title}</h2><p>${ex.prompt}</p><div class="exercise-options">${ex.options.map((opt,j)=>`<button class="exercise-option" data-answer="${j}"><span>${String.fromCharCode(65+j)}</span>${opt}</button>`).join('')}</div><div class="exercise-feedback hidden"></div><button class="button secondary exercise-check" disabled>Check answer →</button></article>`).join('')}</div>`);app.querySelectorAll('[data-exercise]').forEach(card=>{let selected=null;const check=card.querySelector('.exercise-check');card.querySelectorAll('[data-answer]').forEach(btn=>btn.addEventListener('click',()=>{if(check.dataset.checked)return;selected=Number(btn.dataset.answer);card.querySelectorAll('[data-answer]').forEach(x=>x.classList.remove('selected'));btn.classList.add('selected');check.disabled=false;}));check.addEventListener('click',()=>{const ex=exercises.find(x=>x.id===card.dataset.exercise);if(!check.dataset.checked){const ok=selected===ex.answer;const fb=card.querySelector('.exercise-feedback');fb.classList.remove('hidden');fb.innerHTML=`<b class="${ok?'correct':'incorrect'}">${ok?'Correct.':'Not quite.'}</b><p>${ex.explanation}</p>`;card.querySelectorAll('[data-answer]').forEach((b,j)=>{b.disabled=true;if(j===ex.answer)b.classList.add('is-correct');if(j===selected&&!ok)b.classList.add('is-wrong')});check.dataset.checked='1';check.textContent='Completed ✓';}});});}
   function renderPractice(sid,lid){const s=subject(sid),l=lesson(s,lid);if(!s||!l)return renderNotFound();activeSubject=s;activeLesson=l;const practices=l.practice||[];shell(`<div class="page-intro"><div class="eyebrow">${s.name.toUpperCase()} · WRITTEN PRACTICE</div><h1>Put it into words.</h1><p>Answer on paper first. When you are ready, reveal the model answer and compare.</p></div><div class="practice-instructions"><span>01</span><p>Write a complete answer on paper before revealing the model answer. Studify will not ask you to type it here.</p></div>${practices.map((p,i)=>`<article class="practice-card"><div class="practice-meta">QUESTION ${String(i+1).padStart(2,'0')}</div><h2>${p.question||`Define ${p.term} and give a suitable example.`}</h2><div class="practice-prompt">Take a moment to write your answer in your notebook.</div><button class="button secondary reveal-button" data-reveal="${i}">Reveal model answer <span>↓</span></button><div class="model-answer hidden" id="model-${i}"><div class="answer-part"><span>TERM</span><b>${p.term}</b></div><div class="answer-part"><span>DEFINITION</span><p>${p.definition}</p></div><div class="answer-part"><span>EXAMPLE</span><p>${p.example}</p></div><div class="self-check"><b>Compare your answer</b><label><input type="checkbox"> Did I identify the correct term?</label><label><input type="checkbox"> Did I provide a complete definition?</label><label><input type="checkbox"> Did I include a suitable example?</label></div></div></article>`).join('')}<a class="text-link" href="#subject/${sid}">← Back to ${s.name}</a>`);app.querySelectorAll('[data-reveal]').forEach(btn=>btn.addEventListener('click',()=>{const box=$('#model-'+btn.dataset.reveal);box.classList.toggle('hidden');btn.innerHTML=box.classList.contains('hidden')?'Reveal model answer <span>↓</span>':'Hide model answer <span>↑</span>';}));}
-  function renderQuizSetup(sid,lid){const s=subject(sid);if(!s)return renderNotFound();const isFinal=lid==='final';const lessons=isFinal?s.lessons:[lesson(s,lid)].filter(Boolean);if(!lessons.length)return renderNotFound();const pool=lessons.flatMap(l=>questionPools[l.id]||[]);const maxUnique=Math.floor(pool.length/QUIZ_SIZE);shell(`<div class="page-intro"><div class="eyebrow">${s.name.toUpperCase()} · ${isFinal?'COMPREHENSIVE QUIZ':`${(lessons[0].displayType||'Lecture').toUpperCase()} QUIZ`}</div><h1>${isFinal?s.name+' Final Quiz':`${lessons[0].displayType||'Lecture'} ${lessons[0].lectureNumber||1}: ${lessons[0].title} Quiz`}</h1><p>${isFinal?'A mixed review of all currently available course material.':'Questions based on the content of this course item.'}</p></div><div class="quiz-start-card"><div class="quiz-start-icon">✳</div><h2>Ready when you are.</h2><p>Each attempt contains up to fifteen questions. Questions you have not seen will be prioritized. Your history is saved on this device.</p><div class="quiz-facts"><div><b>${pool.length}</b><span>Questions in this pool</span></div><div><b>${Math.min(QUIZ_SIZE,pool.length)}</b><span>Questions per attempt</span></div><div><b>${maxUnique}</b><span>Full unseen attempts at current pool size</span></div></div><p class="small-disclaimer">Question pools are still being expanded. More practice questions will be added as the question bank grows.</p><button class="button primary" id="beginQuiz">Start quiz <span>→</span></button></div>`);$('#beginQuiz').addEventListener('click',()=>startQuiz(sid,lid));}
-  const QUIZ_SIZE=15;
+  function renderQuizSetup(sid,lid){const s=subject(sid);if(!s)return renderNotFound();const isFinal=lid==='final';const lessons=isFinal?s.lessons:[lesson(s,lid)].filter(Boolean);if(!lessons.length)return renderNotFound();const pool=lessons.flatMap(l=>questionPools[l.id]||[]);const quizSize=isFinal?20:15;const maxUnique=Math.floor(pool.length/quizSize);shell(`<div class="page-intro"><div class="eyebrow">${s.name.toUpperCase()} · ${isFinal?'COMPREHENSIVE QUIZ':`${(lessons[0].displayType||'Lecture').toUpperCase()} QUIZ`}</div><h1>${isFinal?s.name+' Final Quiz':`${lessons[0].displayType||'Lecture'} ${lessons[0].lectureNumber||1}: ${lessons[0].title} Quiz`}</h1><p>${isFinal?'A mixed review of all currently available course material.':'Questions based on the content of this course item.'}</p></div><div class="quiz-start-card"><div class="quiz-start-icon">✳</div><h2>Ready when you are.</h2><p>Each lecture attempt contains 15 questions; the final subject quiz contains 20. Questions are randomized, and questions you have not seen will be prioritized. Your history is saved on this device.</p><div class="quiz-facts"><div><b>${pool.length}</b><span>Questions in this pool</span></div><div><b>${Math.min(quizSize,pool.length)}</b><span>Questions per attempt</span></div><div><b>${maxUnique}</b><span>Full unseen attempts at current pool size</span></div></div><button class="button primary" id="beginQuiz">Start quiz <span>→</span></button></div>`);$('#beginQuiz').addEventListener('click',()=>startQuiz(sid,lid));}
   const shuffle=arr=>{const x=arr.slice();for(let i=x.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[x[i],x[j]]=[x[j],x[i]]}return x};
-  function selectQuestions(pool,key){const hist=state.questionHistory;const historyKey=q=>`${key}::${q.id}`;const unseen=shuffle(pool.filter(q=>!hist[historyKey(q)]));const sortedSeen=pool.filter(q=>hist[historyKey(q)]).sort((a,b)=>(hist[historyKey(a)].last||0)-(hist[historyKey(b)].last||0));let selected=unseen.slice(0,QUIZ_SIZE);if(selected.length<QUIZ_SIZE)selected=selected.concat(sortedSeen.slice(0,QUIZ_SIZE-selected.length));return shuffle(selected).map(q=>{const order=shuffle(q.options.map((_,i)=>i));return {...q,options:order.map(i=>q.options[i]),answer:order.indexOf(q.answer)}});}
-  function startQuiz(sid,lid){const s=subject(sid),ls=lid==='final'?s.lessons:[lesson(s,lid)];const pool=ls.flatMap(l=>questionPools[l.id]||[]);const questions=selectQuestions(pool,`${sid}/${lid}`);if(!questions.length)return renderNotFound();currentQuiz={sid,lid,questions,correct:0,attemptId:Date.now()};currentQuestionIndex=0;quizAnswers=[];renderQuestion();}
+  function selectQuestions(pool,key,size){const hist=state.questionHistory;const historyKey=q=>`${key}::${q.id}`;const unseen=shuffle(pool.filter(q=>!hist[historyKey(q)]));const sortedSeen=pool.filter(q=>hist[historyKey(q)]).sort((a,b)=>(hist[historyKey(a)].last||0)-(hist[historyKey(b)].last||0));let selected=unseen.slice(0,size);if(selected.length<size)selected=selected.concat(sortedSeen.slice(0,size-selected.length));return shuffle(selected).map(q=>{const order=shuffle(q.options.map((_,i)=>i));return {...q,options:order.map(i=>q.options[i]),answer:order.indexOf(q.answer)}});}
+  function startQuiz(sid,lid){const s=subject(sid),ls=lid==='final'?s.lessons:[lesson(s,lid)];const pool=ls.flatMap(l=>questionPools[l.id]||[]);const questions=selectQuestions(pool,`${sid}/${lid}`,lid==='final'?20:15);if(!questions.length)return renderNotFound();currentQuiz={sid,lid,questions,correct:0,attemptId:Date.now()};currentQuestionIndex=0;quizAnswers=[];renderQuestion();}
   function renderQuestion(){const qn=currentQuiz.questions[currentQuestionIndex];const total=currentQuiz.questions.length;const previous=quizAnswers[currentQuestionIndex];shell(`<div class="quiz-progress-top"><a href="#subject/${currentQuiz.sid}" class="back-link">× Exit quiz</a><span>QUESTION ${currentQuestionIndex+1} OF ${total}</span></div><div class="quiz-progress"><i style="width:${(currentQuestionIndex/total)*100}%"></i></div><div class="quiz-question-wrap"><div class="eyebrow">${qn.lesson}</div><h1>${qn.text}</h1><div class="answer-options">${qn.options.map((opt,i)=>`<button class="answer-option ${previous===i?'selected':''}" data-option="${i}"><span class="option-letter">${String.fromCharCode(65+i)}</span><span>${opt}</span><span class="option-check">${previous===i?'✓':''}</span></button>`).join('')}</div><div class="quiz-feedback hidden" id="quizFeedback"></div><div class="quiz-controls"><span class="muted">Choose one answer</span><button class="button primary" id="checkAnswer" ${previous===undefined?'disabled':''}>${previous===undefined?'Check answer':'Continue'} <span>→</span></button></div></div>`);app.querySelectorAll('[data-option]').forEach(b=>b.addEventListener('click',()=>{if(quizAnswers[currentQuestionIndex]!==undefined)return;app.querySelectorAll('.answer-option').forEach(x=>x.classList.remove('selected'));b.classList.add('selected');b.querySelector('.option-check').textContent='✓';$('#checkAnswer').disabled=false;}));$('#checkAnswer').addEventListener('click',()=>{if(quizAnswers[currentQuestionIndex]===undefined){const selected=app.querySelector('.answer-option.selected');if(!selected)return;quizAnswers[currentQuestionIndex]=Number(selected.dataset.option);showFeedback(qn);}else{if(currentQuestionIndex<total-1){currentQuestionIndex++;renderQuestion();}else finishQuiz();}});if(previous!==undefined)showFeedback(qn);}
   function showFeedback(qn){const chosen=quizAnswers[currentQuestionIndex],correct=chosen===qn.answer;const feedback=$('#quizFeedback');feedback.classList.remove('hidden');feedback.innerHTML=`<div class="feedback-title ${correct?'correct':'incorrect'}">${correct?'Correct.':'Not quite.'}</div><p><b>Correct answer:</b> ${qn.options[qn.answer]}</p><p>${qn.explanation}</p>`;app.querySelectorAll('.answer-option').forEach((b,i)=>{b.disabled=true;if(i===qn.answer)b.classList.add('is-correct');if(i===chosen&&i!==qn.answer)b.classList.add('is-wrong')});$('#checkAnswer').disabled=false;$('#checkAnswer').innerHTML=(currentQuestionIndex<currentQuiz.questions.length-1?'Next question':'See results')+' <span>→</span>';}
   function finishQuiz(){let correct=0;currentQuiz.questions.forEach((q,i)=>{const chosen=quizAnswers[i];const ok=chosen===q.answer;if(ok)correct++;state.answeredIds.push(q.id);state.answeredIds=[...new Set(state.answeredIds)];const historyKey=`${currentQuiz.sid}/${currentQuiz.lid}::${q.id}`;const h=state.questionHistory[historyKey]||{questionId:q.id,quiz:currentQuiz.lid,count:0,correct:0,incorrect:0,subject:currentQuiz.sid,lesson:q.lesson,attempts:[]};h.count++;h.last=Date.now();h.correct+=ok?1:0;h.incorrect+=ok?0:1;h.attempts.push({date:new Date().toISOString(),correct:ok});state.questionHistory[historyKey]=h;});const attempt={id:currentQuiz.attemptId,subject:currentQuiz.sid,quiz:currentQuiz.lid,correct,total:currentQuiz.questions.length,date:new Date().toISOString(),answers:currentQuiz.questions.map((q,i)=>({id:q.id,chosen:quizAnswers[i],correct:quizAnswers[i]===q.answer}))};state.attempts.push(attempt);const scheduleSubject=subject(currentQuiz.sid);const scheduledLessons=currentQuiz.lid==='final'?scheduleSubject.lessons:[lesson(scheduleSubject,currentQuiz.lid)].filter(Boolean);state.revision=state.revision||[];scheduledLessons.forEach(l=>{const key=`${currentQuiz.sid}/${l.id}`;const completed=new Date();const dueDates=[1,3,7].map(days=>{const d=new Date(completed);d.setDate(d.getDate()+days);return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`});const record={subject:currentQuiz.sid,subjectName:scheduleSubject.name,lesson:l.id,title:l.title,completedAt:completed.toISOString(),dueDates,nextIndex:0};const oldIndex=state.revision.findIndex(r=>r.subject===record.subject&&r.lesson===record.lesson);if(oldIndex>=0)state.revision[oldIndex]=record;else state.revision.push(record);});state.lastResult={...attempt,questions:currentQuiz.questions.map((q,i)=>({...q,chosen:quizAnswers[i]}))};save();location.hash='#results';}
@@ -832,47 +1252,28 @@
   init();
 
   // Progressive Web App installation prompt; native APK/EXE packages are not published yet.
-  let deferredInstallPrompt = window.__studifyInstallPromptEvent || null;
+  let deferredInstallPrompt = null;
   const installButton = document.getElementById('installStudify');
   const installFeedback = document.getElementById('installFeedback');
   const isAppleMobile = /iphone|ipad|ipod/i.test(navigator.userAgent);
-  const isStandalone = window.matchMedia('(display-mode: standalone)').matches || navigator.standalone;
-  window.addEventListener('beforeinstallprompt', event => {
-    event.preventDefault();
-    deferredInstallPrompt = event;
-    window.__studifyInstallPromptEvent = event;
-  });
+  window.addEventListener('beforeinstallprompt', event => { event.preventDefault(); deferredInstallPrompt = event; });
   window.addEventListener('appinstalled', () => {
     deferredInstallPrompt = null;
-    window.__studifyInstallPromptEvent = null;
     if (installButton) installButton.textContent = 'Studify installed ✓';
     if (installFeedback) installFeedback.textContent = 'Studify is now installed on this device.';
   });
   if (installButton) installButton.addEventListener('click', async () => {
-    if (isStandalone) {
-      if (installFeedback) installFeedback.textContent = 'Studify is already running as an installed app.';
-      return;
-    }
     if (deferredInstallPrompt) {
-      try {
-        deferredInstallPrompt.prompt();
-        const choice = await deferredInstallPrompt.userChoice;
-        if (installFeedback) installFeedback.textContent = choice.outcome === 'accepted'
-          ? 'Installation accepted. Follow your browser’s instructions to finish.'
-          : 'Installation was cancelled. You can try again from your browser menu.';
-      } catch (error) {
-        if (installFeedback) installFeedback.textContent = 'The browser could not open the install prompt. Try the browser menu instructions below.';
-        console.warn('Studify install prompt failed', error);
-      } finally {
-        deferredInstallPrompt = null;
-        window.__studifyInstallPromptEvent = null;
-      }
+      deferredInstallPrompt.prompt();
+      const choice = await deferredInstallPrompt.userChoice;
+      if (installFeedback) installFeedback.textContent = choice.outcome === 'accepted' ? 'Installation accepted. Follow your browser’s instructions to finish.' : 'No problem — you can install Studify whenever you like.';
+      deferredInstallPrompt = null;
     } else if (isAppleMobile) {
-      if (installFeedback) installFeedback.textContent = 'Open this page in Safari, tap Share, choose “Add to Home Screen”, then tap Add.';
-    } else if (/android/i.test(navigator.userAgent)) {
-      if (installFeedback) installFeedback.textContent = 'In Chrome, tap ⋮ (the three dots) and choose “Install app” or “Add to Home screen”. If neither appears, this browser may not support installation.';
-    } else {
-      if (installFeedback) installFeedback.textContent = 'In Chrome or Edge, open the browser menu and choose “Install Studify” or “Apps → Install this site as an app”. If that option is missing, check that you are visiting the HTTPS website.';
+      if (installFeedback) installFeedback.textContent = 'In Safari, tap Share, choose “Add to Home Screen”, then tap Add.';
+    } else if (window.matchMedia('(display-mode: standalone)').matches || navigator.standalone) {
+      if (installFeedback) installFeedback.textContent = 'Studify is already running as an installed app.';
+    } else if (installFeedback) {
+      installFeedback.textContent = 'Open this page in Chrome or Edge and use “Install app” from the address bar or browser menu.';
     }
   });
 

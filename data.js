@@ -12,1061 +12,62 @@ window.STUDIFY_DATA = {
       "status": "Available",
       "lessons": [
         {
-          "id": "lit-forms",
-          "title": "Introduction to Literature",
-          "tag": "FOUNDATIONS",
-          "summary": "Understand what literature is, why it matters, what influences it, and how literary works are grouped into major forms and genres.",
-          "sections": [
-            {
-              "heading": "1. What is Literature?",
-              "blocks": [
-                {
-                  "p": "Literature is a collection of written or spoken works that express human thoughts, feelings, experiences, and ideas."
-                },
-                {
-                  "h": "Example:"
-                },
-                {
-                  "p": "Novels, poems, plays, and essays."
-                }
-              ]
-            },
-            {
-              "heading": "2. The Purpose of Literature",
-              "blocks": [
-                {
-                  "p": "Literature serves different purposes:"
-                },
-                {
-                  "ol": [
-                    "To entertain",
-                    "To educate",
-                    "To express feelings",
-                    "To criticize society",
-                    "To preserve culture",
-                    "To develop imagination"
-                  ],
-                  "src": false
-                }
-              ]
-            },
-            {
-              "heading": "3. The Importance of Literature",
-              "blocks": [
-                {
-                  "p": "It is important because:"
-                },
-                {
-                  "ol": [
-                    "It improves language skills.",
-                    "It develops critical thinking.",
-                    "It teaches us about different cultures.",
-                    "It helps us understand human emotions."
-                  ],
-                  "src": false
-                }
-              ]
-            },
-            {
-              "heading": "4. What Shapes and Influences Literature?",
-              "blocks": [
-                {
-                  "p": "Literature is influenced by:"
-                },
-                {
-                  "ol": [
-                    "Culture (traditions and customs)",
-                    "Religion (beliefs and values)",
-                    "History (events)",
-                    "Society (people and social problems)",
-                    "Politics (power and laws)",
-                    "Personal experiences"
-                  ],
-                  "src": false
-                }
-              ]
-            },
-            {
-              "heading": "5. Literary Forms and Genres",
-              "blocks": [
-                {
-                  "h": "A. Fiction vs Nonfiction"
-                },
-                {
-                  "h": "Fiction"
-                },
-                {
-                  "p": "Based on imaginary characters and events."
-                },
-                {
-                  "p": "Examples: Novel, Short Story, Fairy Tale"
-                },
-                {
-                  "h": "Nonfiction"
-                },
-                {
-                  "p": "Based on real people, facts, and events."
-                },
-                {
-                  "p": "Examples: Biography, Memoir, Essay"
-                },
-                {
-                  "h": "B. Prose, Verse, and Drama"
-                },
-                {
-                  "h": "Prose"
-                },
-                {
-                  "p": "Ordinary writing in sentences and paragraphs."
-                },
-                {
-                  "p": "Examples: Novel, Essay"
-                },
-                {
-                  "h": "Verse"
-                },
-                {
-                  "p": "Writing in poetic lines, often with rhythm and rhyme."
-                },
-                {
-                  "p": "Examples: Sonnet, Ballad"
-                },
-                {
-                  "h": "Drama"
-                },
-                {
-                  "p": "A literary work written to be performed."
-                },
-                {
-                  "p": "Examples: Tragedy, Comedy"
-                },
-                {
-                  "h": "C. Main Types"
-                },
-                {
-                  "h": "Prose:"
-                },
-                {
-                  "p": "Novel, Short Story, Essay, Biography, Autobiography"
-                },
-                {
-                  "h": "Verse:"
-                },
-                {
-                  "p": "Sonnet, Ballad, Free Verse, Lyric Poetry"
-                },
-                {
-                  "h": "Drama:"
-                },
-                {
-                  "p": "Tragedy, Comedy, Tragicomedy"
-                }
-              ]
-            },
-            {
-              "heading": "6. Summary – Key Points",
-              "blocks": [
-                {
-                  "ol": [
-                    "Literature = written or spoken works expressing human ideas.",
-                    "Purposes: entertain, educate, express feelings, criticize, preserve, imagine.",
-                    "Importance: improves skills and understanding.",
-                    "Influences: culture, religion, history, society, politics, personal experiences.",
-                    "Forms: Prose, Verse, Drama.",
-                    "Genres: Fiction (imaginary) or Nonfiction (real)."
-                  ],
-                  "src": false
-                }
-              ]
-            },
-            {
-              "heading": "Remember!",
-              "blocks": [
-                {
-                  "p": "Literature helps us understand the world, express ourselves, and imagne a better life."
-                }
-              ]
-            }
-          ],
-          "cheat": [
-            "Literature expresses human thoughts, feelings, experiences, and ideas.",
-            "Purposes include entertaining, educating, expressing feelings, criticizing society, preserving culture, and developing imagination.",
-            "Literature is influenced by culture, religion, history, society, politics, and personal experience.",
-            "Non-fiction = factual, informative, non-imaginary writing.",
-            "Fiction = creative portrayal of invented events, people, or places.",
-            "Prose = ordinary sentences and paragraphs.",
-            "Drama = fiction represented in performance; tragedy and comedy are its two types in the lecture.",
-            "Verse = lines rather than paragraphs; may use pattern, rhythm, and rhyme.",
-            "Epic = long heroic narrative poem. Lyric = short poem expressing thoughts and feelings."
-          ],
-          "practice": [
-            {
-              "term": "Literature",
-              "definition": "A collection of written or spoken works that express human thoughts, feelings, experiences, and ideas.",
-              "example": "Novels, poems, plays, and essays."
-            },
-            {
-              "term": "Non-fiction",
-              "definition": "Factual, non-imaginary writing intended to inform, educate, or demonstrate.",
-              "example": "Political essays and biographies (examples given in the lecture)."
-            },
-            {
-              "term": "Epic poetry",
-              "definition": "Long narrative poetry depicting a heroic story, usually the adventures and exploits of a great hero.",
-              "example": "The Odyssey or Beowulf, both examples named in the lecture."
-            }
-          ],
+          "id": "s1-lit-1",
           "lectureNumber": 1,
-          "aids": [
-            {
-              "heading": "The purposes of literature",
-              "memoryTip": "There are 4 points in this list. First recall the number (4), then try to say all four purposes without looking."
-            },
-            {
-              "heading": "Literature and its two major forms",
-              "note": "First-year study will focus primarily on fiction.",
-              "comparison": {
-                "title": "Fiction vs. non-fiction",
-                "headers": [
-                  "Fiction",
-                  "Non-fiction"
-                ],
-                "rows": [
-                  [
-                    "Imaginary or invented events, people, or places",
-                    "Based on facts and real people or events"
-                  ],
-                  [
-                    "Examples: novels, short stories, plays",
-                    "Examples: biographies and political essays"
-                  ]
-                ]
-              }
-            },
-            {
-              "heading": "Prose, drama, and verse",
-              "note": "Tragedy and comedy are the two major types of drama."
-            }
+          "title": "Introducing Literature",
+          "tag": "LESSON",
+          "summary": "",
+          "semester": "1",
+          "sections": [],
+          "cheat": [],
+          "practice": [],
+          "pages": [],
+          "text": [
+            "INTRODUCING LITERATURE\nA. DEFINING LITERATURE\nEtymologically, literature comes from the Latin \"littera,\" meaning \"letter,\" and \"literātus,\" meaning \"educated\" or\n\"learned.\"\n\" littera\"          «»\n\"   » « literātus\" « »\nLiterature is distinguished by qualities of excellence, originality, and artistic merit, elevating it above other forms of writing.\nB. CHARACTERISTICS OF LITERATURE\n1. It expresses human thoughts, feelings, ideas, and experiences.\n2. It can be oral or written, with a particular style on a specific subject.\n3. It serves as a medium of communication.\n4. It is expressive, fictional, and aesthetic.\n5. Its language is creative, valuable, original, and pleasurable.\n6. Literature is timeless, permanent, and universal.\nC. IMPORTANCE AND VALUE OF LITERATURE\n1. It enhances language skills, including grammar, vocabulary, and sentence structure.\n2. It explores issues related to life, culture, politics, and society.\n3. It helps readers explore new worlds and experiences.\n4. It entertains and serves as a leisure activity.\n5. It provides experiences beyond real life.\n6. It teaches skills like judging, analyzing, criticizing, and sympathizing.\n7. Readers can relate their lives to characters' experiences.\n8. It often investigates various academic fields.\n9. It serves as a subject for academic research.\n10. It promotes creative and critical thinking and improves communication skills.\n11. English literature is especially important due to English's global role.\nD. FUNCTIONS OF LITERATURE\n1. Social and Political: It highlights social and political issues.\n2. Ideological: It shapes thinking and introduces ideologies.\n3. Moral: It imparts moral lessons and values.\n4. Linguistic: It preserves language and civilization.\n5. Cultural: It preserves and spreads cultural heritage.\n6. Educational: It teaches life lessons and raises awareness.\n7. Historical: It records historical events for future use.\n8. Entertainment: It provides enjoyment and pleasure."
           ],
-          "subtitle": "",
-          "verbatim": true
+          "trick": [
+            "8 functions, in order: “Some Ideas Make Learners Curious; Every Hour Entertains” = Social and Political, Ideological, Moral, Linguistic, Cultural, Educational, Historical, Entertainment."
+          ]
         },
         {
-          "id": "lit-fiction",
-          "title": "Elements of Fiction",
-          "tag": "STORY ANALYSIS",
-          "summary": "Identify the elements that construct a fictional story and understand how they work together.",
-          "sections": [
-            {
-              "heading": "1. Characters",
-              "blocks": [
-                {
-                  "h": "Definition:"
-                },
-                {
-                  "p": "Characters are the people, animals, or imaginary beings who take part in a story."
-                },
-                {
-                  "h": "Types:"
-                },
-                {
-                  "ol": [
-                    "Main Character: the most important.",
-                    "Minor Character: smaller role.",
-                    "Protagonist: the hero.",
-                    "Antagonist: the opponent.",
-                    "Dynamic: changes.",
-                    "Static: stays the same."
-                  ],
-                  "src": false
-                }
-              ]
-            },
-            {
-              "heading": "2. Setting",
-              "blocks": [
-                {
-                  "h": "Definition:"
-                },
-                {
-                  "p": "Setting refers to the time and place of the story."
-                },
-                {
-                  "h": "Components:"
-                },
-                {
-                  "ol": [
-                    "Time: past, present, or future.",
-                    "Place: village, city, forest..."
-                  ],
-                  "src": false
-                }
-              ]
-            },
-            {
-              "heading": "3. Conflict",
-              "blocks": [
-                {
-                  "h": "Definition:"
-                },
-                {
-                  "p": "Conflict is the main problem or struggle in a story."
-                },
-                {
-                  "h": "Types:"
-                },
-                {
-                  "ol": [
-                    "Internal Conflict: inside the character.",
-                    {
-                      "t": "External Conflict:",
-                      "sub": [
-                        "Character vs Character",
-                        "Character vs Society",
-                        "Character vs Nature",
-                        "Character vs Technology"
-                      ]
-                    }
-                  ],
-                  "src": false
-                }
-              ]
-            },
-            {
-              "heading": "4. Plot",
-              "blocks": [
-                {
-                  "h": "Definition:"
-                },
-                {
-                  "p": "Plot is the sequence of events in a story."
-                },
-                {
-                  "h": "The 5 Stages:"
-                },
-                {
-                  "ol": [
-                    "Exposition: introduction.",
-                    "Rising Action: problems grow.",
-                    "Climax: the turning point.",
-                    "Falling Action: the problem solves.",
-                    "Resolution: the ending."
-                  ],
-                  "src": false
-                }
-              ]
-            },
-            {
-              "heading": "5. Point of View",
-              "blocks": [
-                {
-                  "h": "Definition:"
-                },
-                {
-                  "p": "Point of view is the perspective from which a story is told."
-                },
-                {
-                  "h": "Types:"
-                },
-                {
-                  "ol": [
-                    "First Person: uses “I”.",
-                    "Second Person: uses “You”.",
-                    "Third Person: uses “He/She”. (Limited or Omniscient)"
-                  ],
-                  "src": false
-                }
-              ]
-            },
-            {
-              "heading": "6. Themes",
-              "blocks": [
-                {
-                  "h": "Definition:"
-                },
-                {
-                  "p": "Theme is the main idea or message of a story."
-                },
-                {
-                  "h": "Examples:"
-                },
-                {
-                  "p": "Love, Friendship, Courage, Justice, Hope, Education..."
-                }
-              ]
-            },
-            {
-              "heading": "Quick Reference",
-              "blocks": [
-                {
-                  "table": {
-                    "headers": [
-                      "Element",
-                      "Key Question"
-                    ],
-                    "rows": [
-                      [
-                        "Characters",
-                        "Who?"
-                      ],
-                      [
-                        "Setting",
-                        "When and where?"
-                      ],
-                      [
-                        "Conflict",
-                        "What is the problem?"
-                      ],
-                      [
-                        "Plot",
-                        "What happens?"
-                      ],
-                      [
-                        "Point of View",
-                        "Who tells the story?"
-                      ],
-                      [
-                        "Theme",
-                        "What is the message?"
-                      ]
-                    ]
-                  }
-                }
-              ]
-            },
-            {
-              "heading": "Key Takeaways",
-              "blocks": [
-                {
-                  "ol": [
-                    "Literature is more than stories; it expresses ideas and feelings.",
-                    "The elements work together to build a complete story.",
-                    "Each element has a specific role: characters, setting, conflict, plot, point of view and theme.",
-                    "Understanding these elements helps you analyze any fiction text."
-                  ],
-                  "src": false
-                },
-                {
-                  "p": "Happy Studying!"
-                }
-              ]
-            }
-          ],
-          "cheat": [
-            "Plot = ordered structure of events.",
-            "Exposition → rising action → climax → falling action → resolution (not every story resolves).",
-            "Conflict drives the story: external (outside struggle) or internal (inner struggle).",
-            "Protagonist = central character; antagonist = opposing force.",
-            "Setting = time and place.",
-            "Theme = central idea or message; themes may be major or minor.",
-            "Point of view = narrative perspective; first person uses “I”, third person uses “he/she/they”.",
-            "Dynamic characters change; static characters stay the same.",
-            "External conflict may be character vs. character, society, nature, or technology.",
-            "Second-person narration uses “you”."
-          ],
-          "practice": [
-            {
-              "term": "Plot",
-              "definition": "The structure or series of events that a story follows from beginning to end.",
-              "example": "A plot may move through exposition, rising action, climax, falling action, and resolution."
-            },
-            {
-              "term": "Internal conflict",
-              "definition": "An inner struggle or problem within a character’s mind, heart, or personality.",
-              "example": "The lecture gives guilt, fear, and doubt as examples."
-            },
-            {
-              "term": "Point of view",
-              "definition": "The perspective from which a story is told; in other words, who is narrating the story.",
-              "example": "A first-person narrator tells their own story using “I”."
-            },
-            {
-              "term": "Dynamic character",
-              "definition": "A character who changes during the story.",
-              "example": "A character who begins fearful but becomes courageous."
-            },
-            {
-              "term": "Static character",
-              "definition": "A character who stays the same during the story.",
-              "example": "A character whose attitudes and behaviour do not change."
-            }
-          ],
+          "id": "s1-lit-2",
           "lectureNumber": 2,
-          "aids": [
-            {
-              "heading": "Plot",
-              "memoryTip": "Remember the order: E–R–C–F–R — Exposition, Rising action, Climax, Falling action, Resolution."
-            },
-            {
-              "heading": "Conflict",
-              "comparison": {
-                "title": "Internal vs. external conflict",
-                "headers": [
-                  "Internal conflict",
-                  "External conflict"
-                ],
-                "rows": [
-                  [
-                    "A struggle inside a character",
-                    "A struggle with an outside force"
-                  ],
-                  [
-                    "Examples: guilt, fear, doubt",
-                    "Examples: an enemy or difficult life conditions"
-                  ]
-                ]
-              }
-            },
-            {
-              "heading": "Point of view",
-              "memoryTip": "I = first person, you = second person, he/she/they = third person.",
-              "comparison": {
-                "title": "First person vs. third person",
-                "headers": [
-                  "First person",
-                  "Third person"
-                ],
-                "rows": [
-                  [
-                    "A character narrates their own story, usually using “I”",
-                    "A separate narrator refers to characters as “he”, “she”, or “they”"
-                  ],
-                  [
-                    "The reader follows what that character knows",
-                    "May be omniscient or limited"
-                  ]
-                ]
-              }
-            },
-            {
-              "heading": "Character types",
-              "comparison": {
-                "title": "Dynamic vs. static characters",
-                "headers": [
-                  "Dynamic",
-                  "Static"
-                ],
-                "rows": [
-                  [
-                    "Changes during the story",
-                    "Stays the same during the story"
-                  ]
-                ]
-              }
-            }
+          "title": "Literary Genres",
+          "tag": "LESSON",
+          "summary": "",
+          "semester": "1",
+          "sections": [],
+          "cheat": [],
+          "practice": [],
+          "pages": [],
+          "text": [
+            "LITERARY GENRES\nA. FICTION\nFiction refers to invented stories, including novels, short stories, novellas, romances, fables, and other narrative prose works.\nTYPES OF FICTION\n1. NOVEL\nA lengthy prose work (over 50,000 words), typically with a chronological narrative. Common types include romance, thriller, horror, mysteries, historical fiction, and science fiction.\n2. NOVELLA\nA prose tale shorter than a novel but longer than a short story, focusing on a single event or chain of events.\n3. NOVELETTE\nA short or trivial novel, often sensational in nature.\n4. SHORT STORY\nA brief prose narrative focusing on a single event with few characters.\n5. FOLKTALE\nStories passed down orally, often involving mythical creatures and magical events, including legends, fables, and fairy tales.\nB. POETRY\nPoetry uses language in a rhythmic pattern, emphasizing sound and meaning, often through rhyme or alliteration.\nTYPES OF POETRY\n1. LYRIC\nShort, personal poetry expressing feelings or thoughts from a single speaker.\n2. VERSE NARRATIVE\nPoetry that tells a story, such as ballads or epics.\n3. VERSE DRAMA\nPoetry intended for performance on stage.\nC. DRAMA —  /\nDrama involves performances where actors portray characters for an audience, either live or broadcast.\nTYPES OF DRAMA\n1. COMEDY\nA play written to amuse the audience, often highlighting the audience's superiority over the characters.\n2. TRAGEDY\nA serious play depicting the downfall of a central character.\n3. MELODRAMA\nSensational, music-accompanied drama popular in the 19th century, still seen in modern media.\n4. TRAGICOMEDY\nA play combining tragic and comic elements, often with a happy ending or a mix of serious and light moods.\nD. NON-FICTION\nNon-fiction works are based on real events, people, and facts.\nTYPES OF NON-FICTION\n1. AUTOBIOGRAPHY\nThe history of a person’s life, focusing on both events and personality.\n2. BIOGRAPHY\nA serious play depicting the downfall of a central character.\n3. ESSAY\nA written composition that discusses a topic in prose.\n4. DISCOURSE\nAn extended discussion or treatment of a subject, often in philosophical, political, literary, or religious contexts."
           ],
-          "subtitle": "The 6 Elements of a Fictional Story",
-          "verbatim": true
+          "trick": [
+            "4 families: Fiction, Poetry, Drama, Non-fiction.",
+            "Poetry has 3: lyric, verse narrative, verse drama.",
+            "Drama has 4: comedy, tragedy, melodrama, tragicomedy.",
+            "Auto = self: an autobiography is your own life; a biography is someone else’s."
+          ]
         },
         {
-          "id": "lit-short-story",
+          "id": "s1-lit-3",
           "lectureNumber": 3,
-          "title": "The Short Story",
-          "tag": "STORY ANALYSIS",
-          "summary": "Understand the short story, recognize its characteristics and types, and apply the elements of fiction to a short narrative.",
-          "sections": [
-            {
-              "heading": "1. What is a Short Story?",
-              "blocks": [
-                {
-                  "p": "A short story is a brief fictional narrative with a limited number of characters and a focused plot."
-                },
-                {
-                  "h": "Example:"
-                },
-                {
-                  "p": "“The Gift” by O. Henry."
-                }
-              ]
-            },
-            {
-              "heading": "2. Characteristics",
-              "blocks": [
-                {
-                  "ol": [
-                    "Short length.",
-                    "Few characters.",
-                    "One central conflict.",
-                    "Focused on one theme.",
-                    "Surprising or satisfying ending."
-                  ],
-                  "src": false
-                },
-                {
-                  "p": "It’s short, but powerful!"
-                }
-              ]
-            },
-            {
-              "heading": "3. Types of Short Stories",
-              "blocks": [
-                {
-                  "ol": [
-                    "Fictional: imaginary events.",
-                    "Realistic: everyday life.",
-                    "Fantastic: supernatural or magical.",
-                    "Detective: mystery and crime.",
-                    "Satirical: humorous and critical."
-                  ],
-                  "src": false
-                }
-              ]
-            },
-            {
-              "heading": "4. Elements in a Short Story",
-              "blocks": [
-                {
-                  "p": "(The same 6 elements we studied)"
-                },
-                {
-                  "ol": [
-                    "Characters: the people in the story.",
-                    "Setting: time and place.",
-                    "Conflict: the main problem.",
-                    "Plot: the sequence of events.",
-                    "Point of View: who tells the story.",
-                    "Theme: the main message."
-                  ],
-                  "src": false
-                },
-                {
-                  "p": "All elements work together!"
-                }
-              ]
-            },
-            {
-              "heading": "5. The Plot Structure",
-              "blocks": [
-                {
-                  "h": "The 5 Stages:"
-                },
-                {
-                  "ol": [
-                    "Exposition: introduce characters, setting and background.",
-                    "Rising Action: develop the conflict.",
-                    "Climax: the most exciting point.",
-                    "Falling Action: begin to solve the problem.",
-                    "Resolution: the ending."
-                  ],
-                  "src": false
-                },
-                {
-                  "h": "Example:"
-                },
-                {
-                  "p": "A girl finds a lost wallet, and returns it."
-                },
-                {
-                  "p": "→ The story ends happily."
-                }
-              ]
-            },
-            {
-              "heading": "6. Point of View",
-              "blocks": [
-                {
-                  "h": "Who tells the story?"
-                },
-                {
-                  "ol": [
-                    "First Person: “I” (the narrator).",
-                    "Second Person: “You” (the reader).",
-                    "Third Person: “He/She/They”."
-                  ],
-                  "src": false
-                },
-                {
-                  "h": "Example:"
-                },
-                {
-                  "p": "“She went to school.”"
-                }
-              ]
-            },
-            {
-              "heading": "7. Theme",
-              "blocks": [
-                {
-                  "p": "The main idea or message."
-                },
-                {
-                  "h": "Examples:"
-                },
-                {
-                  "p": "love, courage, friendship, justice, hope..."
-                }
-              ]
-            },
-            {
-              "heading": "Key Takeaways",
-              "blocks": [
-                {
-                  "ol": [
-                    "A short story is brief, focused and meaningful.",
-                    "It has 6 elements: characters, setting, conflict, plot, point of view and theme.",
-                    "Know the plot structure and types of short stories."
-                  ],
-                  "src": false
-                },
-                {
-                  "p": "Always look for the theme."
-                },
-                {
-                  "p": "Read carefully... and find the big idea!"
-                }
-              ]
-            }
+          "title": "Elements of Literature",
+          "tag": "LESSON",
+          "summary": "",
+          "semester": "1",
+          "sections": [],
+          "cheat": [],
+          "practice": [],
+          "pages": [],
+          "text": [
+            "ELEMENTS OF LITERATURE\nA. ELEMENTS OF FICTION\n1. CHARACTERIZATION\nWriters reveal characters through direct description, actions, or interactions with other characters. Characters can be major\n(protagonists) or minor. Major characters often face conflict with antagonists. Minor characters typically remain unchanged\n(static), while dynamic characters evolve during the story.\n2. IRONY\nA contrast or discrepancy in fiction, shown in three forms:\nverbal (what’s said vs. meant), situational (expected vs. actual outcomes), and dramatic (what a character believes vs. what the reader knows).\n3. PLOT\nThe sequence of events in a story, often centered around conflict. It includes exposition, rising action (complications), climax (crisis point), and resolution (denouement).\n4. POINT OF VIEW\nDescribes the narrator’s perspective. It includes omniscient (all- knowing), limited omniscient (limited to one or a few characters), objective (no insight into character’s minds), and first-person (narrated by a single character).\n5. SETTING\nThe time, place, and social context of the story that shapes the characters’ actions and atmosphere.\n6. STYLE\nThe writer’s unique way of using language, reflecting their individual identity and worldview.\n7. SYMBOLISM\nObjects, characters, or events that suggest deeper meanings beyond their literal interpretation. Some symbols are universally recognized, while others are contextual.\n8. THEME\nThe central idea or message of a story, abstracted from character and action.\n9. TONE\nThe writer’s implied attitude toward the subject or reader, conveyed through style and word choice.\nB. ELEMENTS OF POETRY\n1. ALLITERATION\nRepetition of consonant sounds, often at the beginning of words (e.g., \"descending dew drops\").\n\"descending dew drops\"\n2. ASSONANCE\nRepetition of vowel sounds in a line of poetry (e.g., “I rose and told him of my woe”).\n”I rose and told him of my woe“\n3. FIGURATIVE LANGUAGE\nLanguage that means something beyond the literal. Examples include similes (comparisons using \"like\" or \"as\") and metaphors\n(comparisons without \"like\" or \"as\").\n\"as\" \" like\"\n4. IMAGERY\nDescriptive language that appeals to the senses (sight, sound, touch, taste, smell).\n5. RHYME\nRepetition of similar sounds, often at the end of lines. Rhyme schemes are described by letters (a, b, c).\na, b, c\n6. RHYTHM\nThe pattern of stressed and unstressed syllables in poetry.\nCaesura is a pause in a line, while enjambment is a line that runs into the next without a pause.\nCaesura\nEnjambment\n7. STANZA\nA group of lines in a poem, often with a set meter and rhyme.\n8. TONE (POETRY)\nThe implied attitude of the speaker toward the subject, revealed through language, imagery, and structure.\nC. ELEMENTS OF DRAMA\n1. DIALOGUE\nVerbal exchanges between characters that advance the plot, establish setting, and reveal character emotions.\n2. PLOT, CHARACTER, THEME (DRAMA)\nDefined similarly as in fiction, referring to the storyline, character development, and underlying message.\n3. STAGE DIRECTIONS\nInstructions for actors about their movements, expressions, and actions.\n4. STAGING\nThe visual aspects of a play, including actors' positions, movements, props, lighting, and sound. Drama is intended to be performed, not just read."
           ],
-          "cheat": [
-            "A short story is a brief fictional narrative with few characters and a focused plot.",
-            "Common characteristics: short length, few characters, one central conflict, one focused theme, and a surprising or satisfying ending.",
-            "Types: fictional, realistic, fantastic, detective, and satirical.",
-            "Use the six elements of fiction to analyse a short story.",
-            "Plot stages: exposition → rising action → climax → falling action → resolution.",
-            "Point of view: first person (“I”), second person (“you”), third person (“he/she/they”)."
-          ],
-          "practice": [
-            {
-              "term": "Short story",
-              "definition": "A brief fictional narrative with a limited number of characters and a focused plot.",
-              "example": "“The Gift” by O. Henry."
-            },
-            {
-              "term": "Climax",
-              "definition": "The most exciting or intense point of the plot.",
-              "example": "The moment when the central conflict reaches its peak."
-            },
-            {
-              "term": "Satirical short story",
-              "definition": "A type of short story that is humorous and critical.",
-              "example": "A story that uses humour to criticize something."
-            }
-          ],
-          "aids": [
-            {
-              "heading": "The plot structure",
-              "memoryTip": "Remember the five stages in order: E–R–C–F–R — Exposition, Rising action, Climax, Falling action, Resolution.",
-              "example": {
-                "title": "Example",
-                "text": "A girl finds a lost wallet and returns it. The story follows a problem and ends happily."
-              },
-              "note": "This is illustrated by a girl who finds a lost wallet and returns it; the story ends happily."
-            }
-          ],
-          "subtitle": "Reading, Analysing and Applying the Elements",
-          "verbatim": true
-        },
-        {
-          "id": "lit-figures",
-          "title": "Introduction to Figurative Language",
-          "tag": "LANGUAGE",
-          "summary": "Interpret figurative language in context and distinguish the figures of speech introduced in the course.",
-          "sections": [
-            {
-              "heading": "1. What is Figurative Language?",
-              "blocks": [
-                {
-                  "p": "Figurative Language is the use of expressive and imaginative language to create vivid pictures and emphasize an idea."
-                },
-                {
-                  "h": "Example:"
-                },
-                {
-                  "p": "“Her smile was sunshine.”"
-                },
-                {
-                  "p": "(Not a real sun, but a beautiful comparison!)"
-                }
-              ]
-            },
-            {
-              "heading": "2. Metaphor",
-              "blocks": [
-                {
-                  "h": "Definition:"
-                },
-                {
-                  "p": "A direct comparison without using “like” or “as”."
-                },
-                {
-                  "h": "Example:"
-                },
-                {
-                  "p": "“Time is a thief.”"
-                },
-                {
-                  "p": "→ Time is compared to a thief."
-                },
-                {
-                  "p": "No “like” No “as”"
-                }
-              ]
-            },
-            {
-              "heading": "3. Simile",
-              "blocks": [
-                {
-                  "h": "Definition:"
-                },
-                {
-                  "p": "A comparison using “like” or “as”."
-                },
-                {
-                  "h": "Example:"
-                },
-                {
-                  "p": "“She is as kind as an angel.”"
-                }
-              ]
-            },
-            {
-              "heading": "4. Personification",
-              "blocks": [
-                {
-                  "h": "Definition:"
-                },
-                {
-                  "p": "Giving human qualities to non-human things."
-                },
-                {
-                  "h": "Example:"
-                },
-                {
-                  "p": "“The wind whispered.”"
-                }
-              ]
-            },
-            {
-              "heading": "5. Oxymoron",
-              "blocks": [
-                {
-                  "h": "Definition:"
-                },
-                {
-                  "p": "A combination of contradictory terms."
-                },
-                {
-                  "h": "Example:"
-                },
-                {
-                  "p": "“Bitter sweet.”"
-                },
-                {
-                  "p": "→ Sweet and bitter together!"
-                }
-              ]
-            },
-            {
-              "heading": "6. Hyperbole",
-              "blocks": [
-                {
-                  "h": "Definition:"
-                },
-                {
-                  "p": "An extreme exaggeration for emphasis."
-                },
-                {
-                  "h": "Example:"
-                },
-                {
-                  "p": "“I’ve told you a million times!”"
-                },
-                {
-                  "p": "→ An exaggeration, not a real number."
-                },
-                {
-                  "p": "A million times!"
-                }
-              ]
-            },
-            {
-              "heading": "7. Understatement",
-              "blocks": [
-                {
-                  "h": "Definition:"
-                },
-                {
-                  "p": "A deliberate understatement for effect."
-                },
-                {
-                  "h": "Example:"
-                },
-                {
-                  "p": "“It’s just a little problem.”"
-                },
-                {
-                  "p": "→ It’s actually a big problem!"
-                },
-                {
-                  "p": "Just a little problem..."
-                }
-              ]
-            },
-            {
-              "heading": "8. Synecdoche",
-              "blocks": [
-                {
-                  "h": "Definition:"
-                },
-                {
-                  "p": "Using a part to represent the whole, or the whole to represent a part."
-                },
-                {
-                  "h": "Examples:"
-                },
-                {
-                  "ol": [
-                    "“All hands on deck!” (all people)",
-                    "“A hundred sails” (a ship)"
-                  ],
-                  "src": false
-                }
-              ]
-            },
-            {
-              "heading": "Key Points to Remember",
-              "blocks": [
-                {
-                  "ol": [
-                    "Figurative language makes writing more vivid and expressive.",
-                    "Metaphor = direct comparison, Simile = comparison with like/as.",
-                    "Personification gives human qualities, Oxymoron joins opposites.",
-                    "Hyperbole exaggerates, Understatement minimizes, Synecdoche uses part/whole."
-                  ],
-                  "src": false
-                }
-              ]
-            },
-            {
-              "heading": "Quick Tips",
-              "blocks": [
-                {
-                  "ol": [
-                    "Look for clues in the context.",
-                    "Ask: Is it a comparison? an exaggeration?",
-                    "Remember the key words: like, as, very, no... times, part, whole."
-                  ],
-                  "src": false
-                },
-                {
-                  "p": "Master these figures of speech, and you’ll easily understand literary texts!"
-                }
-              ]
-            }
-          ],
-          "cheat": [
-            "Figurative language uses expressive, imaginative, non-literal language to create vivid images and emphasize ideas.",
-            "Literal = direct, exact meaning. Figurative = non-literal expression.",
-            "Metaphor = direct comparison; simile = comparison using like/as.",
-            "Personification = giving human qualities to something non-human.",
-            "Hyperbole = deliberate exaggeration; understatement = making something seem less important.",
-            "Oxymoron = joining contradictory words.",
-            "Synecdoche = using a part to represent the whole.",
-            "Examples include “Time is a thief” (metaphor), “The wind whispered” (personification), and “Bitter sweet” (oxymoron)."
-          ],
-          "practice": [
-            {
-              "term": "Metaphor",
-              "definition": "A direct comparison between two unlike things based on a shared quality.",
-              "example": "“This soldier is a true lion” compares the soldier to a lion to suggest courage."
-            },
-            {
-              "term": "Personification",
-              "definition": "A figure of speech that gives human attributes or behaviour to an object, thing, or idea.",
-              "example": "“The sun stared at us.”"
-            },
-            {
-              "term": "Synecdoche",
-              "definition": "A figure of speech that uses a part of something to describe the whole.",
-              "example": "“Young brains” uses brains to refer to students."
-            },
-            {
-              "term": "“The wind whispered.”",
-              "definition": "Personification: giving a non-human thing a human quality or action.",
-              "example": "The wind is described as whispering."
-            },
-            {
-              "term": "“I have told you a million times!”",
-              "definition": "Hyperbole: deliberate extreme exaggeration for emphasis.",
-              "example": "The speaker does not mean exactly one million times."
-            }
-          ],
-          "lectureNumber": 4,
-          "aids": [
-            {
-              "heading": "Literal and figurative language",
-              "comparison": {
-                "title": "Literal vs. figurative language",
-                "headers": [
-                  "Literal language",
-                  "Figurative language"
-                ],
-                "rows": [
-                  [
-                    "Words mean exactly what they say",
-                    "Words are used in a non-literal way"
-                  ],
-                  [
-                    "“The sun is hot.”",
-                    "“Her smile was sunshine.”"
-                  ]
-                ]
-              }
-            },
-            {
-              "heading": "Metaphor and simile",
-              "comparison": {
-                "title": "Metaphor vs. simile",
-                "headers": [
-                  "Metaphor",
-                  "Simile"
-                ],
-                "rows": [
-                  [
-                    "Direct comparison",
-                    "Comparison using “like” or “as”"
-                  ],
-                  [
-                    "“Time is a thief.”",
-                    "“She is as kind as an angel.”"
-                  ]
-                ]
-              }
-            },
-            {
-              "heading": "Hyperbole and understatement",
-              "comparison": {
-                "title": "Hyperbole vs. understatement",
-                "headers": [
-                  "Hyperbole",
-                  "Understatement"
-                ],
-                "rows": [
-                  [
-                    "Exaggerates to emphasize",
-                    "Makes something seem less important than it is"
-                  ],
-                  [
-                    "“I’m dying of thirst.”",
-                    "“I think I did OK” after getting the best mark"
-                  ]
-                ]
-              }
-            },
-            {
-              "heading": "Oxymoron and synecdoche",
-              "example": {
-                "title": "Two different ways of using words",
-                "text": "“A silent scream” places contradictory words together (oxymoron). “All hands on deck!” uses a part (hands) to refer to people (synecdoche)."
-              }
-            },
-            {
-              "heading": "Examples",
-              "note": "Synecdoche is also illustrated by “young brains”, meaning students."
-            }
-          ],
-          "subtitle": "Interpreting Figures of Speech in Context",
-          "verbatim": true
+          "trick": [
+            "Count them: 9 elements of fiction, 8 of poetry, 4 of drama.",
+            "Alliteration and assonance: assonance is about vowel sounds."
+          ]
         }
       ],
       "exercises": [
@@ -1115,16 +116,6 @@ window.STUDIFY_DATA = {
           "title": "Poetry",
           "note": "This lesson is left for Semester 2. It is not included as an available Semester 1 lecture."
         }
-      ],
-      "semesterSections": [
-        {
-          "semester": "1",
-          "label": "Semestre 1"
-        },
-        {
-          "semester": "2",
-          "label": "Semestre 2"
-        }
       ]
     },
     {
@@ -1139,4699 +130,182 @@ window.STUDIFY_DATA = {
       "status": "Available",
       "lessons": [
         {
-          "id": "linguistics-01",
+          "id": "s1-li-1",
           "lectureNumber": 1,
-          "title": "Human Language (Origins and Definitions)",
-          "tag": "LINGUISTICS",
-          "summary": "The origin of human language, four hypotheses, and definitions proposed by linguists.",
+          "title": "Language",
+          "tag": "LESSON",
+          "summary": "",
           "semester": "1",
+          "sections": [],
+          "cheat": [],
+          "practice": [],
+          "pages": [],
           "section": "Linguistics",
-          "verbatim": true,
-          "sections": [
-            {
-              "heading": "Lesson 1: Human Language (Origins and Definitions)",
-              "blocks": [
-                {
-                  "p": "Lesson One: Human Language (Origins and Definitions)"
-                },
-                {
-                  "p": "Linguists are still interested in the origin of language because they think this will help them understand the nature of human beings as man’s origin and language origin are closely related. Indeed, language provides a special window into the past. Study a language, and you will learn much more about the history of the people who speak that language. You will also be taking a crucial step toward understanding the contemporary culture of the speakers."
-                },
-                {
-                  "p": "For centuries, people have speculated about the origins of human language. Being located so early in human prehistory, we have no direct knowledge of the origins and early development of language since there is no direct physical evidence. We can only speculate. Though theories abound, none of them satisfactorily explains the phenomenon of human language. Therefore, the origin of language remains the greatest mystery of human existence."
-                },
-                {
-                  "h": "1. Some Theories and Hypotheses Explaining Human Language Origin"
-                },
-                {
-                  "p": "As discussed in class, there are four main theories/hypotheses which explain the way human language comes into existence."
-                },
-                {
-                  "h": "1.1. The Divine Theory"
-                },
-                {
-                  "p": "Many societies believe that language is a gift from God to humans. This belief predicates that humans were created from the start with an innate capacity to use language. Evidence from the Quran would be from Surat Al-Baqarah: ‫وعلم ادم االسماء كلها‬, which translates to “And He (Allah) taught Adam the names of all things.”"
-                },
-                {
-                  "h": "1.2. The Natural Evolution Hypothesis"
-                },
-                {
-                  "p": "Many evolutionists believe that speech evolved as a natural process over time, as at some point in their evolutionary development, humans acquired a more sophisticated brain which made language invention possible. They believe that all human languages have descended from a single, primitive language, which itself evolved from the grunts and noises"
-                },
-                {
-                  "p": "of the lower animals (the primate: the most highly developed order of mammals that includes apes and monkeys)."
-                },
-                {
-                  "h": "1.3. The Nature Hypothesis"
-                },
-                {
-                  "p": "Language began through some sort of human mimicry (imitation) of naturally occurring sounds. That is, the form of a word is an exact image of its meaning. For example, splash, buzz, moo, meow, crunch, boom, bomb, roar, etc are called onomatopoeic words. Onomatopoeia is the formation of a word from a sound associated with what is named."
-                },
-                {
-                  "p": "1.4. The Convention Hypothesis Names are conventional and have a meaning to those who have agreed about them. This means that human language is perceived as a negotiated agreement, and there is no natural relation between the objects in the real world and the names that are attributed to them. This also means that language is arbitrary as there is no direct link between the form of the word and its meaning. For example, parents agree to name their baby Ahmed or Sara or Amine or Dale or Florence..... because they agreed to name them as such."
-                },
-                {
-                  "h": "2. Definitions of Human Language"
-                },
-                {
-                  "p": "The following statements all come from classic works by well-known linguists. Taken together, they will serve to give some preliminary indication of the properties that linguists think of as being essential to language."
-                },
-                {
-                  "p": "(i) According to Sapir (1921, p. 8), “Language is a purely human and non-instinctive method of communicating ideas, emotions and desires by means of voluntarily produced symbols.” The main point to be noted in Sapir’s definition is that language is proper to humans and “non-instinctive” which means it is not innate like ‘animal communication’."
-                },
-                {
-                  "p": "(ii) In their Outline of Linguistic Analysis, Bloch and Trager (1942, p. 5) wrote: “A language is a system of arbitrary vocal symbols by means of which a social group co- operates.” This definition focuses on the arbitrary property of language and explicitly restricts language to spoken language – since in all natural languages, speech is historically and biologically prior to writing. It also focuses on the social function of language."
-                },
-                {
-                  "p": "(iii) In Syntactic Structures, Chomsky (1957:13) states: “From now on I will consider a language to be a set… of sentences, each finite in length and constructed out of a finite set of"
-                },
-                {
-                  "p": "elements.” This definition focuses on the processes whereby sentences are constructed in natural languages and the purely structural properties of language. Humans can generate an infinite (unlimited) number of sentences from a finite (limited) set of sentences and rules."
-                }
-              ]
-            }
+          "text": [
+            "## 1. Language\nLinguistics is the scientific study of language. Linguists describe how language really works. They do not judge it.\n## What is language?\nLanguage is a system of arbitrary symbols (sounds, signs or letters) that people use to communicate.\n## Famous definitions\nLinguist|Language is...\nSaussure (1916)|a system of signs that express ideas\nSapir (1921)|a human, non-instinctive way to communicate ideas, emotions and desires\nBloch & Trager (1942)|a system of arbitrary vocal symbols for cooperation\nChomsky (1957)|a set of sentences built from a finite set of elements\n## Do not confuse\n– Language: the human ability to speak and understand.\n– A language: one system, like English, Arabic, Tamazight.\n– A dialect: a regional or social variety of a language.\n– An accent: only the way of pronouncing.\n## Remember\nFerdinand de Saussure is called the father of modern linguistics.\nAbout 7,000 languages are spoken in the world today.\n## Characteristics of Language\nIn 1960, Charles Hockett listed 13 design features of language. These are the most important ones:\nFeature|Meaning\nArbitrariness|no natural link with the meaning\nDisplacement|we can talk about yesterday or far places\nProductivity|we can always create new sentences\nCultural transmission|we learn it from other people, not from genes\nDuality|meaningless sounds make words\nDiscreteness|sounds are separate units: /p/ is not /b/\nInterchangeability|a speaker can also be a listener\n## Examples\n– Arbitrariness: the same animal is dog, chien, perro, kalb.\n– Exception: onomatopoeia (buzz, splash) copies the sound.\n– Duality: /k/, /æ/ and /t/ make cat, but also act and tack.\n## Human or animal communication?\nHuman language|Animal communication\nopen: new messages every day|closed: a fixed list of messages\npast, present and future|mostly here and now\nlearned from other people|mostly instinct\n## Careful!\nThe bee dance shows some displacement: it tells where the food is.\nBut bees cannot talk about anything else.\n## Functions and Key Pairs\n## The six functions (Jakobson, 1960)\nFunction|Focus on|Example\nReferential|the context|Water boils at 100 degrees.\nEmotive|the speaker|Wow! I am so happy!\nConative|the listener|Close the door, please.\nPhatic|the contact|Hello? Can you hear me?\nMetalingual|the code|What does “noun” mean?\nPoetic|the message|rhymes, slogans, poems\n## The linguistic sign (Saussure)\nSignified: the concept “tree”\nSignifier: the sound /triː/\nSign = signifier + signified.\nThe link is arbitrary: nothing in the sound /triː/ looks like a real tree.\n## Important pairs\nPair|Difference\nLangue / parole|the shared system / the individual use\nCompetence / performance|what we know / what we really say\nSynchronic / diachronic|at one moment / through time\nDescriptive / prescriptive|how people speak / how they “should”\n## Key Idea\nLangue and parole: Saussure. Competence and performance: Chomsky (1965). Modern linguistics is descriptive."
           ],
-          "cheat": [
-            "Four hypotheses are presented: Divine Theory, Natural Evolution Hypothesis, Nature Hypothesis, and Convention Hypothesis.",
-            "The lesson gives definitions of human language by Sapir, Bloch and Trager, and Chomsky."
-          ],
-          "practice": [
-            {
-              "question": "Explain the central subject of human language (origins and definitions) using the lecture’s terminology.",
-              "term": "Human Language (Origins and Definitions)",
-              "definition": "The origin of human language, four hypotheses, and definitions proposed by linguists.",
-              "example": "Use an example explicitly included in the lecture."
-            },
-            {
-              "question": "Identify and explain two important concepts introduced in human language (origins and definitions).",
-              "term": "Two key concepts",
-              "definition": "Select two concepts from the lecture and reproduce their definitions accurately.",
-              "example": "Use the examples given in the lecture."
-            }
-          ],
-          "displayType": "Lesson"
+          "trick": [
+            "A language vs a dialect vs an accent: system, variety, pronunciation.",
+            "Saussure = signs; Chomsky = sentences."
+          ]
         },
         {
-          "id": "linguistics-02",
+          "id": "s1-li-2",
           "lectureNumber": 2,
-          "title": "Features and Properties of Human Language",
-          "tag": "LINGUISTICS",
-          "summary": "The features and properties that distinguish human language.",
+          "title": "Branches of Linguistics",
+          "tag": "LESSON",
+          "summary": "",
           "semester": "1",
+          "sections": [],
+          "cheat": [],
+          "practice": [],
+          "pages": [],
           "section": "Linguistics",
-          "verbatim": true,
-          "sections": [
-            {
-              "heading": "Lesson 2: Features and Properties of Human Language",
-              "blocks": [
-                {
-                  "p": "Lesson Two: Features and Properties of Human Language"
-                },
-                {
-                  "p": "There are many features and attributes of human language that set it apart from animal communication system. Such features are: vocalisation (sounds), systematicity, arbitrariness, productivity, displacement, duality, discreteness, and cultural transmission."
-                },
-                {
-                  "h": "1. Vocalisation (sounds)"
-                },
-                {
-                  "p": "Human natural language is primarily a system of vocal communication. Language is primarily spoken because speech is the primary medium of language. In fact, 20th century linguists emphasise the importance of speech and its priority over writing for thousands of communities rely solely on speech and that most humans learn to speak before they learn to write."
-                },
-                {
-                  "h": "2. Systematicity"
-                },
-                {
-                  "p": "Languages are systems, so they are structured. The sounds of a language are combined together in specific ways, following specific rules. They are not arranged randomly to form words. This means that the order of words in sentences is not haphazard because words have a structure and so do sentences. For example, we cannot say “ate she apple an yesterday” as this would be grammatically and structurally incorrect to say so."
-                },
-                {
-                  "h": "3. Arbitrariness"
-                },
-                {
-                  "p": "Arbitrariness in language means that there is no logical, natural, direct link or connection between a linguistic form and its meaning, between the linguistic signs and the objects or ideas they refer to. This suggests that language is a matter of convention and social agreement. However, onomatopoeic words are non-arbitrary as there is a strong connection between the word and its meaning. An example of arbitrary language would be the word ‘pen’. English people agreed to call it a pen because they thought it was suitable. However, the French thought that ‘stylo’ would be the most suitable name for a ‘pen’."
-                },
-                {
-                  "h": "4. Productivity"
-                },
-                {
-                  "p": "Productivity refers to the creative capacity of language users to produce and understand an infinite number of utterances and sentences. All language systems enable their users to construct and interpret indefinitely large numbers of utterances that they have never heard or read before. We can be productive and creative in the way they use language. For example, can we can turn active sentences into passive sentences or invent words that do not even exist (language coding). For example, we, Algerians, can use many languages in our speech (code- switching) to convey meaning."
-                },
-                {
-                  "h": "5. Displacement"
-                },
-                {
-                  "p": "Displacement is another defining property of human language. It consists in the fact that language can be used to refer to contexts different from the immediate situation of the speaker. Unlike other systems of communication, human language can be used to refer to past, present or future actions. Thanks to this property, speakers can use language to talk about imaginary things and places, create fiction and describe possible future world. This is a feature which animals do not have. Cats, for instance, cannot complain about issues that happened in the past due to their inability to use language for displacement purposes."
-                },
-                {
-                  "h": "6. Duality"
-                },
-                {
-                  "p": "Duality, also known as double articulation, refers to the property of having two abstract levels of structure:"
-                },
-                {
-                  "p": "a. The lower level: language, here, is organised as a sequence of elements (such as sounds in spoken language) which do not have any meaning in themselves, but combine to form units of meaning. For example, the sounds (phonemes) d o g are meaningless units on their own."
-                },
-                {
-                  "p": "b. The higher level: at this level, language is organised as a sequence of meaningful units (such as morphemes and words). For example, d + o+ g = dog = here there is meaning after combining the sounds (or letters) together to form words."
-                },
-                {
-                  "h": "7. Discreteness"
-                },
-                {
-                  "p": "Discreteness is a feature of the lower level of any language structure. Discreteness is especially used in phonetics and phonology for sounds which have clear-cut boundaries within the stream of speech. Therefore, any sound is treated as discrete and distinct from the other. There is a distinction in meaning between “fast” and “vast” because in English /f/ and /v/ are"
-                },
-                {
-                  "p": "different. The difference between the /f/ and /v/ sounds is not very important, but when the sounds are used in the language, the occurrence of one rather than the other is meaningful. This difference in one sound in a pair of words is called minimal pair. Minimal pairs are pairs of words that differ in only one phonological element (sound) and have distinct meaning. For example, tick &amp; sick, dog &amp; fog, watch &amp; wash, pit &amp; bit, etc."
-                },
-                {
-                  "h": "8. Cultural Transmission"
-                },
-                {
-                  "p": "This property refers to the fact that the ability to speak a particular language is transmitted from generation to generation by a process of environmental learning, and not genetically. That is, unlike physical characteristics, we do not inherit the language we speak from our parents. This cultural transmission is crucial in the process of the human language acquisition. Children growing up in isolation cannot produce language instinctively because they need to socialise in order for them to learn any language."
-                }
-              ]
-            }
+          "text": [
+            "## 2. Branches of Linguistics\nLinguistics has two big parts: micro-linguistics studies the language itself, and macro-linguistics studies language together with another field.\n## The family tree\nLinguistics\nMicro (the core)|Macro (+ other fields)\n– phonetics|– sociolinguistics (society)\n– phonology|– psycholinguistics (mind)\n– morphology|– neurolinguistics (brain)\n– syntax|– applied linguistics (teaching)\n– semantics|\n– pragmatics|\n## The core branches\nBranch|Studies|Typical question\nPhonetics|speech sounds|How do we make /p/?\nPhonology|the sound system|Can /ŋ/ start a word?\nMorphology|how we build words|Why un + happy?\nSyntax|how we build sentences|Is the word order right?\nSemantics|meaning|What does “bank” mean?\nPragmatics|meaning in context|What does Ali mean?\n## Remember\nFrom small to big: sound → morpheme → word → sentence.\nEach level uses the level before it.\n## The Branches at Work\n## One sentence, six levels: “The cats are sleeping.”\n1) Phonetics: for the /k/ of cats, the back of the tongue stops the air.\n2) Phonology: the plural s is /s/ here because /t/ is voiceless.\n3) Morphology: cat + s, sleep + ing.\n4) Syntax: subject (the cats) + verb (are sleeping).\n5) Semantics: more than one cat, and it is happening now.\n6) Pragmatics: maybe the speaker means “Be quiet”\n## Macro-linguistics\nBranch|Language +|Example\nSociolinguistics|society|dialects, accents, politeness\nPsycholinguistics|the mind|how children learn to speak\nNeurolinguistics|the brain|Broca’s area, aphasia\nHistorical linguistics|time|how English changed\nApplied linguistics|real problems|teaching, translation\nComputational ling.|computers|machine translation\nAnthropological ling.|culture|words for family members\n## Do not mix them up\n– Phonetics: the sounds themselves. Phonology: their role.\n– Semantics: what the words mean. Pragmatics: what people mean.\nExample: “It is cold in here.”\nSemantics: the temperature is low.\nPragmatics: please close the window!"
           ],
-          "cheat": [
-            "Human language is described through a set of distinguishing features and properties.",
-            "Keep each feature’s original explanation and example together when revising."
-          ],
-          "practice": [
-            {
-              "question": "Explain the central subject of features and properties of human language using the lecture’s terminology.",
-              "term": "Features and Properties of Human Language",
-              "definition": "The features and properties that distinguish human language.",
-              "example": "Use an example explicitly included in the lecture."
-            },
-            {
-              "question": "Identify and explain two important concepts introduced in features and properties of human language.",
-              "term": "Two key concepts",
-              "definition": "Select two concepts from the lecture and reproduce their definitions accurately.",
-              "example": "Use the examples given in the lecture."
-            }
-          ],
-          "displayType": "Lesson"
+          "trick": [
+            "Small to big: sound → morpheme → word → sentence.",
+            "Semantics = what words mean; Pragmatics = what people mean."
+          ]
         },
         {
-          "id": "linguistics-03",
+          "id": "s1-li-3",
           "lectureNumber": 3,
-          "title": "Basic Concepts in Linguistics",
-          "tag": "LINGUISTICS",
-          "summary": "Descriptive and prescriptive linguistics and the basic concepts introduced in the lesson.",
-          "semester": "1",
-          "section": "Linguistics",
-          "verbatim": true,
-          "sections": [
-            {
-              "heading": "Lesson 3: Basic Concepts in Linguistics",
-              "blocks": [
-                {
-                  "p": "Lesson Three: Basic Concepts in Linguistics"
-                },
-                {
-                  "h": "1. Descriptive Vs. Prescriptive Linguistics"
-                },
-                {
-                  "p": "As previously mentioned in the first lesson, the aim of linguistics, which is a descriptive science, is the construction of a scientific theory of the structure of human language. This means that some linguists’ and grammarians’ task is to tell people how they should speak and write, while others simply describe how people actually speak their language. This suggests that there are two main types of linguistics – descriptive vs. prescriptive linguistics"
-                },
-                {
-                  "h": "1.1. Descriptive Linguistics"
-                },
-                {
-                  "p": "Also known as ‘Modern Linguistics’, descriptive linguistics is a linguistic perspective from which linguists look at language. It is the work of objectively analysing and describing how language is actually used by native and non-native speakers of a particular language. For example, a sentence like “it’s a beautiful day today, innit?” or “I’m gonna buy something” would be acceptable according to descriptive linguists because this how English people actually say in their everyday life. They would not really say “I am going to buy....”. This means that descriptive linguists are not judgemental when it comes to the language structure and use. To conclude, the linguist “merely records what the speakers of a language say, just as he or she hears it as accurately and objectively as he can. It is not his/her task to lay down rules for usage…” (Dinnen, 1967, p. 17). This means that whenever we hold a scientific approach in the study of language, we have to be descriptive and objective that is to describe language as it is (not as it must be) used by its speakers. There are no theoretical considerations in descriptive linguistics."
-                },
-                {
-                  "h": "1.2. Prescriptive Linguistics"
-                },
-                {
-                  "p": "Also known as traditional grammar, prescriptive linguistics is unscientific and subjective because prescriptive linguists are often judgemental as to how language should be used"
-                },
-                {
-                  "p": "according to some rules. Traditional grammarians used to teach people the ‘good’ or ‘refined’ language norms. For example, traditional grammarians argue that it is not ‘correct’ to write or say it is me who…; instead they insist that we say it is I who…. However, modern linguists (descriptivists) would say that it is acceptable to use “me” (which is informal). This means that while descriptivists focus on spoken English, prescriptivists emphasis the written form of language."
-                },
-                {
-                  "p": "Descriptivists say: Prescriptivists say: I wanna go I want to go"
-                },
-                {
-                  "p": "It’s cold, innit? It’s cold, isn’t it?"
-                },
-                {
-                  "p": "It isn’t It is not"
-                },
-                {
-                  "p": "I gladly accepted the invitation I accepted the invitation gladly"
-                },
-                {
-                  "p": "Who are you writing to? To whom are you writing?"
-                },
-                {
-                  "h": "2. Diachronic Vs. Synchronic Linguistics"
-                },
-                {
-                  "p": "According to Saussure, linguists often adopt two main approaches when studying a particular language – diachronic and synchronic approaches."
-                },
-                {
-                  "h": "2.1. Diachronic Linguistics"
-                },
-                {
-                  "p": "The adjective diachronic literally means ‘across-time’. It refers to the historical study of language. Also known as historical linguistics, diachronic linguistics refers to the study of how a language evolves over a period of time. For example, linguists who are interested in studying the evolution of the verb ‘love’ from Old English to Modern English would use the diachronic approaches to conducting this study. Dichronic linguists focus more on the written form of language."
-                },
-                {
-                  "h": "2.2. Synchronic Linguistics"
-                },
-                {
-                  "p": "Synchronic linguistics, which literally means ‘together with time’, is the study of a particular language at one particular period (usually the present). It is also known as descriptive linguistics or general linguistics, analysing how the parts of a language or grammar work together. In other words, synchronic linguistics or modern linguistics is essentially devoted to describing how languages are or were at a given period or point in time – without looking at previous or subsequent states. So, the modern linguist may study the English used in a region of Australia at the middle of last century; he/she may even limit his/her study to a particular category of people (e.g. farmers), or to just one linguistic level (e.g. phonology). The modern linguist focuses on the spoken form of language."
-                },
-                {
-                  "h": "3. Langue Vs. Parole"
-                },
-                {
-                  "p": "According to Saussure, langue is a set of generalised grammar and lexical symbolic rule system internalised by the individuals, while parole is a specific speech act that an individual expresses orally according to this potential rule system."
-                },
-                {
-                  "p": "Langue Parole *A language system shared by a community of *The individual realization of that system. speakers."
-                },
-                {
-                  "p": "* A social phenomenon. *An individual phenomenon"
-                },
-                {
-                  "p": "*A static situation * A dynamic situation"
-                },
-                {
-                  "p": "* A rule *A behaviour"
-                }
-              ]
-            }
-          ],
-          "cheat": [
-            "The lesson contrasts descriptive linguistics with prescriptive linguistics.",
-            "Descriptive linguistics examines how language is actually used; prescriptive approaches state how it should be used."
-          ],
-          "practice": [
-            {
-              "question": "Explain the central subject of basic concepts in linguistics using the lecture’s terminology.",
-              "term": "Basic Concepts in Linguistics",
-              "definition": "Descriptive and prescriptive linguistics and the basic concepts introduced in the lesson.",
-              "example": "Use an example explicitly included in the lecture."
-            },
-            {
-              "question": "Identify and explain two important concepts introduced in basic concepts in linguistics.",
-              "term": "Two key concepts",
-              "definition": "Select two concepts from the lecture and reproduce their definitions accurately.",
-              "example": "Use the examples given in the lecture."
-            }
-          ],
-          "aids": [
-            {
-              "comparison": {
-                "title": "Descriptive vs. prescriptive linguistics",
-                "headers": [
-                  "Descriptive",
-                  "Prescriptive"
-                ],
-                "rows": [
-                  [
-                    "Describes how language is actually used",
-                    "States how language should be used"
-                  ],
-                  [
-                    "Avoids judging speakers’ language use",
-                    "Evaluates language against rules or norms"
-                  ]
-                ]
-              }
-            }
-          ],
-          "displayType": "Lesson"
-        },
-        {
-          "id": "linguistics-04",
-          "lectureNumber": 4,
-          "title": "Linguistics as a Science",
-          "tag": "LINGUISTICS",
-          "summary": "The scientific qualities required in linguistic study.",
-          "semester": "1",
-          "section": "Linguistics",
-          "verbatim": true,
-          "sections": [
-            {
-              "heading": "Lesson 4: Linguistics as a Science",
-              "blocks": [
-                {
-                  "p": "Lesson Four: Linguistics as a Science"
-                },
-                {
-                  "p": "Linguistics is defined as being the scientific study of language. Scientificity implies respecting certain qualities, and a scientific study must be: clear, organised, impersonal, exact, complete, logical and useful. In more details, studies in linguistics must be:"
-                },
-                {
-                  "p": "1. Clear: clarity in linguistic investigations is often a matter of explicitness in terminology. The use of language for describing linguistic issues requires that the words that are resorted to like ‘sentence’, ‘word’, ‘transformation’, ‘phoneme’, etc. be clear and explicit. For example, if a linguist conduct a study on the linguistic problems that Algerian learners encounter while speaking English, he/she should be clear as to whether the problem is a mistake or an actual error."
-                },
-                {
-                  "p": "2. Organised: Linguistics also requires being orderly. Given the high complexity of language, linguists have to set assumptions explain how their work is structured. For instance, they can deal with the sounds of a language, then its vocabulary, then its grammar, ect – or they can limit themselves to one of these levels, or even just to one aspect of it, provided that their approach respects the systematicity principle. If it is not organised or systematic, any such a study will lack coherence."
-                },
-                {
-                  "p": "3. Impersonal: linguists must abandon their personal, subjective feelings and judgements. An objective linguistic study is one that relies on observations and draws verifiable conclusions. This objectivity principle is essential to any scientific research. Expressions of liking and disliking are based on feelings, not reason, and must, therefore, be neglected."
-                },
-                {
-                  "p": "4. Exact: any scientific study requires being as simple and as direct as possible. Scientific writings must be economical and rigorous. Exactitude in Linguistics is important; however, this criterion of language economy must not run against clarity or completeness, e.g: by being too short. Avoiding verbosity is an important in this case."
-                },
-                {
-                  "p": "5. Complete: when defending a scientific argument or hypothesis, linguists have to treat all the possibilities. Their theory or argument must account for the aspects of the analysed phenomenon. Thus, they have always striven to be exhaustive in their hypotheses and descriptions."
-                },
-                {
-                  "p": "6. Logical: Any scientific research should be rationally conducted; it must not contain (clear or hidden) self-contradictions; it must obey the set rules or norms at all its levels. If it does not, it is not consistent, and consistency is a basic condition for scientificity."
-                },
-                {
-                  "p": "7. Useful: Linguistic studies must have a purpose. They must be pertinent. Trying to prove the evident or the impossible is not a scientific attitude, but one that lacks pertinence. For example, if a linguist investigates the different difficulties Chinese students have in writing, he/she must also recommend some strategies to improve their writing skills; otherwise the study would be of no use."
-                }
-              ]
-            }
-          ],
-          "cheat": [
-            "The lesson identifies the qualities of scientific linguistic study.",
-            "Review each quality with its explanation and example as presented in the lecture."
-          ],
-          "practice": [
-            {
-              "question": "Explain the central subject of linguistics as a science using the lecture’s terminology.",
-              "term": "Linguistics as a Science",
-              "definition": "The scientific qualities required in linguistic study.",
-              "example": "Use an example explicitly included in the lecture."
-            },
-            {
-              "question": "Identify and explain two important concepts introduced in linguistics as a science.",
-              "term": "Two key concepts",
-              "definition": "Select two concepts from the lecture and reproduce their definitions accurately.",
-              "example": "Use the examples given in the lecture."
-            }
-          ],
-          "displayType": "Lesson"
-        },
-        {
-          "id": "linguistics-05",
-          "lectureNumber": 5,
           "title": "Morphology",
-          "tag": "LINGUISTICS",
-          "summary": "The structure and formation of words and morphemes.",
+          "tag": "LESSON",
+          "summary": "",
           "semester": "1",
+          "sections": [],
+          "cheat": [],
+          "practice": [],
+          "pages": [],
           "section": "Linguistics",
-          "verbatim": true,
-          "sections": [
-            {
-              "heading": "Lesson 5: Morphology",
-              "blocks": [
-                {
-                  "p": "Lesson Five: Morphology"
-                },
-                {
-                  "h": "1. Defining Morphology"
-                },
-                {
-                  "p": "In linguistics, morphology is the study of the structure and formation of words. It examines how smaller units of meaning, called morphemes, combine to form words. A morpheme is the smallest grammatical unit in a language that carries meaning, and it can either be free or bound. For example, the word ‘meeting’ has two morphemes – ‘meet’ is a morpheme and ‘ing’ is another morpheme."
-                },
-                {
-                  "h": "2. Types of Morphemes"
-                },
-                {
-                  "p": "There are two main types of morphemes in the field of morphology. These are ‘free’ and ‘bound’ morphemes."
-                },
-                {
-                  "p": "a. Free Morphemes: These are independent morphemes which can stand alone as words. For example, the words ‘happy’, ‘ask’, ‘book’, ‘run’, etc. are free morphemes because they do not need other morphemes so meaning could be made. All roots are free morphemes."
-                },
-                {
-                  "p": "b. Bound Morphemes: These are dependent morphemes which cannot stand alone and must attach to other morphemes, such as prefixes (e.g., \"un-\" in \"unhappy\"), suffixes (e.g., \"-ed\" in \"walked\"). Prefixes and suffixes are called affixes. For example, the adverb ‘strongly’ has two morphemes – ‘strong’ is the free morpheme (because it is the root) and ‘ly’ is the bound morpheme."
-                },
-                {
-                  "p": "As discussed in class, bound morphemes can be inflectional or derivational. Inflectional morphemes are morphemes which are added to some words to show grammatical inflections. In other words, inflectional morphemes focus on how words change to express grammatical features like tense, number, gender, or case without changing the word's meaning or category. For example, ‘speaks’ is a word with two morphemes ‘speak’ is a free morpheme and ‘s’ is a bound morpheme, which is inflectional because the ‘s’ marks the third person singular. There is no change here; the verb is still a verb, not adjective or another grammatical category."
-                },
-                {
-                  "p": "Derivational morphemes, on the other hand, are types of bound morphemes which are added to the root of the word to change the grammatical category or part of speech of a word. For example, ‘happiness’ has two morphemes – ‘happy’ is a free morpheme and ‘ness’ is a bound morpheme which is derivational because ‘ness’ turns the adjective ‘happy’ into a noun ‘happiness’. This means that derivational morphemes are always added to words to change their meaning or grammatical class/category."
-                },
-                {
-                  "p": "Note: some words can have zero morphemes. For instance, in the sentence ‘I have read much information. The word ‘information’ here cannot take ‘s’ as it is an uncountable noun. However, the hidden ‘s’ is a zero morpheme."
-                },
-                {
-                  "h": "3. Some Key Terms and Concepts in Morphology"
-                },
-                {
-                  "p": "Morpheme: Morphemes are the smallest individually meaningful elements in the utterance of language."
-                },
-                {
-                  "p": "Root: It is the essential building block of a word, providing its base meaning like ‘connection’ here connect is the root and tion is the suffix (bound and derivational morpheme)."
-                },
-                {
-                  "p": "Prefixes: Bound morphemes added at the beginning of a word like ‘un’, ‘dis’, ‘im’, ‘ir’, etc."
-                },
-                {
-                  "p": "Suffixes: Bound morphemes added at the end of a word like ‘s’, ‘ing’, ‘ly’, ‘ness’, etc."
-                },
-                {
-                  "p": "Allomorph: A variant form of a morpheme that appears in different contexts but retains the same function or meaning. The alternative phonological representation of a morpheme is called allomorph. For example, the bound morpheme ‘ed’ has three different allomorphs, which are /t/, /d/, and /id/. The same applies to the morpheme ‘s’, which has three different allomorphs, which are /s/, /z/, and /iz/."
-                }
-              ]
-            }
+          "text": [
+            "## 3. Morphology\nMorphology is the study of the structure of words. The name comes from the Greek word morphe (form).\n## The morpheme\nA morpheme is the smallest unit of language that has a meaning or a grammatical function.\nWord|Morphemes|Number\nbook|book|1\nbooks|book + s|2\nteacher|teach + er|2\nunfriendly|un + friend + ly|3\ninternationalize|inter + nation + al + ize|4\n## Types of morphemes\nMorpheme\nFree (can stand alone)|Bound (must be attached)\nLexical: house, run, big|Derivational: un-, re-, -ness, -er\nFunctional: the, and, of, she|Inflectional: -s, -ed, -ing, -est\n## Remember\nA morpheme is not a syllable!\nelephant: 3 syllables but only 1 morpheme.\ncats: 1 syllable but 2 morphemes.\n## Affixes and Derivation\nAn affix is a bound morpheme that we add to a word.\n– Prefix: before the root: unfair, rewrite, dislike.\n– Suffix: after the root: kindness, hopeful, worked.\n– Infix: inside the root. Normal English has no infixes.\n## Root, base and stem\n1) Root: the centre, we cannot divide it: act.\n2) Base: any form that takes an affix: re + act, react + ion.\n3) Stem: the form before an inflection: reaction + s.\n## Derivation = a new word\nAffix|Change|Example\nun-, in-, dis-|opposite meaning|unhappy, incorrect\nre-|again|rewrite\n-er|verb → noun|teach → teacher\n-ness|adjective → noun|kind → kindness\n-ful|noun → adjective|hope → hopeful\n-ment|verb → noun|agree → agreement\n-able|verb → adjective|read → readable\n-ly|adjective → adverb|quick → quickly\n-ize|adjective → verb|modern → modernize\n## Key Idea\nEnglish prefixes usually change the meaning.\nSuffixes often change the word class (noun, verb...).\n## Inflection and Allomorphs\n## The 8 inflections of English\nAdded to|Morpheme|Example\nNoun|-s (plural)|two books\nNoun|-’s (possessive)|Sara’s book\nVerb|-s (3rd person singular)|she works\nVerb|-ing (progressive)|she is working\nVerb|-ed (past tense)|she worked\nVerb|-en / -ed (past participle)|she has eaten\nAdjective|-er (comparative)|taller\nAdjective|-est (superlative)|tallest\n## Compare\nInflection|Derivation\nsame word, other form|a new word\nnever changes the word class|can change the word class\nonly suffixes in English|prefixes and suffixes\n## Allomorphs\nAn allomorph is a variant of the same morpheme. The last sound of the word decides.\nMorpheme|Voiceless|Voiced|Special\nplural -s|/s/ cats|/z/ dogs|/ɪz/ buses\npast -ed|/t/ walked|/d/ played|/ɪd/ wanted\nSpecial: /ɪz/ after hissing sounds (s, z, sh, ch), /ɪd/ after /t/, /d/.\n## Careful!\n-er has two jobs: taller = inflection, teacher = derivation.\n## How Words Are Built\n## Word tree: unhappiness\nNoun = Adjective + -ness (suffix)\nAdjective = un- (prefix) + happy (root, adj.)\n(un- goes with adjectives)\nStep 1: un + happy\nStep 2: unhappy + ness\n## Word formation\nProcess|What we do|Example\nCompounding|word + word|blackboard, toothbrush\nBlending|mix parts of two words|smoke + fog → smog\nClipping|cut the word|examination → exam\nAcronym|read initials as a word|NASA\nInitialism|read letter by letter|BBC, USA\nBack-formation|remove a “false” affix|editor → edit\nConversion|new class, no affix|water (n) → to water (v)\nBorrowing|take a foreign word|algebra, café\nCoinage|invent a word|nylon\n## How to analyse a word\n1) Find the root. 2) Find the affixes. 3) Name each type.\n## Example: disagreements\ndis (derivational) + agree (root, free)\n+ ment (derivational) + s (inflectional) = 4 morphemes"
           ],
-          "cheat": [
-            "Morphology studies the structure and formation of words.",
-            "Review the distinctions among morphemes and the processes described in the lecture."
-          ],
-          "practice": [
-            {
-              "question": "Explain the central subject of morphology using the lecture’s terminology.",
-              "term": "Morphology",
-              "definition": "The structure and formation of words and morphemes.",
-              "example": "Use an example explicitly included in the lecture."
-            },
-            {
-              "question": "Identify and explain two important concepts introduced in morphology.",
-              "term": "Two key concepts",
-              "definition": "Select two concepts from the lecture and reproduce their definitions accurately.",
-              "example": "Use the examples given in the lecture."
-            }
-          ],
-          "aids": [
-            {
-              "comparison": {
-                "title": "Free vs. bound morphemes",
-                "headers": [
-                  "Free morpheme",
-                  "Bound morpheme"
-                ],
-                "rows": [
-                  [
-                    "Can stand alone as a word",
-                    "Cannot stand alone; attaches to another morpheme"
-                  ],
-                  [
-                    "Example: happy",
-                    "Example: un- or -ed"
-                  ]
-                ]
-              }
-            },
-            {
-              "comparison": {
-                "title": "Inflectional vs. derivational morphemes",
-                "headers": [
-                  "Inflectional",
-                  "Derivational"
-                ],
-                "rows": [
-                  [
-                    "Expresses grammatical features without changing word category",
-                    "Can create a new word or change grammatical category"
-                  ],
-                  [
-                    "Example: speak → speaks",
-                    "Example: happy → happiness"
-                  ]
-                ]
-              }
-            }
-          ],
-          "displayType": "Lesson"
+          "trick": [
+            "Free stands alone; bound must be attached.",
+            "Derivation makes a new word; inflection makes a new form.",
+            "Count morphemes, not syllables."
+          ]
         },
         {
-          "id": "linguistics-06",
-          "lectureNumber": 6,
-          "title": "Syntax",
-          "tag": "LINGUISTICS",
-          "summary": "The arrangement of words into phrases, clauses, and sentences.",
-          "semester": "1",
-          "section": "Linguistics",
-          "verbatim": true,
-          "sections": [
-            {
-              "heading": "Lesson 6: Syntax",
-              "blocks": [
-                {
-                  "p": "Lesson Six: Syntax"
-                },
-                {
-                  "h": "1. Defining Syntax"
-                },
-                {
-                  "p": "In linguistics, syntax is a level of grammar that specifically refers to the arrangement of words and morphemes in the construction of structures such as phrases, clauses, and sentences. This means that while morphology studies how morphemes combine to form words, syntax studies how words combine to form phrases (in the morning), clauses (if I were you,...), and sentences (he speaks English well). Phrases, clauses and sentences are called language structures. For example, the sentence ‘English speak I’ is syntactically incorrect because the words are not arranged properly."
-                },
-                {
-                  "h": "2. Immediate Constituent Analysis (ICA)"
-                },
-                {
-                  "p": "Immediate Constituent Analysis is a method that linguists use when analysing language structures syntactically. In ICA, a sentence is divided up into two main constituents, which are noun phrase (NP) and verb phrase (VP)."
-                },
-                {
-                  "p": "S"
-                },
-                {
-                  "p": "NP VP"
-                },
-                {
-                  "p": "For example, ‘Ali speaks English’ is a sentence which is composed of NP (Ali) and VP (speaks English). The tree diagram of this sentence is:"
-                },
-                {
-                  "p": "S"
-                },
-                {
-                  "p": "NP VP"
-                },
-                {
-                  "p": "N V N"
-                },
-                {
-                  "p": "Ali Speaks English"
-                },
-                {
-                  "p": "NP can be: determiner + noun OR noun OR determiner + adjective + noun OR pronoun"
-                },
-                {
-                  "p": "PP (prepositional phrase) is preposition + noun phrase. For example, in the morning (preposition + noun phrase)"
-                },
-                {
-                  "p": "AP (adverbial phrase) is ‘very, rather, extremely, fairly...’+ adverb. For example, she speaks very slowly."
-                },
-                {
-                  "p": "S"
-                },
-                {
-                  "p": "NP VP"
-                },
-                {
-                  "p": "Pronoun V AP"
-                },
-                {
-                  "p": "Adv Adv"
-                },
-                {
-                  "p": "She speaks very quickly"
-                },
-                {
-                  "p": "Now, consider the following structure: ‘On a hot day’. Is this a sentence? – of course not; it doesn’t have NP and VP to be called a sentence. This is a phrase, and more precisely a prepositional phrase (PP). If, in the exam, I ask you to analyse this structure, what would you do? Check the tree diagram below for more details:"
-                },
-                {
-                  "p": "PP"
-                },
-                {
-                  "p": "P NP"
-                },
-                {
-                  "p": "det adj noun"
-                },
-                {
-                  "p": "On a hot day"
-                },
-                {
-                  "h": "3. Surface and Deep Structures"
-                },
-                {
-                  "p": "Chomsky’s Generative Grammar (1957) and Transformational Grammar (1965) are instances of formal grammar. Generative Grammar (henceforth, G.G.) denotes a set of finite rules that are thought to generate an infinite number of syntactic structures in a given language. For example, students can generate many grammatical structures from the marker sentence ‘the man opened the door’ (NP + VP), such as Amine understood the lesson; Salah has two cars; Lilia likes French; Mahmoud enjoys my classes, and the like. However, Transformational Grammar (henceforth, T.G.), which is part of G.G., refers to the ‘transformations’ that occur in a particular structure. That is to say, a transformation in grammar is a type of syntactic rule or convention that can move an element from one position to another in a sentence. This T.G. has two main structures: surface structure and deep structure. An example of surface structure would be the one I gave you in class – a: where do you live, Lilia? b: Algiers. In this case, why did Lilia not say “I live in Algiers”? and only chose to say “Algiers”. The answer is: Algiers is the surface structure (what we generally say and hear) and its deep structure is: “I live in Algiers”."
-                },
-                {
-                  "p": "************************************************************************"
-                },
-                {
-                  "p": "Activity One (Syntax): draw a tree diagram for the following structures:"
-                },
-                {
-                  "h": "1. I cannot help you today"
-                },
-                {
-                  "h": "2. The British government has helped many refugees in the past few years."
-                },
-                {
-                  "h": "3. Saussure’s the founder of General Linguistics."
-                },
-                {
-                  "h": "4. Omar fled from the black prison."
-                },
-                {
-                  "h": "5. She is helping her lovely mother."
-                },
-                {
-                  "h": "6. She is at school now."
-                },
-                {
-                  "p": "Activity Two (Morphology): Divide the following words up into free and bound morphemes"
-                },
-                {
-                  "p": "Selfishness, Americans, Societies, Alphabetical, Sooner, University, Algerian, she finishes, noisy, handy, foundations, Ahmed’s."
-                }
-              ]
-            }
-          ],
-          "cheat": [
-            "Syntax concerns the arrangement of words into larger language structures.",
-            "The lecture introduces Immediate Constituent Analysis (ICA) and the structures it analyses."
-          ],
-          "practice": [
-            {
-              "question": "Explain the central subject of syntax using the lecture’s terminology.",
-              "term": "Syntax",
-              "definition": "The arrangement of words into phrases, clauses, and sentences.",
-              "example": "Use an example explicitly included in the lecture."
-            },
-            {
-              "question": "Identify and explain two important concepts introduced in syntax.",
-              "term": "Two key concepts",
-              "definition": "Select two concepts from the lecture and reproduce their definitions accurately.",
-              "example": "Use the examples given in the lecture."
-            }
-          ],
-          "displayType": "Lesson"
-        },
-        {
-          "id": "linguistics-07",
-          "lectureNumber": 7,
-          "title": "Semantics",
-          "tag": "LINGUISTICS",
-          "summary": "Linguistic meaning, literal meaning, and Saussure’s theory of sign.",
-          "semester": "1",
-          "section": "Linguistics",
-          "verbatim": true,
-          "sections": [
-            {
-              "heading": "Lesson 7: Semantics",
-              "blocks": [
-                {
-                  "p": "Lesson Seven: Semantics"
-                },
-                {
-                  "h": "1. Defining Semantics"
-                },
-                {
-                  "p": "Semantics is a sub-field of linguistics which studies meaning of words, phrases, clauses, or whole sentences regardless of context. That is to say, semantics focuses on the literal meaning of different utterances. Semantics is the scientific study of linguistic meaning. It examines what meaning is, how words get their meaning, and how the meaning of a complex expression depends on its parts."
-                },
-                {
-                  "p": "Consider the following sentence written by Chomsky: “Colourless green ideas sleep furiously”. You may notice that while this sentence is syntactically (grammatically) correct (NP + VP), it is semantically (meaning) invalid as the sentence does not make any sense. This means that while syntax focuses on the grammatical correctness of any utterance, semantics emphasises the literal meaning of those utterances."
-                },
-                {
-                  "h": "2. Saussure’s Theory of Sign: Signifier (‫ (الدال‬Vs. Signified )‫(المدلول‬"
-                },
-                {
-                  "p": "Ferdinand de Saussure was a Swiss professor of linguistics who changed the way language is understood. He was a peer of Freud, Durkheim, Darwin and Marx. He argued that meaning is created inside language in relations of the difference between its parts. Both signifier and signified are part of signs. The signifier is the object, the word, the image or action. The signified is the concept behind the object that is being represented (meaning). For example, the word or image of a tree is the signifier. The signified in this case is the description of a tree, which is a woody perennial plant, typically having a single stem or trunk growing to a considerable height and bearing lateral branches at some distance from the ground. Another example would be the sign £ (the signifier in this case is the £ itself, and the signified is The British pound sterling (UK currency)."
-                },
-                {
-                  "h": "3. Types of Meaning in Semantics"
-                },
-                {
-                  "p": "In his book “Semantics”, Geoffrey Leech breaks down meaning in widest sense into seven different types of meaning. These are conceptual meaning, connotative meaning, social meaning, affective meaning, reflected meaning, collocative meaning, thematic meaning, and conceptual"
-                },
-                {
-                  "p": "meaning; however, in this lesson, we only focus on the difference between conceptual meaning and associative meaning."
-                },
-                {
-                  "h": "3.1. Conceptual Meaning"
-                },
-                {
-                  "p": "In semantics, conceptual meaning is the literal or core sense of a word. This type of meaning is also known as logical, cognitive, or denotative content. It refers to the dictionary meaning, which indicates the concepts. Conceptual meaning aims to provide an appropriate semantic representation of a sentence. It is the base for all the other types of meaning. For instance, the word ‘dog’ can be conceptually be defined as a domesticated carnivorous mammal."
-                },
-                {
-                  "h": "3.2. Connotative Meaning"
-                },
-                {
-                  "p": "This type of meaning focuses on what goes beyond the literal meaning of a word. It is about the different meanings that a word can have (figurative). For instance, the word ‘dog’ also has a different meaning as it can also mean ‘loyal’, ‘aggressive’, etc. This means that the word dog can have positive or negative connotation depending on how and when people use it. The same applies to the word ‘snake’. It can have a connotative meaning, which is ‘evil’ or ‘dangerous’."
-                },
-                {
-                  "h": "4. Lexical/semantic relationships"
-                },
-                {
-                  "p": "Words can have “relationships” with each other. In everyday talk, we often explain the meanings of words in terms of their relationships. There are many kinds of semantic/lexical relations which can be distinguished by its use in any text or context. The kinds of lexical relations are Synonymy, Antonymy, Homonymy, and Polysemy."
-                },
-                {
-                  "h": "4.1. Synonymy"
-                },
-                {
-                  "p": "Synonymy means the “sameness of meanings”. The sets of words that have same meanings are called the synonymy of one another. For example, happy = content, fatigued = tired, couch = sofa, etc."
-                },
-                {
-                  "h": "4.2. Antonymy"
-                },
-                {
-                  "p": "Antonyms are words which are “opposite” in meanings. For example, dark # light, weak # strong, dead # alive, etc."
-                },
-                {
-                  "h": "4.3. Homonyms"
-                },
-                {
-                  "p": "Homonyms are words that have the same spelling and pronunciation but different meanings. For example, bat (a flying mammal) vs. bat (a piece of sports equipment). Bank (financial institution) vs. Bank (the edge of a river)."
-                },
-                {
-                  "h": "4.4. Homophones"
-                },
-                {
-                  "p": "Homophones are words that have the same pronunciation but different meanings and spellings. For instance, sea vs see, meet vs meat, etc."
-                },
-                {
-                  "h": "4.5. Homographs"
-                },
-                {
-                  "p": "Homographs are words that have the same spelling but different meanings and pronunciations. For example, tear (a drop of liquid from the eye) vs. tear (to rip something); lead vs lead, etc."
-                }
-              ]
-            }
-          ],
-          "cheat": [
-            "Semantics studies linguistic meaning, including literal meaning without context.",
-            "Review Saussure’s signifier/signified distinction and the other concepts in the lecture."
-          ],
-          "practice": [
-            {
-              "question": "Explain the central subject of semantics using the lecture’s terminology.",
-              "term": "Semantics",
-              "definition": "Linguistic meaning, literal meaning, and Saussure’s theory of sign.",
-              "example": "Use an example explicitly included in the lecture."
-            },
-            {
-              "question": "Identify and explain two important concepts introduced in semantics.",
-              "term": "Two key concepts",
-              "definition": "Select two concepts from the lecture and reproduce their definitions accurately.",
-              "example": "Use the examples given in the lecture."
-            }
-          ],
-          "aids": [
-            {
-              "comparison": {
-                "title": "Semantics vs. pragmatics",
-                "headers": [
-                  "Semantics",
-                  "Pragmatics"
-                ],
-                "rows": [
-                  [
-                    "Focuses on literal meaning regardless of context",
-                    "Studies meaning in use and context"
-                  ],
-                  [
-                    "Example: the literal meaning of “I feel blue”",
-                    "Example: “I feel blue” meaning “I am sad” in context"
-                  ]
-                ]
-              }
-            }
-          ],
-          "displayType": "Lesson"
-        },
-        {
-          "id": "linguistics-08",
-          "lectureNumber": 8,
-          "title": "Pragmatics",
-          "tag": "LINGUISTICS",
-          "summary": "Language in use and the role of context in interpretation.",
-          "semester": "1",
-          "section": "Linguistics",
-          "verbatim": true,
-          "sections": [
-            {
-              "heading": "Lesson 8: Pragmatics",
-              "blocks": [
-                {
-                  "p": "Lesson Eight: Pragmatics"
-                },
-                {
-                  "h": "1. Defining Pragmatics"
-                },
-                {
-                  "p": "Pragmatics is a branch of linguistics which deals with language in use and the contexts in which it is used. Both semantics and pragmatics study meaning of words, phrases, clauses, sentences, and even discourses. However, the difference between these two branches lies in the fact that while semantics only focuses on studying the literal meaning of language structures, pragmatics mainly studies the hidden, implied, and figurative meaning or meanings of language structures."
-                },
-                {
-                  "p": "Now, consider the following examples and note how meaning changes according to the perspective from which we look at them – semantic vs. pragmatic point of view:"
-                },
-                {
-                  "p": "a. I feel blue."
-                },
-                {
-                  "p": "b. Can you pass the salt?"
-                },
-                {
-                  "p": "c. I’m not sure if I can make it tomorrow to be honest."
-                },
-                {
-                  "p": "If we look at the first example from a semantic perspective, it literally means that I feel like I a blue colour, nothing more. It only shows that I have some good lexical competence (I understand what things literally mean, nothing more!). However, if we interpret the same sentence from a pragmatic perspective, here meaning changes as we have context – it means I am feeling sad. The function of this sentence is expressing a feeling of sadness. This means that pragmatics deals with implicatures. Implicatures refer to the action of implying a meaning beyond the literal sense of what is explicitly stated, for example saying the frame is nice and implying I don't like the picture in it."
-                },
-                {
-                  "p": "The same applies to the second example. From a semantic point of view, the example is about the person’s ability to pass the salt. Yet, pragmatically speaking, it is a request."
-                },
-                {
-                  "p": "Semantically, the third example only means that the person speaking is uncertain if she/she can come tomorrow. However, pragmatically, this is an indirect way of saying NO. The function of this sentence is apology. This means that each form has a function in pragmatics. This is what pragmatics"
-                },
-                {
-                  "p": "is all about. It studies the way people interpret things beyond what they literally mean. That is to say, pragmatics = meaning in context."
-                },
-                {
-                  "h": "2. Types of Context"
-                },
-                {
-                  "p": "There are three types of context in the field of pragmatics and sociolinguistics (see lesson 9 for more details). These are as follows: social context (people taking place in the conversation: who are we talking to, their gender, social class, etc.); physical context (when and where the conversation is taking place – for example, if I say SEE YOU NEXT WEEK HERE! what is next? what is here? this is called DEIXIS); and cultural context (the customs; religion, and social behaviours of different groups of people)."
-                },
-                {
-                  "h": "3. Speech Acts"
-                },
-                {
-                  "p": "Each and every speech (discourse) in any language has a particular function. This function in pragmatics is referred to as ‘speech act’. That is, a speech act is an utterance that serves a function in communication. We perform speech acts when we offer an apology, greeting, request, complaint, invitation, compliment, or refusal. For example:"
-                },
-                {
-                  "p": "Daughter: Mom, check this dress! Look how pretty it is. It’s not expensive at all!"
-                },
-                {
-                  "p": "Mother: It is, indeed! but you bought something similar last year, didn’t you? Plus, you know I’m buying you a pink blouse next week."
-                },
-                {
-                  "p": "Semantically, what the daughter says only means that the dress is nice and not expensive. In pragmatics, this is called locutionary act. A locutionary act is the actual performance of an utterance (just say it!). The daughter actually wants her mother to buy her the dress (this is what she really means). This is called illocutionary act. It is about what the speakers actually means. The message that she or he tries to pass or convey. Therefore, illocutionary act = implicature. However, the mother’s response implies that she does not want to buy the dress. This is called perlocutionary act. Perlocutionary act is the listeners’ reaction because there is action and there is reaction."
-                },
-                {
-                  "p": "To conclude, pragmatics studies how people understand and produce a speech act in a concrete speech situation. Deixis belongs to the area of pragmatics because it directly involves the relationship between the structure of language and the context in which it is used. We cannot understand the full meaning of a deictic reference without context. Deixis is used by the speaker to refer to the place, situation or time in which they find themselves when talking (next, this, that, here, there, tomorrow, yesterday, etc.)."
-                }
-              ]
-            }
-          ],
-          "cheat": [
-            "Pragmatics studies language in use and the contexts in which it is used.",
-            "Compare semantic and pragmatic interpretations of the examples in the lecture."
-          ],
-          "practice": [
-            {
-              "question": "Explain the central subject of pragmatics using the lecture’s terminology.",
-              "term": "Pragmatics",
-              "definition": "Language in use and the role of context in interpretation.",
-              "example": "Use an example explicitly included in the lecture."
-            },
-            {
-              "question": "Identify and explain two important concepts introduced in pragmatics.",
-              "term": "Two key concepts",
-              "definition": "Select two concepts from the lecture and reproduce their definitions accurately.",
-              "example": "Use the examples given in the lecture."
-            }
-          ],
-          "displayType": "Lesson"
-        },
-        {
-          "id": "linguistics-09",
-          "lectureNumber": 9,
-          "title": "Sociolinguistics",
-          "tag": "LINGUISTICS",
-          "summary": "The relationship between language and society and language variation.",
-          "semester": "1",
-          "section": "Linguistics",
-          "verbatim": true,
-          "sections": [
-            {
-              "heading": "Lesson 9: Sociolinguistics",
-              "blocks": [
-                {
-                  "p": "Lesson Nine: Sociolinguistics"
-                },
-                {
-                  "h": "1. Defining Sociolinguistics"
-                },
-                {
-                  "p": "As another branch of linguistics, sociolinguistics is the scientific study of the relationship between language and society. Sociolinguistics is concerned with how language use and variation interacts with, or is affected by, social factors such as gender, ethnicity, age or social class. Sociolinguistics examines the interplay of society and language. Clearly, language is affected by the cultural setting in which it is used. For example, in areas of the United States where immigrants from one particular country settled, new words were introduced there. These words soon became a part of the English vocabulary."
-                },
-                {
-                  "h": "2. Key Concepts and Notions in Sociolinguistics"
-                },
-                {
-                  "p": "Sociolinguistics is interested in the way language changes according to different types of context. It is also concerned with dialects, accents, code-switching, register &amp; style, etc."
-                },
-                {
-                  "h": "2.1. Language variation"
-                },
-                {
-                  "p": "Language and its variations are influenced by several social factors, including socioeconomic status, education, ethnicity, geographic location, and age. These social factors shape and influence the way people speak a language (vocabulary, grammar, and pronunciation), resulting in language variation and varieties. For example, while British people would say ‘pavement’, the Americans would call it ‘sidewalk’."
-                },
-                {
-                  "h": "2.2. Dialect"
-                },
-                {
-                  "p": "One aspect of language variation is dialect. Dialect refers to the variations that occur at the level of vocabulary and grammar."
-                },
-                {
-                  "h": "2.3. Accent"
-                },
-                {
-                  "p": "Accent describes just a distinct way of pronouncing a language. It does not include differences in vocabulary and grammar. For example, the way ‘water’ is pronounced in British vs. American English."
-                },
-                {
-                  "h": "2.4. Code-Switching"
-                },
-                {
-                  "p": "Code-switching occurs when a speaker alternates between two or more languages, or language varieties, in the context of a single conversation or situation. For example, an Algerian speaker uses Arabic, French, Spanish and English when speaking: ok, nshallah, pas de problème, tkt pas hermano mio."
-                },
-                {
-                  "h": "2.5. Register &amp; Style"
-                },
-                {
-                  "p": "The term register refers to the various ways people use language based on who they’re talking to and their situation. An example of a register is the formal register, which we would use in formal situations, such as writing essays or talking to a headteacher. Another example would be to use ‘vous’ when addressing your teacher in French: vous pouvez m’aider? NOT ‘tu peux m’aider’. This would be RUDE!"
-                },
-                {
-                  "h": "2.6. Lingua Franca (Common Language)."
-                },
-                {
-                  "p": "Any language regularly used for communication between people who do not share a native language is a lingua franca. A Turkish waiter serving food at a Turkish restaurant would have to use English when speaking to an Egyptian person as they both speak English."
-                },
-                {
-                  "h": "2.7. Monlingualism"
-                },
-                {
-                  "p": "The state or ability of speaking (and writing) in only one language. People who only speak one language are called ‘monolingual’ people."
-                },
-                {
-                  "h": "2.8. Bilingualism"
-                },
-                {
-                  "p": "The state or ability of speaking (and writing) in only two languages. People who only speak two languages are called ‘bilingual’ people."
-                },
-                {
-                  "h": "2.9. Multilingualism"
-                },
-                {
-                  "p": "The state or ability of speaking (and writing) in more than two languages. People who can speak more than two languages are called ‘multilingual’ people or ‘polyglots’ = poly means many and glot means language."
-                }
-              ]
-            }
-          ],
-          "cheat": [
-            "Sociolinguistics studies the relationship between language and society.",
-            "Review language variation and the social factors that influence language use."
-          ],
-          "practice": [
-            {
-              "question": "Explain the central subject of sociolinguistics using the lecture’s terminology.",
-              "term": "Sociolinguistics",
-              "definition": "The relationship between language and society and language variation.",
-              "example": "Use an example explicitly included in the lecture."
-            },
-            {
-              "question": "Identify and explain two important concepts introduced in sociolinguistics.",
-              "term": "Two key concepts",
-              "definition": "Select two concepts from the lecture and reproduce their definitions accurately.",
-              "example": "Use the examples given in the lecture."
-            }
-          ],
-          "displayType": "Lesson"
-        },
-        {
-          "id": "phonetics-01",
+          "id": "s1-ph-1",
           "lectureNumber": 1,
-          "title": "Varieties of English",
-          "tag": "PHONETICS · SEMESTER PLACEMENT TO VERIFY",
-          "summary": "Varieties of language, Standard English, Received Pronunciation, regional accents, and the history of English.",
+          "title": "Organs of Speech",
+          "tag": "LESSON",
+          "summary": "",
           "semester": "1",
+          "sections": [],
+          "cheat": [],
+          "practice": [],
+          "pages": [],
           "section": "Phonetics",
-          "verbatim": true,
-          "sections": [
-            {
-              "heading": "Course Introduction and Objectives",
-              "blocks": [
-                {
-                  "p": "Course title: An Introduction to Phonetics. Department: English. Field: Linguistics. Course schedule: 2 hours a week. Lecturer: Dr. Lynda DALI YOUCEF. Year of study: 1st Year."
-                },
-                {
-                  "h": "Introduction"
-                },
-                {
-                  "p": "In simple terms, linguistics is all about understanding language: how it's built and how it works. Think of language like building blocks – different types and sizes coming together to create meaning. For instance, when we speak, sounds come together, and sometimes they change shape or do interesting things (that’s phonetics and phonology). Then there’s the order in which words are put (syntax), and sometimes we change the beginnings or endings of words to change their meaning (morphology). Even the way words are arranged can affect what they mean (semantics), and what the speaker knows about what the listener will understand also plays a part (pragmatics). Linguistics covers all these areas. Just like how there are branches like syntax, morphology, and semantics, phonetics and phonology are also branches of linguistics that focus on human speech sounds. They study how speech sounds are made, describing things like vowels (single and combined sounds) and consonants. So, in a nutshell, phonetics and phonology help us understand the sounds we make when we talk."
-                },
-                {
-                  "h": "Why Study Phonetics?"
-                },
-                {
-                  "p": "Studying phonetics serves several important purposes. Firstly, it helps students understand the structure of human language, forming the foundation for grasping phonology, morphology, syntax, and semantics. Secondly, it's crucial for language acquisition and teaching, aiding in accurate pronunciation instruction and diagnosis of speech disorders. Additionally, phonetics is indispensable for linguistic research, facilitating analysis of dialects, accents, and speech perception. Moreover, it's essential for speech pathology and therapy, enabling assessment and treatment of various speech disorders. Lastly, phonetics is relevant to communication sciences, including speech technology and natural language processing, crucial for developing effective speech recognition systems and enhancing human-computer interaction. Overall, studying phonetics provides a comprehensive understanding of speech sounds and their significance in communication, linguistics, and related disciplines."
-                },
-                {
-                  "h": "Focus Language - English"
-                },
-                {
-                  "p": "The primary language emphasized in this course is English. Specifically, we'll be focusing on Received Pronunciation (RP), which is the standard British accent of English. This means we'll delve deeply into the sounds of English, paying close attention to consonants, vowels, and diphthongs. By using RP as our reference point, students will gain a comprehensive understanding of English pronunciation, enabling them to accurately identify and produce English sounds in their speech. This approach ensures that students develop a solid foundation in English phonetics, which is essential for effective communication and language learning."
-                },
-                {
-                  "h": "Objectives"
-                },
-                {
-                  "p": "This course aims to assist university students studying English as a Foreign Language (EFL) in developing a foundational understanding of English phonetics. It encompasses the fundamental aspects of the English phonetics curriculum typically covered in the first and second semesters of an English program at the university level. The course delves into the sound system of English, focusing primarily on segmental phonetics, including the structure and linguistic function of the articulatory apparatus, the characteristics and categorization of vowels and consonants, and the utilization of the International Phonetic Alphabet for phonetic transcription. Additionally, it briefly touches upon syllable and word stress, laying the groundwork for further exploration of suprasegmental phonetics and connected speech. Furthermore, this course offers a condensed and systematic overview of English phonetics, serving as a springboard for students’ further study. The theoretical framework draws heavily from the works of Roach (2009), Crystal (2004, 2008), Gimson and Cruttenden (2008), Collins and Mees (2003), and other referenced sources. The course is divided into nine sections, each aligned with specific unit content. It begins by elucidating the concepts of dialect, accent, and received pronunciation (RP), followed by an introduction to key sound concepts such as phone, phoneme, and allophone. Subsequent sections explore articulatory apparatus, sound production, and transcription skills development, as well as the characteristics and classifications of vowels and consonants. Complex phonemes and their allophones are examined in detail in one section, while another section expands beyond segmental phonetics to briefly address syllable structure and stress placement, particularly in longer words and compounds. Each section includes further reading suggestions, self-assessment terminology quizzes, and study questions and exercises primarily focused on enhancing transcription skills. The course design emphasizes practical application, allowing ample time for hands-on practice in a language laboratory, and offers flexibility for instructors to incorporate their teaching preferences. In conclusion, while this course provides a comprehensive introduction to English phonetics, it sets the stage for subsequent study in suprasegmental phonetics to provide students with a holistic understanding of the subject."
-                },
-                {
-                  "h": "Learning Outcomes"
-                },
-                {
-                  "p": "At the end of the course, the students will be able to :"
-                },
-                {
-                  "p": "1. Develop a foundational understanding of the English phonetic system, including the articulatory apparatus and its linguistic functions. 2. Identify and categorize vowels and consonants according to their distinctive features and articulatory properties. 3. Demonstrate proficiency in using the International Phonetic Alphabet (IPA) for accurate phonetic transcription of English words and sentences. 4. Explain the concepts of dialect, accent, and Received Pronunciation (RP), and recognize their implications for spoken English. 5. Analyse complex phonemes and their allophones, and apply this knowledge to differentiate between various English accents and dialects. 6. Understand the principles of syllable structure and word stress placement, particularly in longer words and compounds. 7. Engage with supplementary readings to deepen understanding of phonetic concepts and terminology. 8. Utilize self-assessment terminology quizzes and study questions to reinforce learning and self-evaluate progress. 9. Demonstrate practical skills through hands-on exercises in a language laboratory, focusing on phonetic transcription and sound production. 10. Recognize the role of phonetics as a foundational component of English language study, and understand its significance in communication and language teaching."
-                },
-                {
-                  "p": "These learning outcomes are designed to align with the objectives of the course and to provide students with a comprehensive understanding of English phonetics, laying the groundwork for further study in suprasegmental phonetics and connected speech."
-                },
-                {
-                  "h": "Evaluation Criteria for the Course"
-                },
-                {
-                  "p": "The standard evaluation criteria of the university will be used for the course. There will be quizzes, assignments, mid-term and final-term exams covering all the important topics of the course. Transcription will also be an important part of the evaluation."
-                }
-              ]
-            },
-            {
-              "heading": "Varieties of English",
-              "blocks": [
-                {
-                  "h": "1. VARIETIES OF ENGLISH"
-                },
-                {
-                  "h": "1.1. Varieties of Language"
-                },
-                {
-                  "p": "Varieties of language encompass the diverse linguistic systems that arise from a multitude of factors including historical, geographic, and social influences. Put simply, a language variety represents “a system of linguistic expression whose usage is shaped by contextual factors” (Crystal, 2008: 509). Within this framework, dialects emerge as distinct forms governed by regional or social factors, characterized by unique vocabulary, pronunciation, and grammar. Crystal (2008) notes that dialects typically develop when a language is utilized by a sizable population and when geographical or social barriers contribute to linguistic divergence (2008: 509). Every individual communicates through a distinct dialect, encompassing a set of linguistic characteristics specific to their speech patterns. When a group of individuals shares a particular dialect, they form what is commonly known as a speech community. Within such communities, variations in language usage based on social factors give rise to sociolects. These sociolects are defined by social attributes such as social class or occupational affiliation, reflecting the linguistic norms and practices within these groups. In contrast, regional dialects, or regiolects, are shaped by geographical boundaries, representing the linguistic features prevalent in specific geographic areas. These dialects capture the unique linguistic flavours of different regions, influenced by historical, cultural, and environmental factors. An idiolect, on the other hand, pertains to the individualized language usage of a single speaker. It encapsulates the distinct linguistic choices and patterns employed by an individual, encompassing variations in vocabulary, grammar, pronunciation, and stylistic nuances. Recognizing the concept of idiolect underscores the diversity and individuality inherent in language use, highlighting the personalized nature of communication among speakers. On the other hand, an accent primarily pertains to pronunciation variations, serving as an audible marker of regional or social origin. It can be regarded as a spoken manifestation of dialectical differences, as it reflects \"pronunciation features indicative of an individual's regional or social background\" (Crystal, 2008: 3). Over time, a dominant dialect may assume the status of the official or standard language form, often referred to as a prestige variety or an \"institutionalized form\" as coined by Crystal (2008: 450). This standard form is typically employed in mass media, education, and foreign language instruction. Conversely, nonstandard varieties are those dialects that deviate from this established norm (Crystal, 2008: 450)."
-                },
-                {
-                  "h": "1.2. Standard English"
-                },
-                {
-                  "p": "Globally, English is spoken in various forms, serving as both a first and second official language in numerous countries. As a first language, it is widely spoken in the United Kingdom, the United States of America, Canada, Ireland, Australia, New Zealand, South Africa, and certain islands in Central America. Each of these English-speaking nations possesses its own distinct national variety of English, such as British English, American English, Australian English, and Canadian English, among others. Within each national variety, there exists a standardized form known as Standard English (SE) or General American, which serves as the linguistic norm. This course focuses on Standard English (SE), which is rooted in British English. SE holds a significant place in the English-speaking world, as emphasized by Trudgill (1999), who refers to it as “the most important dialect in the English-speaking world from a social, intellectual, and cultural point of view” (1999: 123). Unlike regional dialects, SE is not tied to a specific geographical region but is instead a social dialect associated with high status. It is endorsed by educational institutions and utilized in formal contexts such as government proceedings, legal settings, religious ceremonies, and media broadcasts. SE is the preferred variety for written texts and public speeches. However, it is important to note that the linguistic characteristics of SE primarily concern matters of grammar and vocabulary, rather than pronunciation. Consequently, SE is spoken with various accents that reflect the speaker's regional origin, social group, or ethnicity. The accent most commonly associated with SE is Received Pronunciation (RP), historically regarded as the accent of the British elite. Despite its association with SE, RP is just one of many accents spoken within the realm of Standard English."
-                },
-                {
-                  "h": "1.3 Received Pronunciation (RP)"
-                },
-                {
-                  "p": "RP, also known as BBC English or the Queen’s English, has long been considered the standard of pronunciation associated with the educated elite in Britain. It is commonly spoken by individuals from the middle and upper classes, particularly those who have received formal education at prestigious institutions such as public schools or universities like Oxford or Cambridge. The use of RP has historical roots in the accent of the British aristocracy and has been perpetuated through the influence of the BBC, which traditionally employed announcers and newsreaders who spoke with RP. RP is characterized by its clarity, precision, and lack of regional features, making it suitable for formal settings such as public speaking, broadcasting, and professional environments. Its"
-                },
-                {
-                  "p": "association with education, social status, and cultural capital has contributed to its perceived prestige and authority. Despite its declining usage in contemporary Britain, RP continues to be recognized as a symbol of linguistic refinement and cultural heritage. Furthermore, RP is not limited to Britain but has also been adopted as a model for pronunciation in various English-speaking countries, particularly in former British colonies and territories. Its influence can be observed in the accents of news presenters, actors, and other public figures who aspire to project an image of sophistication and professionalism. However, it is important to note that RP is not static and has evolved over time, incorporating new linguistic features and adapting to changes in social norms and attitudes towards language."
-                },
-                {
-                  "h": "1.3.1. History of RP"
-                },
-                {
-                  "p": "The historical development of Received Pronunciation (RP) can be traced back to the 16th century, a time when particular prestige and authority became associated with a specific accent. This accent, predominantly used by the court and central administration in London, was regarded as the correct and accepted form of pronunciation by the educated upper social class. Alternative accents were often viewed as deviations from the established norm. During the 19th century, the significance of this accepted accent further escalated, owing in part to the flourishing of prestigious public schools. Members of the royal family and the upper echelons of society commonly attended boarding schools such as Eton, Winchester, and Harrow, and later graduated from esteemed universities like Oxford and Cambridge. The accent adopted by these individuals acquired a unique status and was passed down through generations of the educated elite. The term \"Received Pronunciation\" was coined in 1869 by linguist A. J. Ellis, although it did not gain widespread usage until phonetician D. Jones included it in the second edition of the English Pronouncing Dictionary in 1924. Subsequently, RP attained its most accepted status in 1922 when it was adopted as the broadcasting standard by the British Broadcasting Corporation (BBC). The BBC exclusively employed announcers and newsreaders who spoke with RP, solidifying its association with prestige and authority in broadcasting. To reinforce its language policy, the BBC established the Advisory Committee on Spoken English in 1926, later renamed the BBC Pronunciation Unit. While the unit initially held significant influence, its authority waned following World War II, reducing its role to providing pronunciation guidelines for newsreaders, particularly for geographical and personal names. Despite changes in broadcasting practices, the BBC remains widely regarded as a model of good English, both in Britain and abroad. While modern BBC newsreaders and announcers may"
-                },
-                {
-                  "p": "speak with modified RP or mild local accents, the BBC's influence on language standards persists, showcasing the enduring legacy of Received Pronunciation as a marker of linguistic prestige."
-                },
-                {
-                  "h": "1.3.2. RP in Contemporary Context"
-                },
-                {
-                  "p": "In present-day Britain, recent statistics indicate that only a small fraction, approximately 3- 5% of the UK population, speaks Received Pronunciation (RP). Despite its numerical minority, RP retains significant cultural and linguistic importance. It remains associated with the educated elite, is extensively studied, and continues to be the most frequently referenced form of spoken English worldwide. Furthermore, in England, where accent often serves as a marker of social and educational background, RP continues to maintain its elevated status. Beyond its prestige as an accent, RP holds a pivotal role in phonetics. It serves as the basis for phonemic transcriptions in dictionaries and acts as a standard for English as a Foreign Language (EFL) learners in Europe. Consequently, the social and linguistic status of RP holds particular relevance for university students studying English as a foreign language. Moreover, RP serves as a fundamental reference accent in the field of accent studies, facilitating comparisons with other varieties."
-                },
-                {
-                  "h": "1.3.3. Types of RP"
-                },
-                {
-                  "p": "RP, like all accents, undergoes continuous evolution, incorporating new linguistic phenomena while losing others. This evolution has led to the emergence of distinct subtypes of RP, varying in their degree of conservatism or progressiveness and spoken by different age groups."
-                },
-                {
-                  "p": "Gimson and Cruttenden (2008) categorize three main types of RP: 1. Conservative RP: This subtype is the most resistant to change and is characteristic of older generations. It is traditionally associated with specific professions or social groups. 2. General RP: Often defined as the pronunciation adopted by the BBC, General RP is the most commonly used type. It represents a contemporary, unmarked form of RP, typically spoken by BBC newsreaders. 3. Advanced RP: This subtype reflects attempts at change and is predominantly used by young people from exclusive social groups, aiming to differentiate themselves linguistically."
-                },
-                {
-                  "p": "Similarly, Wells (1982) distinguishes between two types:"
-                },
-                {
-                  "p": "1. Mainstream RP: Corresponding to General RP, this is the modern and unmarked form of RP, commonly spoken by BBC newsreaders. 2. Upper-Crust RP: This more conservative and old-fashioned type of RP is associated with elderly individuals, the upper class, or members of the royal family."
-                },
-                {
-                  "p": "Additionally, there is a distinction between RP and Near-RP accents, as proposed by Wells (1982). Near-RP accents resemble Mainstream RP but may include mild regionalisms, falling slightly outside the boundaries of traditional RP. Overall, this course guides EFL university students towards achieving a near-native pronunciation, aligning with the concept of \"high acceptability\" as advocated by Gimson."
-                },
-                {
-                  "h": "1.4. On Cockney and Estuary English"
-                },
-                {
-                  "p": "Cockney, a distinct British accent, traces its roots to the East End of London. Historically associated with the working class, Cockney was famously linked to individuals \"born within the sound of Bow Bells,\" (Wells 1982: 302) specifically the bells of Saint Mary-le-Bow Church in Cheapside. Initially, the Cockney accent faced derision and was considered inferior. However, in contemporary times, it has gained popularity among middle-class Londoners. Notable features of the Cockney accent include glottal stops, vocalization of the /l/ sound, th-fronting (substituting /v/ and /f/ sounds for /θ/ and /ð/), and other phonetic characteristics prevalent in and around London, particularly among younger speakers. (McArthur and McArthur, 2005)"
-                },
-                {
-                  "p": "Estuary English (EE) emerges as the primary modern accent in London, representing a fusion of elements from both Cockney and Received Pronunciation (RP). EE is described as the \"accent between Cockney and the Queen,\" embodying a balance between traditional Cockney traits and the prestige associated with RP. Originating from areas adjacent to the estuary of the River Thames, EE reflects the influence of regional speech patterns in London (Crystal 2008: 173). This form of speech has gradually gained prominence, supplanting RP, especially among young, upwardly mobile individuals across various professions and social spheres. Although not strictly categorized as an accent, EE represents a contemporary deviation from RP prevalent in the London area (Roach, 2009). It is characterized by features such as glottal stops and vocalization of the /l/ sound, reminiscent of Cockney. Despite its departure from traditional RP norms, EE maintains a unique identity, embodying the evolving linguistic landscape of London."
-                },
-                {
-                  "h": "1.5. Rhotic and non-Rhotic Accents"
-                },
-                {
-                  "p": "Some speakers pronounce an ‘r’ sound at the end of words like ‘robber’, and some speakers do not. This is largely down to the speaker’s regional accent. Speakers who do pronounce an ‘r’ in this position are called: rhotic speakers, and will always pronounce an &lt;r&gt; whenever it occurs in the spelling of a word."
-                },
-                {
-                  "p": "Others will only pronounce an ‘r’ sound when the letter &lt;r&gt; occurs at the beginning or in the middle of a word, that is, in front of a vowel. These speakers are referred to as"
-                },
-                {
-                  "p": "non-rhotic speakers"
-                },
-                {
-                  "p": "People who come from the West Country in England, Ireland, Scotland and parts of the United States are likely to be rhotic, whereas those from Australia, London and the South East, and northern parts of England are likely to be non-rhotic – thus SSBE is non-rhotic."
-                },
-                {
-                  "h": "1.5.1. The history and status of ‘r’"
-                },
-                {
-                  "p": "In past times, all speakers in England would have been rhotic and would have pronounced an ‘r’ at the end of words like ‘robber’ and ‘car’, and it is this pronunciation that was taken to America on the Mayflower. However, the rhotic pronunciation was subsequently lost in most of England, and therefore did not travel to Australia with the colonists. Now the pronunciation of ‘r’ at the end of words is sometimes a matter for social comment. People in the UK often focus on this feature in West Country speech, and associate rhotic pronunciations with people who have traditional country professions, such as farming. The situation in North America is rather different, as it can be seen as prestigious to speak with a rhotic accent, the opposite situation to that in the UK. This disparity demonstrates that there is nothing inherently prestigious or otherwise about a particular pronunciation; it is the views of the speech community that give a sound or accent its status. The ‘r’ sound, in particular, has a very interesting history in English."
-                },
-                {
-                  "h": "1.6. British English and American English"
-                },
-                {
-                  "p": "The influence of British English and American English cannot be ignored in any study of the language. The past seems to lend British English the absolute superiority. English originates from"
-                },
-                {
-                  "p": "England and the language developed into a language of the world through dispersals from England to America and Asia and then to Australia and Africa, and finally it became international. Meanwhile the rise of American economy, technology and politics is making English more and more American. So the economic power of US has ensured the continuing influence of English throughout the twentieth century and beyond. Therefore, the economic and political power of US and the colonial past of Britain are the direct causes of the globalization of English."
-                },
-                {
-                  "h": "1.6.1. American English"
-                },
-                {
-                  "p": "The reference accent for American English is called General American and is to some extent based on the speech of the more prestigious New England states, but also shows considerable variation. It is therefore often rather defined as an accent with few or no particularly strong regional features. In this lecture we intend to let students get a general notion of American English that is enough to help them deeper realize the nature of different English language phonetics phenomena. The English language was first introduced to America by British colonization, beginning in the early 17th century. Similarly, the language spread to numerous other parts of the world as a result of British trade and colonization elsewhere and the spread of the former British Empire, which, by 1921, held sway over a population of about 470-570 million people: approximately a quarter of the world’s population at that time. Over the past 400 years, the form of the language used in America – especially in the United States – and that used in the British Isles have diverged in a few minor ways, leading to the dialects now occasionally referred to as American English and British English. Differences between the two include pronunciation, grammar, vocabulary (lexis), spelling, punctuation, idioms, formatting of dates and numbers, and so on, although the differences in written and most spoken grammar structure tend to be much more minor than those of other aspects of the language in terms of mutual intelligibility. A small number of words have completely different meanings between the two dialects or are even unknown or not used in one of the dialects. One particular contribution towards formalizing these differences came from Noah Webster, who wrote the first American dictionary (published 1828) with the intention of 110 showing that people in the United States spoke a different dialect from Britain, much like a regional accent. This divergence between American English and British English once caused George Bernard Shaw to say that the United States and United Kingdom are “two countries divided by a common language”; a similar comment is ascribed to Winston Churchill. Likewise, Oscar Wilde wrote, “we have really everything in common with America nowadays, except, of course, the language” (The Canterville Ghost, 1888). Henry Sweet falsely"
-                },
-                {
-                  "p": "predicted in 1877, that within a century, American English, Australian English and British English would be mutually unintelligible. It may be the case that increased worldwide communication through radio, television, the Internet, and globalization has reduced the tendency to regional variation. This can result either in some variations becoming extinct (for instance, the wireless, superseded by the radio) or in the acceptance of wide variations as ‘perfectly good English’ everywhere. Nevertheless, it remains the case that although spoken American and British English are generally mutually intelligible, there are enough differences to cause occasional misunderstandings or at times embarrassment – for example, some words that are quite innocent in one dialect may be considered vulgar in the other. Written forms of American and British English as found in newspapers and textbooks vary little in their essential features, with only occasional noticeable differences in comparable media (comparing American newspapers to British newspapers, for example). This kind of formal English, particularly written English, is often called “standard English”. An unofficial standard for spoken American English has also developed, as a result of mass media and geographic and social mobility. It is typically referred to as “standard spoken American English” or “General American English”, and broadly describes the English typically heard from network newscasters, commonly referred to as non-regional diction, although local newscasters tend toward more parochial forms of speech. Despite this unofficial standard, regional variations of American English have not only persisted but have actually intensified, according to the linguist William Labov. Regional dialects in the United States typically reflect the elements of the language of the main immigrant groups in any particular region of the country, especially in terms of pronunciation and vocabulary. Scholars have mapped at least four major regional variations of spoken American English: Northern, Southern, Midland, and Western. After the American Civil War, the settlement of the western territories by migrants from the east led to dialect mixing and levelling, so that regional dialects are most strongly differentiated in the eastern parts of the country that were settled earlier. Localized dialects also exist with quite distinct variations, such as in Southern Appalachia and New York. The spoken forms of British English vary considerably, reflecting a long history of dialect development amid isolated populations. Dialects and accents vary not only between the countries in the United Kingdom, England, Northern Ireland, Scotland and Wales, but also within these individual countries. There are also differences in the English spoken by different groups of people in any particular region. RP, which is “the educated spoken English of south-east England”, has traditionally been regarded as proper English; this is also referred to as BBC"
-                },
-                {
-                  "p": "English or the Queen’s English (see section 1.3). The BBC and other broadcasters now intentionally use a mix of presenters with a variety of British accents and dialects, and the concept of ‘proper English’ is now far less prevalent. Due to the fact that American English is what many Algerian students hear in songs and movies, the pronunciation which they develop is often something of ‘hybrid’, containing some vestiges of RP and some elements of American pronunciation. Finally, it needs to be stated that when it comes to the correct pattern of English pronunciation, one cannot afford to be totally dogmatic: there is room for variation even in the most rigid standard or RP. In the USA variant of English language there are some lexical and orthographical peculiarities which generally don’t stop American and British people from understanding each other but still are worth considering. The lexical peculiarities of the British English and the American English:"
-                },
-                {
-                  "p": "British English ↕ American English ↕"
-                },
-                {
-                  "p": "anti-clockwise counter-clockwise"
-                },
-                {
-                  "p": "articulated lorry trailer truck"
-                },
-                {
-                  "p": "Autumn autumn, fall"
-                },
-                {
-                  "p": "Barrister Attorney"
-                },
-                {
-                  "p": "bill (restaurant) bill, check"
-                },
-                {
-                  "p": "Biscuit Cookie"
-                },
-                {
-                  "p": "block of flats apartment building"
-                },
-                {
-                  "p": "bonnet (car) Hood"
-                },
-                {
-                  "p": "bonnet (clothing) Hat"
-                },
-                {
-                  "p": "Boot Trunk"
-                },
-                {
-                  "p": "Bottom Backside"
-                },
-                {
-                  "p": "car park parking lot"
-                },
-                {
-                  "p": "Caravan Trailer"
-                },
-                {
-                  "p": "chemist's shop drugstore, pharmacy"
-                },
-                {
-                  "p": "chest of drawers dresser, chest of drawers, bureau"
-                },
-                {
-                  "p": "Chips fries, French fries"
-                },
-                {
-                  "p": "Cinema movies"
-                },
-                {
-                  "p": "British English ↕ American English ↕"
-                },
-                {
-                  "p": "clothes peg Clothespin"
-                },
-                {
-                  "p": "Coffin coffin, casket"
-                },
-                {
-                  "p": "Crisps potato chips"
-                },
-                {
-                  "p": "Crossroads intersection; crossroads (rural)"
-                },
-                {
-                  "p": "Cupboard cupboard (in kitchen); closet (for clothes etc)"
-                },
-                {
-                  "p": "Diversion Detour"
-                },
-                {
-                  "p": "drawing-pin Thumbtack"
-                },
-                {
-                  "p": "drink-driving drunk driving"
-                },
-                {
-                  "p": "driving licence driver's license"
-                },
-                {
-                  "p": "dual carriageway divided highway"
-                },
-                {
-                  "p": "dummy (for baby) Pacifier"
-                },
-                {
-                  "p": "Dustbin garbage can, trash can"
-                },
-                {
-                  "p": "Dustman garbage collector"
-                },
-                {
-                  "p": "Engine engine, motor"
-                },
-                {
-                  "p": "estate agent real estate agent"
-                },
-                {
-                  "p": "estate car station wagon"
-                },
-                {
-                  "p": "Film film, movie"
-                },
-                {
-                  "p": "Flat apartment, flat, studio"
-                },
-                {
-                  "p": "flat tyre flat tire"
-                },
-                {
-                  "p": "Flyover Overpass"
-                },
-                {
-                  "p": "gear-lever Gearshift"
-                },
-                {
-                  "p": "gearbox (car) Transmission"
-                },
-                {
-                  "p": "Girl Guide Girl Scout"
-                },
-                {
-                  "p": "ground floor ground/first floor"
-                },
-                {
-                  "p": "Handbag handbag, purse, shoulder bag"
-                },
-                {
-                  "p": "high street main street"
-                },
-                {
-                  "p": "Holiday Vacation"
-                },
-                {
-                  "p": "hood (car) convertible top"
-                },
-                {
-                  "p": "British English ↕ American English ↕"
-                },
-                {
-                  "p": "Jam jam, preserves"
-                },
-                {
-                  "p": "Jug jug, pitcher"
-                },
-                {
-                  "p": "Juggernaut 18-wheeler"
-                },
-                {
-                  "p": "Lift Elevator"
-                },
-                {
-                  "p": "loo (informal) Bathroom"
-                },
-                {
-                  "p": "Lorry truck, semi, tractor"
-                },
-                {
-                  "p": "Mad crazy, insane"
-                },
-                {
-                  "p": "main road Highway"
-                },
-                {
-                  "p": "Maize Corn"
-                },
-                {
-                  "p": "Maths Math"
-                },
-                {
-                  "p": "Motorbike Motorcycle"
-                },
-                {
-                  "p": "Motorway freeway, expressway"
-                },
-                {
-                  "p": "Motorway highway, freeway, expressway, interstate highway, interstate"
-                },
-                {
-                  "p": "Nappy Diaper"
-                },
-                {
-                  "p": "naughts and crosses tic-tack-toe"
-                },
-                {
-                  "p": "pants, underpants underpants, drawers"
-                },
-                {
-                  "p": "Pavement Sidewalk"
-                },
-                {
-                  "p": "pet hate pet peeve"
-                },
-                {
-                  "p": "Petrol gas, gasoline"
-                },
-                {
-                  "p": "Plough, the Big Dipper, the"
-                },
-                {
-                  "p": "pocket money Allowance"
-                },
-                {
-                  "p": "Post Mail"
-                },
-                {
-                  "p": "Postbox Mailbox"
-                },
-                {
-                  "p": "Postcode zip code"
-                },
-                {
-                  "p": "Postman mailman, mail carrier, letter carrier"
-                },
-                {
-                  "p": "Pram carriage, baby carriage"
-                },
-                {
-                  "p": "Pub Bar"
-                },
-                {
-                  "p": "public toilet rest room, public bathroom"
-                },
-                {
-                  "p": "British English ↕ American English ↕"
-                },
-                {
-                  "p": "Railway Railroad"
-                },
-                {
-                  "p": "return (ticket) round-trip"
-                },
-                {
-                  "p": "reverse charge collect call"
-                },
-                {
-                  "p": "ring road beltway, freeway/highway loop"
-                },
-                {
-                  "p": "road surface pavement, blacktop"
-                },
-                {
-                  "p": "Roundabout traffic circle, roundabout"
-                },
-                {
-                  "p": "Rubber Eraser"
-                },
-                {
-                  "p": "Rubbish garbage, trash"
-                },
-                {
-                  "p": "rubbish-bin garbage can, trashcan"
-                },
-                {
-                  "p": "saloon (car) Sedan"
-                },
-                {
-                  "p": "Shop shop, store"
-                },
-                {
-                  "p": "silencer (car) Muffler"
-                },
-                {
-                  "p": "single (ticket) one-way"
-                },
-                {
-                  "p": "Solicitor lawyer, attorney"
-                },
-                {
-                  "p": "Spanner Wrench"
-                },
-                {
-                  "p": "Sweets Candy"
-                },
-                {
-                  "p": "Taxi taxi, taxi cab"
-                },
-                {
-                  "p": "tea towel dish towel"
-                },
-                {
-                  "p": "telly (informal), TV television, TV"
-                },
-                {
-                  "p": "third-party insurance liability insurance"
-                },
-                {
-                  "p": "Timetable Schedule"
-                },
-                {
-                  "p": "Tin Can"
-                },
-                {
-                  "p": "toll motorway toll road, turnpike"
-                },
-                {
-                  "p": "Torch Flashlight"
-                },
-                {
-                  "p": "Trousers pants, trousers"
-                },
-                {
-                  "p": "tube (train) Subway"
-                },
-                {
-                  "p": "underground (train) Subway"
-                },
-                {
-                  "p": "Vest Undershirt"
-                },
-                {
-                  "p": "British English ↕ American English ↕"
-                },
-                {
-                  "p": "Waistcoat Vest"
-                },
-                {
-                  "p": "Wallet wallet, billfold"
-                },
-                {
-                  "p": "wellington boots rubber boots, rain boots"
-                },
-                {
-                  "h": "1.7. Global English"
-                },
-                {
-                  "p": "English has attained unparalleled global prominence, not solely due to its extensive usage but also because it has evolved into an indispensable tool for international communication, facilitating access to a wealth of intellectual and technical resources. Crystal (2003) defines a global language as one that attains a unique status recognized across diverse nations. In this context, English, often termed Global English or World English, serves as a lingua franca in various global domains. Its pervasive influence extends beyond linguistic boundaries, shaping interactions in myriad spheres of international activity. The term “World Englishes” encapsulates the diverse linguistic variations of English that have emerged in different regions worldwide, particularly in nations historically colonized by the UK or influenced by the US. These variations reflect the dynamic interplay between local linguistic traditions and the global spread of English. Each iteration of World Englishes embodies unique cultural nuances and linguistic adaptations, enriching the global tapestry of the English language. English’s unparalleled global exposure transcends its role as a mere tool for communication. It serves as a unifying force in a rapidly evolving global landscape, facilitating cross-cultural exchange, commerce, and collaboration on a scale unprecedented in human history. Its versatility and adaptability enable individuals from diverse linguistic backgrounds to connect and engage in meaningful dialogue, fostering mutual understanding and cooperation across borders. In an increasingly interconnected world, English stands as a beacon of international communication, bridging linguistic divides and fostering global connectivity. As it continues to evolve and diversify through the phenomenon of World Englishes, English remains an indispensable asset, empowering individuals and nations to navigate the complexities of a rapidly changing global landscape."
-                },
-                {
-                  "h": "1.8 A Brief History of the English Language"
-                },
-                {
-                  "p": "The English language, with its rich history spanning over millennia, reflects the dynamic interplay of cultural, political, and social forces that have shaped human civilization. From its humble origins as a collection of dialects spoken by Germanic tribes in early medieval Britain to its current status as a global lingua franca, the journey of English has been marked by remarkable transformations and adaptations. In this exploration, we delve into the fascinating evolution of the English language through four distinct periods: the emergence of Old English, the linguistic synthesis of Middle English, the standardization and Renaissance influence of Early Modern English, and the global expansion and technological influence of Modern English. Through each era, we witness the resilience and versatility of English as it evolves to meet the needs of its speakers and adapts to the changing currents of history. Join us on a journey through time as we unravel the story of how English became the language we know today."
-                },
-                {
-                  "h": "1.8.1 The Emergence of Old English (450-1150 AD)"
-                },
-                {
-                  "p": "The English language traces its roots back to the migration of Germanic tribes, including the Angles, Saxons, and Jutes, from continental Europe to the island of Britain in the 5th century AD. This period marks the beginning of Old English, a language heavily influenced by the dialects of these Germanic tribes as well as by the Celtic languages spoken by the indigenous inhabitants of Britain. The earliest written records in Old English include epic poems such as “Beowulf” and various religious texts."
-                },
-                {
-                  "h": "1.8.2 Middle English"
-                },
-                {
-                  "p": "The Norman Conquest and Linguistic Synthesis (1150-1500 AD): The Norman Conquest of 1066 brought significant changes to the linguistic landscape of England. Following William the Conqueror's victory, Norman French became the language of the ruling elite, while English remained the language of the common people. This linguistic divide led to the emergence of Middle English, a blend of Old English and Norman French. Middle English witnessed the flourishing of literature, including Geoffrey Chaucer's \"The Canterbury Tales,\" which showcased the richness and diversity of the evolving language."
-                },
-                {
-                  "h": "1.8.3 Early Modern English"
-                },
-                {
-                  "p": "Standardization and Renaissance Influence (1500-1800 AD): The invention of the printing press by William Caxton in the late 15th century played a pivotal role in the standardization of the English language. With the widespread dissemination of printed materials, a standardized form of English began to emerge. The Renaissance, with its renewed interest in classical learning, brought about further changes to the language, including the adoption of Latin and Greek words and the development of new literary forms. Early Modern English witnessed the publication of influential works such as the King James Bible and the plays of William Shakespeare, which helped solidify the language's status as a vehicle for artistic expression."
-                },
-                {
-                  "h": "1.8.4 Modern English"
-                },
-                {
-                  "p": "Global Expansion and Technological Influence (1800 AD - Present): The Modern English period has been shaped by global forces such as the Industrial Revolution, British colonial expansion, and technological advancements. The rise of the British Empire and later the United States as"
-                },
-                {
-                  "p": "global powers led to the spread of English as a lingua franca across the world. English underwent further evolution and diversification as it encountered new cultures and languages. Today, English is one of the most widely spoken languages in the world, with diverse dialects and variations spoken by millions of people worldwide. Technological advancements, globalization, and cultural exchange continue to shape the trajectory of the English language in the 21st century and beyond."
-                },
-                {
-                  "p": "Activity 1 Study questions: 1. What is the difference between a dialect and an accent? 2. What is a sociolect? 3. What is an idiolect? 4. What is the difference between SE and RP? 5. What are the different types of RP? 6. What are the different names for RP? Why are they called so? 7. What is the difference between RP, Cockney, and Estuary English? 8. What native dialect / accent do you speak? 9. What are the historical reasons for such different ways of development of originally the same language? 10. What is ‘standard spoken American English’ or ‘General American English’? 11. What is “Received Pronunciation” (also called “the educated spoken English of south-east England”, “BBC English” or “Queen's English”)? 5. What major regional variations of spoken American English and British English can you name?"
-                },
-                {
-                  "p": "Activity 2"
-                },
-                {
-                  "p": "American spelling is usually simpler. For example, British English words ending in -our and -re, end in -or and -er in American English, e.g. colour/color, centre/center. Words ending –ise in British English end in -ize in US English."
-                },
-                {
-                  "p": "There are differences in individual words, too, e.g. British “plough” becomes “plow”. If you saw words spelt in the following way, would you expect the writer in each case to be British or American? Why?"
-                },
-                {
-                  "p": "1. labor 3. hospitalized 5. favour 2. centre 4. a movie theatre 6. thru"
-                }
-              ]
-            }
+          "text": [
+            "## 1. Organs of Speech\nPhonetics is the scientific study of speech sounds: how we produce them (articulatory), how they travel (acoustic) and how we hear them (auditory).\nDiagram labels: Alveolar ridge, Teeth, Lips, Tongue, Nasal cavity, Hard palate, Soft palate, Uvula, Pharynx, Epiglottis, Vocal folds, Trachea, air from the lungs\nSpeech organs are also called articulators.\n## How Sounds Are Made\n## Three systems\n1) Respiratory: the lungs send out air.\n2) Phonatory: the larynx and vocal folds give voice.\n3) Articulatory: the mouth and nose shape the sound.\n## The organs and their jobs\nOrgan|Job\nLungs|give the air stream\nVocal folds|vibrate to make voice\nGlottis|the space between the vocal folds\nSoft palate (velum)|opens or closes the way to the nose\nHard palate|roof of the mouth, the tongue touches it\nAlveolar ridge|gum ridge behind the upper teeth\nTongue|the most mobile articulator\nTeeth and lips|help to block or narrow the air\n## Key Idea\nActive articulators move (tongue, lower lip).\nPassive articulators stay still (upper teeth, hard palate)."
           ],
-          "cheat": [
-            "Varieties of language, Standard English, Received Pronunciation, regional accents, and the history of English.",
-            "The supplied first-year course document covers both first- and second-semester material but does not label the semester allocation of individual sections."
-          ],
-          "practice": [
-            {
-              "question": "Explain the main concepts covered in varieties of english.",
-              "term": "Varieties of English",
-              "definition": "Varieties of language, Standard English, Received Pronunciation, regional accents, and the history of English.",
-              "example": "Use an example from the corresponding course section."
-            },
-            {
-              "question": "Give a clear explanation of one key distinction or classification in varieties of english.",
-              "term": "Key distinction or classification",
-              "definition": "State the distinction using the terminology in the course section.",
-              "example": "Use the relevant examples from the course section."
-            }
-          ],
-          "placementNote": "The course objectives state that this first-year document covers material from both semesters, but it does not identify the semester for each unit. This unit is included provisionally and must be checked against the instructor's S1 programme.",
-          "displayType": "Section"
+          "trick": [
+            "3 systems, in order of the air: lungs → larynx → mouth and nose.",
+            "Active moves, passive stays."
+          ]
         },
         {
-          "id": "phonetics-02",
+          "id": "s1-ph-2",
           "lectureNumber": 2,
-          "title": "Phonetics and Phonology",
-          "tag": "PHONETICS · SEMESTER PLACEMENT TO VERIFY",
-          "summary": "Definitions and branches of phonetics and phonology, and the concepts of sound and phone.",
+          "title": "The IPA",
+          "tag": "LESSON",
+          "summary": "",
           "semester": "1",
+          "sections": [],
+          "cheat": [],
+          "practice": [],
+          "pages": [],
           "section": "Phonetics",
-          "verbatim": true,
-          "sections": [
-            {
-              "heading": "Phonetics and Phonology",
-              "blocks": [
-                {
-                  "h": "2. PHONETICS AND PHONOLOGY"
-                },
-                {
-                  "p": "Phonetics and phonology are the branches of linguistics concerned with sounds, thus the main object of investigation in this course is a sound. The English alphabet is comprised of 26 letters, while the sound system of English contains 44 sounds as phonemes (see explanation of phonemes below). Both branches investigate the sounds from different perspectives: Phonetics is concerned with the physical manifestation of language in sound waves and how they are produced, transmitted, and perceived, and also “provides methods for their description, classification, and transcription” (Crystal 2008: 363). Phonology “studies the sound systems of languages” (ibid: 365) and how sounds function in relation to each other in a language."
-                },
-                {
-                  "h": "2.1. Phonetics /fə'netɪks/"
-                },
-                {
-                  "p": "Phonetics is the subfield of linguistics that deals with (studies) the physical properties (aspects/characteristics) of human sounds (phones/voices), and the processes of their physiological production. The minimal linguistic unit in phonetics is the speech sound ‘phone’ in a language. The field of phonetics is divided into three sub-disciplines based on the research questions involved on how humans plan and execute movements to produce speech; how different movements affect the properties of the resulting sound; and how humans convert sound waves to linguistic information. This can be summarized as follows:"
-                },
-                {
-                  "h": "2.1.1. Branches of Phonetics"
-                },
-                {
-                  "p": "a- Articulatory Phonetics is concerned with the articulation of human speech sounds (how sounds are produced), i.e., the position, shape and movement of the different articulators (speech organs, such as the tongue, lips, the vocal cords, etc. It studies the voicing, places of articulation and manners of articulation (V.P.M) of sounds. In general, what a person does to produce the different speech sound utterances."
-                },
-                {
-                  "p": "b- Acoustic Phonetics is concerned with the physical properties of the sound waves, such as frequency &amp; harmonies (resulting from the disturbance of air by some kind of movement). These disturbances of air are called sound waves. Acoustic Phonetics is what"
-                },
-                {
-                  "p": "goes on between the speaker and the listener. We can hear, feel, touch, and measure the movement of speech sounds, i.e., energy in movement."
-                },
-                {
-                  "p": "c- Auditory Phonetics is concerned with speech perception. (how sounds are Perceived, interpreted and understood by the inner ear and the brain). This is referred to as a neuro- physical process. It entails the study of the relationship between speech stimuli and the listener’s response to such stimuli. The auditory perception includes sound loudness, pitch, sound quality, and length. In a nutshell, phonetics broadly deals with two aspects of human speech: the production process, how humans produce sounds, and the process of perception, the way human speech is understood. Languages with oral-aural modalities such as English produce speech orally (using the oral cavity ’mouth’) and perceive speech aurally (using the ears)."
-                },
-                {
-                  "h": "2.2. Phonology /fə'nɒlədʒi/"
-                },
-                {
-                  "p": "Phonology is grounded in phonetics and is a subfield of linguistics that studies the sound system of a specific language or different languages. It describes the way sounds function within a given language or across languages. In other words, phonology is the abstract study of sounds and how these sounds are combined to convey meaning. The minimal functional distinctive unit of phonology is the phoneme /'fəʊni:m/. It is the mental representation of a speech sound or different sounds (no physical reality). It is a meaningful unit having a contrastive function (it is responsible for the change of meaning). It is a unit of sound that can distinguish one word from another in a particular language. For example, if we substitute the consonant phoneme /f/ for /r/ in a word like ‘rat’ /ræt/, it would result in ‘fat’ /fæt/. Similarly, the sound pattern /sin/ ‘sin’ and /sɪŋ/ ‘sing’ are two separate words distinguished by substituting one phoneme, /n/ for /ŋ/. In this situation, when two words differ in meaning through the contrast of a single phoneme, these words form what is referred to as a ‘minimal pair’. Speech sounds that differ but do not create a change in meaning in words are known as ‘allophones’ /ælə'fəʊnz/ of the same phoneme. Allophones are the different realizations of the same phoneme in particular phonetic environments. They may be free and vary in the articulation of different speakers of languages or dialects, although this articulation would have no effects on word meaning. Phonemes usually fall into two classes: consonants and vowels. Differences in words may depend on differences between these classes in different environments."
-                },
-                {
-                  "p": "Phonemes are conventionally placed between slashes in transcription / /, whereas speech sounds (phones) are placed between square brackets [ ]. Examples of the contrast of phonemes in different environments are as follows:"
-                },
-                {
-                  "p": "a- In monosyllabic words: 1. Initially: ‘bat’ /bæt/ and ‘rat’ /ræt/ differ in only one consonant, i.e., /b/ and /r/. (initial phonemes are in contrast) 2. Medially: ‘hit’ /hɪt/ and ‘hat’ /hæt/ differ in only a vowel, i.e., /ɪ/ and /æ/. (medial phonemes are in contrast) 3. Finally: ‘ring’ /riŋg/ and ‘rink’ /riŋk/ differ in only one consonant, i.e., /g/ and /k/. (final phonemes are in contrast)."
-                },
-                {
-                  "p": "b- In disyllabic words: 1. ‘harden’ /ha:dən/ and ‘garden’ /ga:dən/ differ in only one consonant, i.e., /h/ and /g/ (Initial phonemes are in contrast) 2. ‘rider’ /'raɪdə/ and writer /'raɪtə/ differ in only a vowel, i.e., /d/ and /t/. (medial phonemes are in contrast) 3. ‘riddle’ /ridl/ and ‘ridden’ /ridn/ differ in only one consonant, i.e., /l/ and /n/ (final phonemes are in contrast)."
-                },
-                {
-                  "h": "2.3. On Sound and Phone"
-                },
-                {
-                  "p": "The term sound is often regarded as not being a precise one in the fields of phonetics and phonology and is thus replaced by the term phone. Sound could mean any noise or sound, while phone is restricted to the human voice (‘Phone’ comes from a Greek word ‘phone’ [human voice] and is regarded as a speech sound which can be cut out from the speech stream. Crystal (2008) defines phone as “the smallest perceptible discrete segment of sound in a stream of speech” (2008: 361)."
-                },
-                {
-                  "h": "QUESTIONS"
-                },
-                {
-                  "p": "1. What does phonetics deal with? 2. What is Phonology concerned with? 3. How many letters and sounds does English language consist of? 4. Why do we use transcription in English? 5. What problems can we focus on when discussing the English pronunciation?"
-                }
-              ]
-            },
-            {
-              "heading": "Vowels versus Consonants",
-              "blocks": [
-                {
-                  "p": "Module: Phonetics Level: L1"
-                },
-                {
-                  "p": "Vowels versus Consonants How do vowels differ from consonants? Vowels and consonants are very familiar to us, but scientifically they are not easy to define. The most common view is that vowels are sounds in which there is no obstruction to the flow of air from the larynx to the lips. But, for consonants it can be clearly felt that we are making it difficult (partial obstruction or impossible – complete or total obstruction-) for the air to pass through the mouth (as examples: d and s sounds). However, there are many cases where the decision is difficult to make. For instance, sounds at the beginning of the words ‘home’ and ‘wave’ do not really obstruct the flow of air. But, it is possible to distinguish (to make difference) vowels and consonants in another way. Let consider English words beginning with the sound ‘h’. The sound which normally comes after ‘h’ is a vowel like in ‘hospital’, ‘hotel’, ‘head’, ‘hear’, ‘hat’... and the same thing with the sound ‘w’ like ‘wave’, ‘well’, ‘wife’...Thus, we can differentiate between vowels and consonants by looking at the different contexts and positions in which particular sounds can occur. This is the study of the distribution of sounds. If we look at the vowel- consonant distribution in this way, we must say that the most important difference between vowels and consonants is not the way they are produced, but their different distributions. The distribution of vowels and consonants is different for each language. How Do Vowels differ from Each Other? In what ways do vowels differ from each other? The first thing to consider is the shape and position of the tongue. There are many complex possibilities of the movement of the tongue, but they can be simplified by describing just two (2) things: 1-The vertical distance between the tongue and the palate (tongue-height differentiation). 2-The part of the tongue (front or back) which is raised highest (frontness- backness)."
-                },
-                {
-                  "p": "*Tongue-height differentiation - [i:] in ‘see’ the tongue is raised close to the palate. - [æ] in ‘cat’ the distance between the tongue and the palate is much greater. The difference between [æ] and [i:] is a difference of tongue-height. When describing these vowels, we say that [i:] is a close vowel and [æ] is an open vowel. The tongue-height can be changed by moving the tongue up and down."
-                },
-                {
-                  "p": "*Frontness vs. backness By changing the shape of the tongue, we can produce vowels in which a different part (front, back) of the tongue is raised highest. For example: it is the front part of the tongue that is raised in the case of [i:] and [æ]. We could, therefore, describe them as front vowels. But, in the production of [a:](like in dark, arm) and [u:] (like in too), it is the back part of the tongue which is raised highest. Thus, [a:] and [u:] are back vowels."
-                },
-                {
-                  "h": "close front back shape of the tongue i: u:"
-                },
-                {
-                  "p": "æ a: open Position of the tongue"
-                },
-                {
-                  "p": "Figure 3. Extreme vowel positions"
-                },
-                {
-                  "p": "Cardinal Vowels: They are standard reference system which helps us in learning about the range of vowels that the humans can produce. It is a useful way of describing, classifying and comparing vowels. This system is not typical of English or any other language."
-                },
-                {
-                  "p": "front central back close i u"
-                },
-                {
-                  "p": "half-close e o half-open ε ͻ open a ɑ Figure 4. Eight primary cardinal vowels"
-                },
-                {
-                  "p": "*Lip position There is another important variable of vowel quality and that is lip- position. There are three (3) possibilities: -rounded: the corners of the lips are brought towards each other and the lips are pushed forwards like in [u:] -spread: the corners of the lips move away from each other like in [i:] -neutral: the lips are neither rounded nor spread like in about [ǝ] schwa"
-                },
-                {
-                  "h": "----------------------- 1"
-                }
-              ]
-            },
-            {
-              "heading": "Phoneme and Allophone",
-              "blocks": [
-                {
-                  "p": "Phoneme and Allophone"
-                },
-                {
-                  "p": "In phonetics field, researchers distinguish between the terms Phoneme and Allophone. The terms"
-                },
-                {
-                  "p": "Phoneme and Allophone (or Phone) are technical words, which represent central concepts in studies of"
-                },
-                {
-                  "p": "phonology. Researchers working on phonological studies concur that Phonemes are abstract units that"
-                },
-                {
-                  "p": "represent specific speech sounds. Thus, the sounds (ŋ) and (ð) are English phonemes, whereas (ɣ) and"
-                },
-                {
-                  "p": "(x) are characteristically Arabic Phonemes. Nevertheless, each phoneme can be realized in different"
-                },
-                {
-                  "p": "ways or pronunciations, commonly known as Allophones or simply Phones. The number of allophones,"
-                },
-                {
-                  "p": "or phonetic realizations, differs from one phoneme into another. By way of example, the phoneme (t)"
-                },
-                {
-                  "p": "can be realized with many pronunciations, as shown in Table 6 below. English speakers may pronounce the sound /t/ as an alveolar plosive (tar or ten), a flap sound (writer), a silent letter ( international), and as a glottal sound, as in butter /bʌʔə/. In pronouncing the alveolar (t) in the word eight, the tongue is brought in contact with the upper incisors, a process commonly known as Dentalization (Yule, 2017)."
-                },
-                {
-                  "p": "The sound ( s ) would more or less sound as a dental phone to a speaker’s phonetic ear."
-                }
-              ]
-            }
+          "text": [
+            "## 2. The IPA\nThe International Phonetic Alphabet is a system where one symbol = one sound. It was first published by the International Phonetic Association in 1888.\n## Why do we need it?\nEnglish spelling is not regular. The letters ough sound different in: though, through, tough, cough.\n## Important words\n– Phoneme: a sound that can change the meaning.\n– Minimal pair: pin /pɪn/ and bin /bɪn/.\n– Allophone: a variant of the same phoneme.\n– / / phonemic (broad), [ ] phonetic (narrow).\n## Read these transcriptions\nWord|Transcription|Sounds\ncat|/kæt/|3\nship|/ʃɪp/|3\nsheep|/ʃiːp/|3\nthink|/θɪŋk/|4\nteacher|/ˈtiːtʃə/|4\nabout|/əˈbaʊt/|4\n## Remember\nBritish English (RP) has 44 phonemes: 20 vowels and 24 consonants."
           ],
-          "cheat": [
-            "Definitions and branches of phonetics and phonology, and the concepts of sound and phone.",
-            "The supplied first-year course document covers both first- and second-semester material but does not label the semester allocation of individual sections."
-          ],
-          "practice": [
-            {
-              "question": "Explain the main concepts covered in phonetics and phonology.",
-              "term": "Phonetics and Phonology",
-              "definition": "Definitions and branches of phonetics and phonology, and the concepts of sound and phone.",
-              "example": "Use an example from the corresponding course section."
-            },
-            {
-              "question": "Give a clear explanation of one key distinction or classification in phonetics and phonology.",
-              "term": "Key distinction or classification",
-              "definition": "State the distinction using the terminology in the course section.",
-              "example": "Use the relevant examples from the course section."
-            }
-          ],
-          "placementNote": "The course objectives state that this first-year document covers material from both semesters, but it does not identify the semester for each unit. This unit is included provisionally and must be checked against the instructor's S1 programme.",
-          "aids": [
-            {
-              "comparison": {
-                "title": "Phonetics vs. phonology",
-                "headers": [
-                  "Phonetics",
-                  "Phonology"
-                ],
-                "rows": [
-                  [
-                    "Studies the physical manifestation and production of speech sounds",
-                    "Studies the sound system and organization of sounds in a language"
-                  ],
-                  [
-                    "Focuses on speech sounds as physical events",
-                    "Focuses on how sounds function within a language"
-                  ]
-                ]
-              }
-            }
-          ],
-          "displayType": "Section"
+          "trick": [
+            "/ / broad; [ ] narrow.",
+            "44 = 20 vowels + 24 consonants."
+          ]
         },
         {
-          "id": "phonetics-03",
+          "id": "s1-ph-3",
           "lectureNumber": 3,
-          "title": "Speech Production Mechanism",
-          "tag": "PHONETICS · SEMESTER PLACEMENT TO VERIFY",
-          "summary": "The processes involved in producing speech sounds, including respiration, phonation, oro-nasal processes, and articulation.",
+          "title": "Vowels",
+          "tag": "LESSON",
+          "summary": "",
           "semester": "1",
+          "sections": [],
+          "cheat": [],
+          "practice": [],
+          "pages": [],
           "section": "Phonetics",
-          "verbatim": true,
-          "sections": [
-            {
-              "heading": "Speech Production Mechanism",
-              "blocks": [
-                {
-                  "h": "3. SPEECH PRODUCTION MECHANISM"
-                },
-                {
-                  "p": "3.1.The Branches of Phonetics"
-                },
-                {
-                  "p": "a- Articulatory phonetics, which studies the ways the vocal organs are used to produce speech sounds; b- Acoustic phonetics, which investigates the physical properties of speech sounds (duration, frequency, intensity, and quality) that are generally measured by spectrographs to depict waveforms and spectrograms; c- Auditory phonetics, which is concerned with how people perceive speech sounds, i.e. how the sound waves activate the listener’s eardrum, and how the message is carried to the brain in the form of nerve impulses."
-                },
-                {
-                  "p": "3.2.The Speech Sound Production Processes"
-                },
-                {
-                  "p": "Articulatory phonetics focuses on the organs of speech and their role in producing speech sounds, which is predominantly based on data provided by other sciences, such as human anatomy and physiology. Human beings do not possess organs used exclusively in the production of speech sounds. Instead, these organs primarily serve other functions (digestive, respiratory, etc). Speech is the result of neuro-motor activity, thus the sound originates in the brain. After the creation of the message in the mind, a number of commands are executed by the organs of speech to physically produce the sound. The physical production initiates in the lungs and undergoes important modifications in the respiratory tract before it is realised. The different stages involved in this process are referred to as a speech chain. This process is viewed as a kind of speech mechanism involving the active or passive functioning of the organs of speech. The stages in physical speech mechanism are presented in Figure 1 and are listed as follows: 1. Initiation or Respiration Process (the lungs provide the energy source); 2. Phonation Process (the vocal folds convert the energy into an audible sound); 3. The Oro-nasal Process (the soft palate distributes the audible sound into the oral cavity or nasal cavity); 4. Articulation Process (the organs of speech transform the sound into an intelligible speech sound)."
-                },
-                {
-                  "p": "Figure1. Speech Sound Production Processes (Extracted from Giegerich (1992))"
-                },
-                {
-                  "h": "3.2.1. Initiation or Respiration Process"
-                },
-                {
-                  "p": "The airstream provided by the lungs undergoes important modifications in the upper stages of the respiratory tract before it acquires the quality of a speech sound. The production of any speech sound starts when the air escapes from the lungs which serve as an energy source. It then, passes through the trachea (wind pipe). The lungs consist of spongy material that are filled with air when we inhale. The lungs are located in the thoracic cavity. Speech sounds require a pulmonic (lung) air stream for their production, the air stream used for speech in English is always egressive, that is, moving out of the lungs and up the trachea. Some languages have sounds in which the air stream takes the opposite (ingressive) direction. In English, speech sounds are initiated by a pulmonic egressive air stream."
-                },
-                {
-                  "p": "Figure 2. The Respiratory System"
-                },
-                {
-                  "h": "3.2.1.1. Describing Airstreams"
-                },
-                {
-                  "p": "As we have seen in earlier units, airflow is crucially important for speech. An airstream mechanism is how air is set into motion for speech to occur. By far the most common airstream mechanism in the languages of the world is the outward flow of air from the lungs. The technical term for this type of airstream is pulmonic egressive; ‘pulmonic’ refers to the lungs and ‘egressive’ means that air flows out of the body. This outward flow happens because muscular activity contracts the ribcage, thereby compressing the lungs and thorax, which causes the air inside the lungs to be under higher pressure than in the surrounding air. As always, air flows from an area of higher pressure to an area of lower pressure. The other type of airstream mechanism that we considered above is termed pulmonic ingressive. The lungs are still responsible for the movement of air, but this time the air flows into the body. This happens because muscular activity lifts the ribcage, allowing the lungs to expand, and creating a lower pressure inside the lungs than in the air outside the body. As you can see, then, there are two things that we need to name when describing an airstream mechanism. Firstly, we need to describe the part of the body that causes the movement of air. This part of the body is called the initiator, which is the lungs in the two airstreams we have looked at so far. Next, we need to describe the direction of airflow in relation to the body, which can be inwards (ingressive) or outwards (egressive)."
-                },
-                {
-                  "p": "a- Non-Pulmonic Airstreams"
-                },
-                {
-                  "p": "It may surprise you to learn that airstreams other than pulmonic airstreams can be used to produce speech. These can be referred to as non-pulmonic airstreams. Although they are not used to create meaning in English, they may be used in other contexts and are used to produce meaningful speech sounds in other languages. They exist in about 13 per cent of languages and are quite common in languages in Africa and Asia, although less so in Europe. A second type of mechanism is that which produces ejective sounds. They are produced by a closed glottis forcing air pressure in the mouth and a sharp sound is produced when the air is released suddenly. Ejectives are found in many American Indian and African languages such as Hausa, Nama in Namibia, Sandawe in Tanzania, and Amharic in Ethiopia. In contrast to the first two mechanisms, the third and fourth mechanisms both produce ingressive sounds. The third mechanism produces clicks by air being sucked into the mouth. Clicks are a common feature of Southern Bantu languages like Xhosa and Zulu, and other languages spoken by the Bushmen and Khoikhoi (Fromkin et al, 2003). The fourth mechanism produces implosive sounds when air is drawn from the mouth into the throat. Implosive sounds are found in American -Indian, African, Indian, and Pakistani languages."
-                },
-                {
-                  "p": "Airstream Mechanism Airflow Initiator Airflow Direction Language"
-                },
-                {
-                  "p": "Pulmonic Egressive Lungs Outwards Most Languages"
-                },
-                {
-                  "p": "Velaric Ingressive Velum Inwards Zulu (South Africa)"
-                },
-                {
-                  "p": "Glottalic Egressive Glottis outwards Navajo (North America)"
-                },
-                {
-                  "p": "Glottalic Ingressive Glottis Inwards Sindhi (India)"
-                },
-                {
-                  "h": "3.2.2. Phonation Process"
-                },
-                {
-                  "p": "The airflow passes from the lungs into the vocal tract and then to the larynx (voice box). In the larynx, some of the essential features of the sound production take place as they contain the vocal folds (vocal cords). The laryngeal aperture (or space) between the vocal folds is called the glottis. Clark and Yallop (1992) characterise the glottal opening as being approximately 17 to 22 mm long in males and about 11 to 16 mm long in females. The vocal folds play a crucial role in"
-                },
-                {
-                  "p": "one of the most important phonetic processes, which is that of voicing. They can be brought into a variety of different positions, thus altering the shape of the glottis."
-                },
-                {
-                  "p": "a- Closed glottis: The vocal folds can be firmly pressed together so that no air can pass between them. The speech sound produced from this closure of the glottis is called the glottal stop [ʔ]"
-                },
-                {
-                  "p": "b- Narrow glottis: A small gap is left between the vocal folds, so that when the airstream is forced between them, they vibrate and produce voice. Sounds produced with type of phonation are called voiced sounds, e.g., [b], [d], [z]"
-                },
-                {
-                  "p": "c- Open glottis: When the vocal folds are wide apart, the airstream passes between them freely, meaning that the vocal folds do not vibrate. This position is set for breathing, so that air can pass in and out of the lungs unimpeded. Sounds produced with type of phonation are called voiceless sounds, e.g., [p], [t], [s]"
-                },
-                {
-                  "p": "Open Glottis"
-                },
-                {
-                  "p": "Narrow Glottis"
-                },
-                {
-                  "h": "3.2.3. The Oro-nasal Process (Resonation)"
-                },
-                {
-                  "p": "The next stage in sound production involves the airflow in the upper vocal tract and the configuration of the cavities through which it passes once it has left the larynx. The pharynx functions as an air passage during breathing, and it branches into two cavities that act as resonators"
-                },
-                {
-                  "p": "for the upward airflow: the oral cavity and the nasal cavity. The soft palate (velum) plays a significant role in the pharynx because it is the organ that directs the airflow into either of the two cavities."
-                },
-                {
-                  "p": "a- Raised soft palate: If the soft palate is raised, it closes the entrance to the nasal cavity and directs the air through the oral cavity (mouth) to produce oral sounds (see Figure 3 (a))."
-                },
-                {
-                  "p": "b- Lowered soft palate"
-                },
-                {
-                  "p": "If the soft palate is lowered, the airflow is directed through both cavities, escaping through the nostrils and mouth at the same time. During this pattern of airflow, the sounds produced are defined as nasal sounds (see Figure 3 (b))."
-                },
-                {
-                  "p": "Figure 3. The production of oral and nasal sounds"
-                },
-                {
-                  "h": "3.2.4. Articulation Process"
-                },
-                {
-                  "p": "After the initiation and phonation processes in the larynx and the pharynx, the audible sound is formed into a concrete sound with the help of the organs of speech (articulators) situated in the oral cavity. The main organs of speech are illustrated in Figure 4 and are briefly described below. The most important and flexible of all the organs of speech is the tongue, which is situated in the oral cavity and makes the greatest contribution to the articulation process. Gimson and Cruttenden (2008: 14) characterise it as “capable of assuming a great many varieties of positions of articulation for both vowels and consonants”."
-                },
-                {
-                  "p": "Figure 4: Parts of the Tongue"
-                },
-                {
-                  "p": "- The Tip: The end-point, or part of the tongue that is nearest to the front teeth. - The Blade: refers to the part of the tongue just next to the tip. - The front: includes the section between the back of the tongue and the blade. Consonant sounds produced with the front of the tongue rising towards the hard palate are called palatal sounds. - The back: is the rear part near the roof. It is the base of the tongue, where it is attached to the rear end of the lower jaw The tongue comes into contact with several other articulators, which are either flexible and mobile or are stable and immobile. The lips (upper and lower) are quite mobile and may be shut or held apart to give a shape to the oral cavity. The upper teeth and alveolar ridge (located behind the upper teeth) are stable (immobile) articulators, while the lower teeth and lower jaw are mobile. Many organs of speech are located in the upper part of the oral cavity, a region deemed the roof of the mouth (see Figure 4) by Gimson and Cruttenden (2008, p.13)."
-                },
-                {
-                  "p": "The Palate is a smooth curved surface in the upper part of the mouth and consists of different parts: - The Alveolar Ridge: the bony prominence immediately behind the upper teeth. - The Hard Palate: The arched immobile bony structure, which forms the roof of the mouth, and located immediately behind the alveolar ridge - The Velum: Also known as the soft palate; it is a tissue at the back of the roof of the mouth. The velum can be lowered to allow airflow through the nose, or raised to seal off the nasal cavity. - The Uvula: A fleshy extension at the back of the soft palate, which hangs above the throat. The pendent fleshy lobe in the middle of the posterior border of the soft palate."
-                },
-                {
-                  "p": "Figure 5. Organs of speech (Gimson and Cruttenden, 2008: 13)"
-                },
-                {
-                  "p": "From this discussion, we can see that numerous organs of articulation or articulators are involved either actively or passively in the production of speech, thus are referred to as active or passive (see Roach 2009a). The organs of speech are summarized in Table 1."
-                },
-                {
-                  "p": "Active (flexible) organs of speech (because they can be moved into contact with other articulators) the lungs the upper lip the vocal folds the lower lip the tongue the lower jaw the soft palate (velum) the lower teeth the uvula"
-                },
-                {
-                  "p": "Passive (stable) organs of speech (because they are stable (immobile) in sound production and their most important function is to act as the place of an articulatory stricture) the upper teeth the pharynx the alveolar ridge the larynx the hard palate Table 1. The passive and active articulators"
-                }
-              ]
-            },
-            {
-              "heading": "Active and Passive Articulators",
-              "blocks": [
-                {
-                  "p": "Active and Passive Articulators"
-                },
-                {
-                  "h": "Introduction:"
-                },
-                {
-                  "p": "A closer look at the vocal tract below shows that the production of one single consonant in any natural language involves an interaction between a set of speech organs. In phonetics realm, specialists distinguish between diametrically two distinct, yet interrelated, groups of organs. Some organs are termed Active Articulators whereas other organs are termed Passive Articulators."
-                },
-                {
-                  "p": "Active Articulators are the movable parts of the vocal tract and most of them are parts of the lower jaw. The lower lip and lower teeth are, unequivocally, the most visible organs in the vocal tract, as opposed to the uvula. The latter is a tiny egg-like organ and it can been seen when you open your"
-                },
-                {
-                  "p": "mouth and look at the mirror. Conversely, Passive Articulators are characteristically fixed and are parts of the upper jaw. Alveolar ridge (hard palate) and soft palate are two passive articulators which form the so called Roof of the Mouth"
-                },
-                {
-                  "p": "Figure 1. Active and Passive Articulators"
-                },
-                {
-                  "p": "Of all the Articulators involved in speech production, the tongue seems to be the most active articulator in the vocal tract. It is the most important articulator because it is involved in the production of most consonants. Ashby (2011) points out that the tongue consists of six main parts. As you open your mouth, it is easy to see the two visible parts of your tongue, namely the Tip (or Apex), and Blade, as shown in Figure 2above. When you push your tongue a little bit forward, you can also see the Front part of your tongue. The last three parts of the tongue, Center, Back and Root, are the least visible parts"
-                },
-                {
-                  "p": "of the tongue and are usually involved in the production of sounds like /g/ and /k/. In some introductory books, the Back part is also termed Dorsum (Crystal, 2008)"
-                },
-                {
-                  "p": "Figure 2. Vocal Tract showing the Six Parts of the Tongue."
-                }
-              ]
-            }
+          "text": [
+            "## 3. Vowels\nA vowel is a voiced sound made with no blockage of the air. We describe it by tongue height, tongue position (front, central, back) and lip shape.\n## The vowel chart (12 pure vowels)\nHeight|Front|Central|Back\nClose|iː, ɪ||uː, ʊ\nMid|e|ɜː, ə|ɔː\nOpen|æ|ʌ|ɒ, ɑː\n## Long and short\nLong|Word|Short|Word\niː|see|ɪ|sit\nɑː|car|e|bed\nɔː|saw|æ|cat\nuː|too|ʌ|cup\nɜː|bird|ɒ|hot\n||ʊ|put\n||ə|about\n## Diphthongs & Triphthongs\nA diphthong is a glide from one vowel to another in the same syllable. There are 8.\nSymbol|Word|Group\neɪ|day|closing, to /ɪ/\naɪ|my|closing, to /ɪ/\nɔɪ|boy|closing, to /ɪ/\nəʊ|go|closing, to /ʊ/\naʊ|now|closing, to /ʊ/\nɪə|near|centring, to /ə/\neə|hair|centring, to /ə/\nʊə|tour|centring, to /ə/\nA triphthong = closing diphthong + /ə/.\nTriphthong|Word\neɪə|player\naɪə|fire\nɔɪə|royal\nəʊə|lower\naʊə|power\n## Cardinal vowels\nDaniel Jones’s reference points, not the vowels of one language.\nPrimary 8: i, e, ɛ, a, ɑ, ɔ, o, u"
           ],
-          "cheat": [
-            "The processes involved in producing speech sounds, including respiration, phonation, oro-nasal processes, and articulation.",
-            "The supplied first-year course document covers both first- and second-semester material but does not label the semester allocation of individual sections."
-          ],
-          "practice": [
-            {
-              "question": "Explain the main concepts covered in speech production mechanism.",
-              "term": "Speech Production Mechanism",
-              "definition": "The processes involved in producing speech sounds, including respiration, phonation, oro-nasal processes, and articulation.",
-              "example": "Use an example from the corresponding course section."
-            },
-            {
-              "question": "Give a clear explanation of one key distinction or classification in speech production mechanism.",
-              "term": "Key distinction or classification",
-              "definition": "State the distinction using the terminology in the course section.",
-              "example": "Use the relevant examples from the course section."
-            }
-          ],
-          "placementNote": "The course objectives state that this first-year document covers material from both semesters, but it does not identify the semester for each unit. This unit is included provisionally and must be checked against the instructor's S1 programme.",
-          "aids": [
-            {
-              "memoryTip": "A useful order cue for the four production processes is I–P–O–A: Initiation, Phonation, Oro-nasal process, Articulation."
-            }
-          ],
-          "displayType": "Section"
+          "trick": [
+            "Two dots ː means long.",
+            "8 diphthongs: 5 closing + 3 centring."
+          ]
         },
         {
-          "id": "phonetics-04",
+          "id": "s1-ph-4",
           "lectureNumber": 4,
-          "title": "Writing and Pronunciation",
-          "tag": "PHONETICS · SEMESTER PLACEMENT TO VERIFY",
-          "summary": "The relationship between English spelling and pronunciation, including sound-letter relationships and homophones.",
+          "title": "Consonants",
+          "tag": "LESSON",
+          "summary": "",
           "semester": "1",
+          "sections": [],
+          "cheat": [],
+          "practice": [],
+          "pages": [],
           "section": "Phonetics",
-          "verbatim": true,
-          "sections": [
-            {
-              "heading": "Writing and Pronunciation",
-              "blocks": [
-                {
-                  "h": "4. WRITING AND PRONUNCIATION"
-                },
-                {
-                  "h": "4.1. Letters and Sounds"
-                },
-                {
-                  "p": "Some languages represent sounds more consistently in their spelling systems than others. In some languages, like Italian, a word’s spelling corresponds more or less exactly to its pronunciation. In Italian, the word for book is libro, and leg is gamba, where all the letters are pronounced with a fairly consistent value (although even here there is not a strict, one-to-one correspondence of sound and letter). However, this letter-to-sound consistency is less the case in English, as we can see just by looking at the two following words. The &lt;b&gt; in ‘book’ can be silent in other words like ‘debt’; the &lt;oo&gt; makes a different sound in ‘food’ in most accents; and the &lt;k&gt; can be silent in words like ‘knight’. Similarly, for ‘leg’, the &lt;l&gt; can be silent in words like ‘calf’; the &lt;e&gt; can make a different sound in words like ‘pretty’; and the &lt;g&gt; can make a different sound in words like ‘George’. Because the English language has been influenced by many other languages throughout its history, and because all languages change over time, the English spelling system is not always a good guide to pronunciation. Of course, English words usually give a fair indication of at least part of a word’s pronunciation, which is why we can read aloud words that are new to us, but there are also many inconsistencies. Note that angled brackets &lt; &gt; surround letters."
-                },
-                {
-                  "h": "4.1.1. Many Sounds to one Letter"
-                },
-                {
-                  "p": "Let us have a look at the following list of words. Focus on the letter &lt;c&gt; in each one. What sound does the &lt;c&gt; represent in each word? Face cherub control duck much city In ‘face’ and ‘city’ the &lt;c&gt; represents a sound like that at the start of ‘sun’. In ‘duck’ and ‘control’ it represents a different sound, like that at the start of ‘kitchen’. In ‘cherub’ and ‘much’ it is joined by &lt;h&gt; to make yet a third sound, like that at the start and end of ‘church’. The same letter can therefore represent different sounds in different words."
-                },
-                {
-                  "h": "4.1.2. Many Letters to one Sound"
-                },
-                {
-                  "p": "Now let us think about the opposite situation: how one sound can be represented by several different letters or combinations of letters."
-                },
-                {
-                  "p": "a) Think about the sound made by the word ‘I’ (the pronoun referring to ‘me’). b) Now think of several other words containing the same sound as the word ‘I’, and see how that sound is spelt in each case."
-                },
-                {
-                  "p": "Comment: Words might include ‘pie’, ‘cry’, ‘nine’, ‘high’, ‘buy’, ‘Tyne’. Note that they are all spelt differently from ‘I’, even though they contain the same sound. In particular, the word ‘eye’ sounds identical to ‘I’, but is spelt differently. So, we have seen that one complication of English spelling is that sounds and letters do not have a one-to-one correspondence. The same letter can represent different sounds, and the same sound can be represented by many different letters, and letter combinations, in different words."
-                },
-                {
-                  "h": "4.1.3. Silent and Double Letters"
-                },
-                {
-                  "p": "Many English words also include silent letters in their spelling, as we suggested above. Words like ‘knight’ have a silent &lt;k&gt; and start with the same sound as ‘Nan’, rather than with the same sound as ‘king’. Words like ‘psychology’ and ‘pterodactyl’ have a silent &lt;p&gt; at the start, and many other letters can be silent. In addition, many English words contain double letters, and we will now think about how these are pronounced. Let us think about the following words that contain double letters. Say each of the words below. When you come to the part of each word represented by the double letters, listen carefully and work out if you hear two of the same sound. You may like to practise this with someone else and try to work out what you hear."
-                },
-                {
-                  "p": "letter summer winner apple rubber offer"
-                },
-                {
-                  "p": "In each case, the double letter only corresponds to one sound within the word (double letters can actually affect the way the previous vowel is pronounced, but this is not important to the current point). Again, we can see that there is no direct match between spelling and sound. Speech is a continuous and dynamic process, but, for convenience, we can think about splitting it up into smaller sections consisting of individual sounds. Think about the words ‘dog’ and ‘cat’. Each of these contains three letters and also three sounds or segments. The sounds into which each word can be divided are as follows:"
-                },
-                {
-                  "p": "‘dog’: d as in ‘doughnut’, o as in ‘off’, and g as in ‘goat’."
-                },
-                {
-                  "p": "‘cat’: c as in ‘camel’, a as in ‘and’, and t as in ‘table’."
-                },
-                {
-                  "p": "As we have just seen in the previous section, however, spelling can be misleading, as there is not always a simple match between sounds and letters."
-                },
-                {
-                  "p": "Here is a list of common letter combinations with silent letters."
-                },
-                {
-                  "p": "Silent B – B is not pronounced when following M at the end of a word: climb-crumb-dumb-comb. Silent C – C is not pronounced in the ending «scle» – muscle. Silent D – D is not pronounced in the following common words: handkerchief-sandwich- Wednesday. Silent E – E is not pronounced at the end of words and usually makes the vowel long: hope-drive- gave-write-site. Silent G – G is not often pronounced when followed by an N: champagne-foreign-sign-feign. Silent GH – GH is not pronounced before T and at the end of many words: thought-through- daughter-light-might-right-fightweigh. Silent H – H is not pronounced when following W: whatwhen-where-whether-why. H is not pronounced at the beginning of many words. Use the article «an» with unvoiced H. Here are some of the most common: hour-honest-honour-heir-herb. Pronounced H – H is pronounced at the beginning of these common words. Use the article «a» with voiced H: hill-history-height-happy-hangover. Silent K – K is not pronounced when followed by N at the beginning of a word: knife-knee-know- knock-knowledge. Silent L – L is often not pronounced before L, D, F, M, K: calm-half-salmon-talk-balk-would- should. Silent N – N is not pronounced following M at the end of a word: autumn-hymn. Silent P – P is not pronounced at the beginning of many words using the suffix “psych” and “pneu”: psychiatrist-pneumonia psychotherapy-psychotic. Silent S – S is not pronounced before L in the following words: island-isle. Silent T – T is not pronounced in these common words: castle-Christmas-fasten-listen-often- whistle-thistle. Silent U – U is not pronounced after G and before a vowel: guess-guidance-guitar-guest. Silent W – W is not pronounced at the beginning of a word followed by an R: wrap-write-wrong. W is not pronounced with these three pronouns: who-whose-whom."
-                },
-                {
-                  "h": "4.1.4. Homophones"
-                },
-                {
-                  "p": "Another example of how the orthographic (spelling) and sound levels are separate comes from the existence of homographs and homophones. Homographs are words that sound different but are spelt the same. Homophones, on the other hand, are words that sound the same but are spelt differently. For example, ‘dough’ and ‘doe’, and ‘cue’ and ‘queue’ are homophones for all English speakers. There are other cases, however, where a person’s accent will determine whether a pair of words are homophones or not. It can sometimes be difficult to remember the meanings of homophone and homograph, and sometimes students get them confused, but knowing the origins of these words can help. Homo- comes from the Greek, meaning ‘the same’. ‘graph’ is also from the Greek, meaning ‘writing’ (as in autograph), as is ‘phone’, which means ‘sound’ (as in telephone and phonetics). So, words that are homographs have the same writing (spelling), and words that are homophones have the same sound."
-                },
-                {
-                  "h": "Activity one"
-                },
-                {
-                  "p": "Each of the words below contains three letters, but how many sounds are there in each word? Take each word and try to break it down into the smallest parts possible, then count how many parts there are. Remember that we are thinking about the way the word sounds, not how it is spelt."
-                },
-                {
-                  "p": "Word Number of letters Number of sounds Lie The Eye Owe Emu Fox Pit Try"
-                },
-                {
-                  "p": "‘Owe’ and ‘eye’ both have only one sound. You may disagree, as you can feel your mouth moving somewhat, but these words do only contain one sound. ‘Lie’ and ‘the’ both have two sounds; ‘pit’ and ‘try’ have three. ‘Emu’ has four for some speakers, but three if you do not pronounce a sound like that at the start of ‘yogurt’ after the ‘m’ sound. ‘Fox’ also has four sounds, as the &lt;x&gt; letter represents two sounds: a sound like that at the start of ‘kite’, followed by one like that at the start of ‘socks’. In fact, if we think about the sounds at the end of ‘fox’ and ‘socks’, we can hear they are the same, even though the spelling is different."
-                },
-                {
-                  "h": "Activity Two"
-                },
-                {
-                  "p": "Now let us look at these words. First of all, count the letters, and then try to work out how many sounds each word contains."
-                },
-                {
-                  "p": "Word Number of letters Number of sounds Tough Bud Beige Cup"
-                },
-                {
-                  "p": "Love Ox Buff"
-                },
-                {
-                  "p": "Hopefully, you have found that all these words contain three sounds, despite containing between two and five letters. For example, the &lt;gh&gt; at the end of ‘tough’ represents only a single sound, as does &lt;ff&gt; at the end of ‘buff’. &lt;e&gt; at the end of ‘love’ does not represent a sound at all. As we can see, the number of written letters in a word does not always tell us how many sounds a word contains. Therefore, when thinking about phonetics, it will be very important not to think about the spelling of a word when we want to think about its sounds. We have seen in the previous exercises that spelling and sound are separate. In fact, we can think of them as two separate levels for analysis. The technical term for the level of spelling is the orthographic level. The technical name for the sound level is the phonetic or phonemic level."
-                },
-                {
-                  "h": "Activity Three"
-                },
-                {
-                  "p": "Find the correct homophones in the following sentences"
-                },
-                {
-                  "p": "1. This is the number before nine and the past of ‘to eat.’ 2. This is to look at someone in a rude way and what you climb when you want to go to bed. 3. Something is this when it is easy to understand or clear and it is a thing that we can travel by. 4. Which word is missing: ‘I go _________________ bed at ten usually’ and the number after one. 5. The past of something you do at a candle and the colour of the sky. 6. When this happens you get wet and a King or Queen does this. 7. A word that you can sometimes use instead of ‘very’ and something you do when you make clothes. 8. Another word for ‘appear’ and a thing that your clothes have. 9. We do this when we get very old and it is to change the color of your hair for example. 10. “To_________ or not to _____________” – Shakespearean quote and an insect that flies. 11. The number after three and the word missing from this sentence: ‘I have been here_____________ four years. 12. A football player does this if he hurts another player deliberately and another word for hens."
-                },
-                {
-                  "p": "13. The opposite of ‘yes’ and the missing word in the sentence: ‘You __ a lot of English.” 14. Another word for ‘stories’ and some animals have them. 15. A store has these when things are half price and something you do in a boat. 16. We see with this and a pronoun. 17. This is a state when there is no fighting and the word missing in this sentence: ”May I have a ___________ of cake please?” 18. The missing word in this sentence: ‘I am in _________ of you; I really, really admire you and the missing word in this sentence: ‘Would you like tea_____ coffee?” 19. A short word for hello and the opposite of low."
-                },
-                {
-                  "h": "Activity Four"
-                },
-                {
-                  "p": "Find the correct homophones in the following text:"
-                },
-                {
-                  "p": "I live in a town near the see. It is a very quiet town; knot a lot happens."
-                },
-                {
-                  "p": "…………………………………………………………………………………………………….."
-                },
-                {
-                  "p": "There is a big church in the middle of the town and every Sundae you can here"
-                },
-                {
-                  "p": "…………………………………………………………………………………………………….."
-                },
-                {
-                  "p": "the peel of the church bells. There is a busy key near the town."
-                },
-                {
-                  "p": "…………………………………………………………………………………………………….."
-                },
-                {
-                  "p": "This is a grate sauce of employment four hour town. My father and brother work there."
-                },
-                {
-                  "p": "…………………………………………………………………………………………………….."
-                },
-                {
-                  "p": "They love two work in the fresh air. It hardly ever reigns in our town."
-                },
-                {
-                  "p": "…………………………………………………………………………………………………….."
-                },
-                {
-                  "p": "The whether is actually very nice most of the year round."
-                },
-                {
-                  "p": "…………………………………………………………………………………………………….."
-                },
-                {
-                  "p": "We don’t get much snow but we do get a lot of son during the summer."
-                },
-                {
-                  "p": "……………………………………………………………………………………………………."
-                },
-                {
-                  "p": "People are very happy hear. I never want to leave."
-                },
-                {
-                  "h": "Activity Five"
-                },
-                {
-                  "p": "(Extracted from Mark Hancock, 2012)"
-                },
-                {
-                  "p": "Activity 6"
-                },
-                {
-                  "p": "Provide the correct pronunciation of the final ‘ed’ in the following regular verbs: parked, divided, arrived, sneezed, started, washed, watched, frightened, married needed, walked, shouted, hurried, roomed, ruined, reminded, remembered, talked"
-                },
-                {
-                  "p": "/d/ /t/ /ɪd/"
-                }
-              ]
-            }
+          "text": [
+            "## 4. Consonants\nA consonant is made when the air is blocked or narrowed. We describe it with 3 questions: voicing, place and manner.\n## A) Voicing\n– Voiceless: p, t, k, f, θ, s, ʃ, h, tʃ\n– Voiced: b, d, g, v, ð, z, ʒ, dʒ, m, n, ŋ, l, r, w, j\nTest: touch your throat and say /sss/ then /zzz/.\n## B) Place of articulation\nPlace|Organs used|Sounds\nBilabial|both lips|p b m\nLabiodental|lower lip + upper teeth|f v\nDental|tongue tip + teeth|θ ð\nAlveolar|tongue + alveolar ridge|t d s z n l\nPost-alveolar|just behind the ridge|ʃ ʒ tʃ dʒ r\nPalatal|tongue + hard palate|j\nVelar|back of tongue + velum|k g ŋ\nLabial-velar|lips + velum|w\nGlottal|the glottis|h\n## Manner of Articulation\nManner|What happens to the air|Sounds\nPlosive|complete block, then release|p b t d k g\nFricative|narrow gap, friction noise|f v θ ð s z ʃ ʒ h\nAffricate|block, then friction|tʃ dʒ\nNasal|air goes through the nose|m n ŋ\nLateral|air passes round the sides|l\nApproximant|organs come close, no friction|r j w\n## Examples\nSound|Word|Sound|Word|Sound|Word\np|pen|f|fan|m|man\nb|bad|v|van|n|no\nt|tea|θ|think|ŋ|sing\nd|did|ð|this|l|leg\nk|cat|s|see|r|red\ng|go|z|zoo|j|yes\ntʃ|chair|ʃ|she|w|we\ndʒ|jam|ʒ|vision|h|hat\n## How to describe a sound\n/p/ = voiceless bilabial plosive\n/z/ = voiced alveolar fricative"
           ],
-          "cheat": [
-            "The relationship between English spelling and pronunciation, including sound-letter relationships and homophones.",
-            "The supplied first-year course document covers both first- and second-semester material but does not label the semester allocation of individual sections."
-          ],
-          "practice": [
-            {
-              "question": "Explain the main concepts covered in writing and pronunciation.",
-              "term": "Writing and Pronunciation",
-              "definition": "The relationship between English spelling and pronunciation, including sound-letter relationships and homophones.",
-              "example": "Use an example from the corresponding course section."
-            },
-            {
-              "question": "Give a clear explanation of one key distinction or classification in writing and pronunciation.",
-              "term": "Key distinction or classification",
-              "definition": "State the distinction using the terminology in the course section.",
-              "example": "Use the relevant examples from the course section."
-            }
-          ],
-          "placementNote": "The course objectives state that this first-year document covers material from both semesters, but it does not identify the semester for each unit. This unit is included provisionally and must be checked against the instructor's S1 programme.",
-          "displayType": "Section"
+          "trick": [
+            "Describe in this order: Voicing, Place, Manner (“VPM”).",
+            "Hand on throat: buzz = voiced."
+          ]
         },
         {
-          "id": "phonetics-05",
+          "id": "s1-ph-5",
           "lectureNumber": 5,
-          "title": "The International Phonetic Alphabet and Transcription",
-          "tag": "PHONETICS · SEMESTER PLACEMENT TO VERIFY",
-          "summary": "The English phonemic chart, sound classes, and phonetic transcription using the International Phonetic Alphabet.",
+          "title": "Stress",
+          "tag": "LESSON",
+          "summary": "",
           "semester": "1",
+          "sections": [],
+          "cheat": [],
+          "practice": [],
+          "pages": [],
           "section": "Phonetics",
-          "verbatim": true,
-          "sections": [
-            {
-              "heading": "The International Phonetic Alphabet and Transcription",
-              "blocks": [
-                {
-                  "h": "5. THE INTERNATIONAL PHONETIC ALPHABET AND TRANSCRIPTION"
-                },
-                {
-                  "h": "5.1. The English Phonemic Chart"
-                },
-                {
-                  "p": "Articulatory phonetics deals not only with the organs of speech but also with the categorisation and classification of the production features of phones. An extensive knowledge of how concrete vowels and consonants are articulated by particular organs of speech is essential for successful articulation. There are 44 phonemes in English. The English Phonemic Chart, as presented by Underhill (1994) and given in Table 2, exhibits clear sets of vowels (monophthongs and diphthongs), consonants, and sonorants."
-                },
-                {
-                  "p": "Table 2. The English Phonemic Chart"
-                },
-                {
-                  "p": "The symbols for the English phonemic chart have been compiled from the International Phonetic Alphabet (IPA) devised by International Phonetic Association (also abbreviated IPA). The association was established in 1886, and since then, it has been functioning as the major as well as the oldest representative organisation for world phoneticians. The association’s mission"
-                },
-                {
-                  "p": "is to promote the scientific study of phonetics by providing phoneticians worldwide with a notational standard for the phonetic representation of all languages, i.e. the IPA. The alphabet The term transcription refers to the process and “the methods of writing down speech sounds in a systematic and consistent way” (Crystal 2008: 490). Each sound must be identified and written in an appropriate symbol. Principally, there are two kinds of transcription: phonemic and phonetic transcription. Phonemic transcription gives only a basic idea of the sounds, and is thus often termed as broad transcription. It uses the 44 English phonemic symbols and does not show any phonetic details of the sounds. The symbols are enclosed in slashes / /, e.g. /t/; /taɪp/. Phonetic transcription has a high degree of accuracy and shows a lot of articulatory and auditory details. It is often termed as the narrow transcription or transcription proper because it aims to represent actual speech sounds in the narrowest sense and uses additional diacritics. The symbols are therefore enclosed in square brackets [ ]. For example, [th] means that /t/ is aspirated, and [spiːd̥] means that /d/ is a bit devoiced at final position."
-                },
-                {
-                  "h": "5.2. Sound Classes: Vowels and Consonants"
-                },
-                {
-                  "p": "Speech sounds are generally divided into two classes: vowels and consonants. Vowels are produced with a comparatively open vocal tract for the airflow to pass unimpeded. As a result, vowels are considered to be open sounds, whereas consonants are produced with a certain constriction in the vocal tract. Roach (2009a) gives the following characterisation of the sounds:"
-                },
-                {
-                  "p": "Vowels are the class of sounds that are associated with the least obstruction to the flow of air during their production. Consonants are the class of sounds that are associated with obstructed airflow through the vocal tract during their production."
-                },
-                {
-                  "h": "5.2.1. Vowel Sounds"
-                },
-                {
-                  "p": "Vowels can also be distinguished from consonants as they display a different acoustic energy: vowels are highly resonant and intense and have greater sonority than do consonants. Vowels also have the function to be syllabic (a syllable can contain a minimum of one vowel), while consonants are units that function at the margins of syllables, either singly or in clusters, and are optional. Vowels typically involve the vibration of vocal folds, so they are voiced, while consonants split into voiced and voiceless forms."
-                },
-                {
-                  "p": "A special set of consonants that demonstrate reduced levels of obstructed airflow during their production are called sonorants. According to Roach (2009) Sonorants are sounds that are voiced and do not cause sufficient obstruction to the airflow to prevent normal voicing from continuing. Thus, the manners of articulation can be put into two major groups, obtruents and sonorants. The obstruents are plosives, fricatives and affricates, all sounds with a high degree of obstruction. Obstruents usually come in pairs, one voiceless, one voiced, e.g. [p/b, t/d]. Sonorants have much less obstruction and are all voiced and therefore more sonorous. They include nasals, the lateral, and approximants."
-                },
-                {
-                  "p": "A list of the 20 vowel sounds in English with word examples is given in Table 3:"
-                },
-                {
-                  "p": "/ɪ/ as in sit /eɪ/ as in may /iː/ as in speak /aɪ/ as in kite /ʊ/ as in book /ɔɪ/ as in toy /uː/ as in tool /ɪə/ as in near /ʌ/ as in cup /eə/ as in dare /ɑː/ as in heart /ʊə/ as in cure /ɒ/ as in box /əʊ/ as in cold /ɔː/ as in door /aʊ/ as in mouth /e/ as in bed /æ/ as in cat /ɜː/ as in bird /ə/ as in ago"
-                },
-                {
-                  "p": "Table 3. Vowel Sounds"
-                },
-                {
-                  "h": "5.2.2. Consonant Sounds"
-                },
-                {
-                  "p": "A list of the 17 consonant sounds in English with word examples is given in Table 5:"
-                },
-                {
-                  "p": "/p/ as in pipe /z/ as in zoo /b/ as in be /θ/ as in think /t/ as in time /ð/ as in that /d/ as in do /ʃ/ as in sure"
-                },
-                {
-                  "p": "/k/ as in car /ʒ/ as in casual /ɡ/ as in go /tʃ/ as in church /f/ as in fine /dʒ/ as in gin /v/ as in vet /h/ as in hat /s/ as in sad"
-                },
-                {
-                  "p": "Table 4. Consonant Sounds"
-                },
-                {
-                  "p": "/m/ as in map /n/ as in nose /ŋ/ as in king /l/ as in love /r/ as in red /j/ as in yacht /w/ as in wet"
-                },
-                {
-                  "p": "Table 5. Sonorant Sounds"
-                },
-                {
-                  "p": "Activity one:"
-                },
-                {
-                  "p": "Transcribe the vowel phonemes in the following words:"
-                },
-                {
-                  "p": "Word Vowel Word Vowel Cup How Said Hear Sea Float Ash Foot Blow First Glance Dare Wash Pool Sign Cream Walk Pill"
-                },
-                {
-                  "p": "Activity two: Transcribe the consonant phonemes in the following words:"
-                },
-                {
-                  "p": "Word Consonant Word Consonant Fee The Too Palm Egg Thin Show View Chew Zoo Old Massage Hair Large"
-                },
-                {
-                  "p": "TRAINING Tongue Twister (1)"
-                },
-                {
-                  "p": "a. Red lorry, yellow lorry, red lorry, yellow lorry, red lorry, yellow lorry. b. When a twister twisting would twist him a twist, For twisting a twist three twists he will twist; But if one the twist untwists from the twist, The twist untwisting the twist."
-                },
-                {
-                  "p": "Tongue Twister (2)"
-                },
-                {
-                  "p": "a. She sells sea shells by the sea shore. The shells she sells are sea shells, I’m sure. For if she sells sea-shells on the sea-shore, then I’m sure she sells the sea-shore shells. b. Bill had a billboard and also a board bill. But the board bill bored Bill so That he sold the billboard to pay the board bill"
-                },
-                {
-                  "p": "(NOTE: at first the teacher reads the twisters slowly and if necessary, defines the sounds practiced. Then all students read together quite quickly one time. Then half of the group read it in turn as quickly as possible. The person who reads best is defined. The next twister is worked out in the same way but is read by the rest students. Two best twist readers read both twisters to choose the winner. The element of contest is used.)"
-                },
-                {
-                  "p": "2. Underline the word that does not rhyme with the others: go-so-no-do; cleared-heard-beard-feared; shoes-goes-nose-toes; great-seat-wait-gate; among-wrong-sung-begun; load-road-showed-board."
-                }
-              ]
-            }
+          "text": [
+            "## 5. Stress\nStress is the extra force on a syllable: it is louder, longer and often higher. In IPA we put ˈ before the stressed syllable.\n## Word stress: useful tendencies\n– 2-syllable nouns and adjectives: often the 1st (TAble, HAPpy).\n– Many 2-syllable verbs: the 2nd (reLAX, deCIDE).\n– -tion, -ic: the syllable before (inforMAtion).\n– -ity, -logy: third from the end (biOLogy).\n– -ee, -eer: on the ending (engiNEER).\n## Same spelling, different stress\nWord|Noun|Verb\nrecord|/ˈrekɔːd/|/rɪˈkɔːd/\npresent|/ˈpreznt/|/prɪˈzent/\npermit|/ˈpɜːmɪt/|/pəˈmɪt/\n## Sentence stress\nContent words (nouns, main verbs, adjectives, adverbs) are usually stressed. Function words (a, to, the, of) are usually weak, often with /ə/.\nI WANT to GO to the SHOP."
           ],
-          "cheat": [
-            "The English phonemic chart, sound classes, and phonetic transcription using the International Phonetic Alphabet.",
-            "The supplied first-year course document covers both first- and second-semester material but does not label the semester allocation of individual sections."
-          ],
-          "practice": [
-            {
-              "question": "Explain the main concepts covered in the international phonetic alphabet and transcription.",
-              "term": "The International Phonetic Alphabet and Transcription",
-              "definition": "The English phonemic chart, sound classes, and phonetic transcription using the International Phonetic Alphabet.",
-              "example": "Use an example from the corresponding course section."
-            },
-            {
-              "question": "Give a clear explanation of one key distinction or classification in the international phonetic alphabet and transcription.",
-              "term": "Key distinction or classification",
-              "definition": "State the distinction using the terminology in the course section.",
-              "example": "Use the relevant examples from the course section."
-            }
-          ],
-          "placementNote": "The course objectives state that this first-year document covers material from both semesters, but it does not identify the semester for each unit. This unit is included provisionally and must be checked against the instructor's S1 programme.",
-          "displayType": "Section"
+          "trick": [
+            "Noun first, verb second: REcord (noun), reCORD (verb)."
+          ]
         },
         {
-          "id": "phonetics-06",
+          "id": "s1-ph-6",
           "lectureNumber": 6,
-          "title": "Classification of Consonant Sounds",
-          "tag": "PHONETICS · SEMESTER PLACEMENT TO VERIFY",
-          "summary": "The classification of consonants by voicing, place of articulation, and manner of articulation.",
+          "title": "Intonation",
+          "tag": "LESSON",
+          "summary": "",
           "semester": "1",
+          "sections": [],
+          "cheat": [],
+          "practice": [],
+          "pages": [],
           "section": "Phonetics",
-          "verbatim": true,
-          "sections": [
-            {
-              "heading": "Classification of Consonant Sounds",
-              "blocks": [
-                {
-                  "h": "6. CLASSIFICATION OF CONSONANT SOUNDS"
-                },
-                {
-                  "h": "6.1. Consonant Sounds"
-                },
-                {
-                  "p": "Consonant sounds are made with obstruction of air at the level of the vocal tract. This obstruction may be complete or partial. Complete, when the two organs make a blockage so as the stream of air is compressed for a short time before it is released. Partial, when the two organs are sufficiently approaching each other to let the air escape through a narrowing they make. Thus, on the way out the air flow can be more or less obstructed, producing a consonant, or is simply modified, giving a vowel. If you pronounce the first sound of the word “paper” you close your mouth completely and that is the utmost obstruction, whereas if you pronounce the first sound of the word “after” the mouth is more open than normal, the air flows as freely as it possibly can. Consonants are often classified by being given a so-called VPM-label. VPM stands for Voicing, Place and Manner."
-                },
-                {
-                  "p": "- Voicing means that the vocal folds are used; if they are not, the sound is voiceless (note that vowels always imply the use of vocal folds). - Place of articulation is the place where the air flow will be more or less obstructed. - Manner is concerned with the nature of the obstruction."
-                },
-                {
-                  "h": "6.2. Voicing"
-                },
-                {
-                  "p": "All the consonants are sub-classified as either voiced or voiceless. At the phonation stage, the vocal folds are in tight contact for the production of voiced consonants, while the air for voiceless consonants passes through the glottis with vocal folds set apart. The larynx is in the neck, at a point commonly called Adam's apple. It is like a box, inside which are the vocal folds, two thick flaps of muscle. In a normal position, the vocal folds are apart and we say that the glottis is open (figure a). When the edges of the vocal folds touch each other, air passing through the glottis will usually cause vibration (figure b). This opening and closing is repeated regularly and gives what is called voicing."
-                },
-                {
-                  "p": "Figure (6): voicing. (Roach 1983:23, 25)"
-                },
-                {
-                  "p": "The only distinction between the first sounds of sue and zoo for example is that [s] is voiceless, [z] is voiced. The same goes for few and view, [f] is voiceless, [v] is voiced. If you now say [ssssszzzzzsssss] or [fffffvvvvvfffff] you can either hear the vibrations of the [zzzzz] or [vvvvv] by sticking your fingers into your ears, or you can feel them by touching the front of your larynx (the Adam’s Apple). This distinction is quite important in English, as there are many pairs of sounds that differ only in voicing. According to the force of articulation or energy with which they are articulated and perceived, consonants are subdivided into relatively strong (fortis) or relatively weak (lenis) (Roach, 2009: 28). English voiced consonants are lenis, whereas English voiceless consonants are fortis. The latter seem to be pronounced with a stronger muscular tension and breath force. For example, compare pow /paʊ/ and bough /baʊ/. The force of articulation is not easy to define and measure, however some phoneticians prefer to use the terms fortis and lenis rather than the terms voiceless and voiced."
-                },
-                {
-                  "p": "• In English the following consonants are voiced: b, d, g, v, ð, z, Ʒ, l, r, j, w, dƷ, m, n, ŋ • The following ones are unvoiced: p, t, k, f, Ɵ, s, ʃ, h, tʃ"
-                },
-                {
-                  "h": "6.3. Place of Articulation"
-                },
-                {
-                  "p": "As we saw above [p,t,k] are all voiceless, so there must be another way to distinguish between them, otherwise we would not be able to tell try apart from pry or cry, or pick from tick or kick . Apart from the behaviour of the vocal folds, sounds can also be distinguished as to where in the oral cavity they are articulated (i.e. where in the mouth there is most obstruction when they are pronounced)"
-                },
-                {
-                  "p": "Bilabial sounds are produced with the upper and lower lips pushed together /p/, /b/, /m/, /w/;"
-                },
-                {
-                  "p": "Labio-dental sounds are articulated with contact between the lower lip and the upper teeth /f/, /v/;"
-                },
-                {
-                  "p": "Dental sounds are generated with the tip of the tongue protruded between the lower and the upper teeth: /θ/, /ð/;"
-                },
-                {
-                  "p": "Alveolar sounds are made by advancing the tip of the tongue toward the alveolar ridge: /t/, /d/, /n/, /l/, /s/, /z/;"
-                },
-                {
-                  "p": "Palato-alveolar sounds are produced by raising the blade of the tongue toward the alveolar region: /ʃ/, /ʒ/, /tʃ/, /dʒ/;"
-                },
-                {
-                  "p": "Post-alveolar sound is made by upturning the tip of the tongue behind the alveolar ridge: /r/;"
-                },
-                {
-                  "p": "Palatal sounds are pronounced by advancing the blade of the tongue toward the highest part of the hard palate: /j/;"
-                },
-                {
-                  "p": "Velar sounds are made as the tongue body makes contact with the soft palate: /k/, /ɡ/, /ŋ/;"
-                },
-                {
-                  "p": "Glottal sound is produced by the narrowing of the glottis as the wall of the pharynx makes contact with the root of the tongue: /ʔ/, /h/."
-                },
-                {
-                  "h": "6.4. Manners of Articulation"
-                },
-                {
-                  "p": "We can now distinguish between English consonants from two points of view, that of voicing, and that of place. We can see that [b] and [t] are different in both respects, [b] is voiced and bilabial, and [t] is voiceless and alveolar. [p] differs from [b] only in being voiceless, as both are bilabial, and [p] differs from [t] only in being bilabial, as both are voiceless. There are still pairs of sounds where we cannot yet describe the difference of one from the other, e.g. [b, m]"
-                },
-                {
-                  "p": "(bend, mend) as both are voiced and bilabial, and [t, s] ton, son which both are voiceless and alveolar. As the examples show, we can however tell the words apart, and this is because the sounds are different in a way we have not yet discussed, and that is with respect to their manner of articulation. The manner of articulation has to do with the kind of obstruction the air meets on its way out, after it has passed the vocal folds. It may meet a complete closure (plosives), an almost complete closure (fricatives), or a smaller degree of closure (approximants), or the air might escape in more exceptional ways, around the sides of the tongue (laterals), or through the nasal cavity (nasals)."
-                },
-                {
-                  "p": "1. Plosives: / p, t, k, b, d, g, ʔ / (also called “stops”) 2. Fricatives: / f, v, θ, ð, s, z, ʃ, ʒ, h / 3. Affricates: / tʃ, dʒ / 4. Nasals: / m, n, ŋ / (also called “nasal stops”) 5. Lateral: / l / 6. Approximants: / w, j, r /"
-                },
-                {
-                  "h": "6.4.1. Plosives"
-                },
-                {
-                  "p": "Plosives are sounds in which there is a complete closure in the mouth, so that the air is blocked for a fraction of a second and then released with a small burst of sound, called a plosion (it sounds like a very small explosion). Plosives may be bilabial [p, b] e.g., park, bark, alveolar [t, d] tar, dark or velar [k, g] car, guard. There is a fourth kind of plosive, the glottal stop. The word football can be pronounced without interruption in the middle as in [fʊtbɔ:l] or with a complete closure of the glottis instead of [t]: [fʊʔbɔ:l]. In English a voiceless plosive that occurs at the beginning of a word and is followed by a vowel, is rather special in the sense that at the release of a plosion one can hear a slight puff of air (called aspiration) before the vowel is articulated. Hence in “pen “we hear [phen]. These aspirated voiceless plosives are not considered to be different sounds from unaspirated voiceless plosives from the point of view of how they function in the sound system. This difference, which can be clearly heard, is said to be phonetic."
-                },
-                {
-                  "h": "6.4.2. Fricatives"
-                },
-                {
-                  "p": "Fricatives have a closure which is not quite complete. This means that the air is not blocked at any point, and therefore there is no plosion. On the other hand the obstruction is big enough for the air to make a noise when it passes through it, because of the friction. This effect is similar to the wind whistling around the corner of a house. Fricatives may be labio-dental [f, v] wife, wives, dental [ð, Ɵ] breath, breathe, alveolar [s, z] sink, zinc, palato-alveolar [ʃ, Ʒ] nation, evasion, or glottal [h] help. [h] is a glottal fricative. As it has no closure anywhere else, and as all air passes between the vocal folds, this means that [h] is like aspiration unaccompanied by any obstruction."
-                },
-                {
-                  "h": "6.4.3. Affricates"
-                },
-                {
-                  "p": "Affricates are a combination of a plosive and a fricative. They begin like a plosive, with a complete closure, but instead of a plosion, they have a very slow release, moving backwards to a place where a friction can be heard (palato-alveolar). The two English affricates are both palato- alveolar, [tʃ] which is voiceless, chin, rich, and [dƷ] which is voiced, gin, ridge. The way an affricate resembles a plosive followed by a fricative is mirrored in the symbols. Both consist of a plosive symbol followed by a fricative one: [ t+ʃ], [d+Ʒ]."
-                },
-                {
-                  "h": "6.4.4. Nasals"
-                },
-                {
-                  "p": "Nasals resemble plosives, except that there is a complete closure in the mouth, but as the velum is lowered the air can escape through the nasal cavity. Though most sounds are produced with the velum raised, the normal position for the velum is lowered, as this is the position for breathing (your velum is probably lowered right now when you are reading this). The three English nasals are all voiced, and [m] is bilabial, ram, [n] is alveolar, ran, and [ŋ] velar, rang. In the section on places, the dotted line on the pictures of bilabial, alveolar, and velar articulations illustrate the three nasals."
-                },
-                {
-                  "h": "6.4.5. Laterals"
-                },
-                {
-                  "p": "Laterals are sounds where the air escapes around the sides of the tongue. There is only one lateral in English, [l], a voiced alveolar lateral. It occurs in two versions, the so called “clear l” before vowels, light, long, and the “dark l” in other cases, milk, ball. Words like little, lateral have one of each type. “Dark l” may be written with the symbol [ɫ]. “Clear l” is pronounced with the"
-                },
-                {
-                  "p": "top of the tongue raised, whereas for “dark l” it is the back of the tongue which is raised. Here again, as with aspirated and unaspirated voiceless plosives, even though “clear l” and “dark l” are phonetically different, they cannot be said to be different sounds from the point of view of how they function in the sound system. If you produce a “dark l” where usually you have a \"clear l\", for example at the beginning of the word long, your pronunciation will sound odd but nobody will understand a different word."
-                },
-                {
-                  "p": "Figure 7: clear and dark “l” (Thomas 1976:44)"
-                },
-                {
-                  "h": "6.4.6. Approximants"
-                },
-                {
-                  "p": "Approximants are sounds where the tongue only approaches the roof of the mouth, so that there is not enough obstruction to create any friction. English has three approximants, which are all voiced. [r] is alveolar, right, brown, sometimes called post-alveolar, because it is slightly further back that the other alveolar sounds [t,d,s,l]. [j] is a palatal approximant, use, youth, and [w] is a velar approximant, why, twin, square. [w] always has lip-rounding as well, and therefore it is sometimes called labio-velar."
-                },
-                {
-                  "p": "[r] only occurs before vowels in southern British English, whereas other accents, e.g. Scottish, Irish, and most American ones, also can have it after vowels. Therefore, those accents can make a distinction between e.g. saw and sore, which are pronounced exactly alike in southern British English."
-                },
-                {
-                  "h": "6.5. Table of the Consonants"
-                },
-                {
-                  "p": "The discussion on consonants above can be summarised in the table below (Roach 1983:52). A sound on the left side of a column is voiceless, one on the right side is voiced."
-                },
-                {
-                  "p": "PRACTICE 1"
-                },
-                {
-                  "p": "1- Circle the words that contain a bilabial plosive:"
-                },
-                {
-                  "p": "tomb, peace, bomb, rubber, supper, letter, order, done, bigger, tongue, daddy"
-                },
-                {
-                  "p": "2- Circle the words that contain an alveolar plosive:"
-                },
-                {
-                  "p": "bomb, utter, said, butter, rapid, organ, ton, built, glass, lacked, dirty, shirt, ride"
-                },
-                {
-                  "p": "3- Circle the words that contain a velar plosive:"
-                },
-                {
-                  "p": "organ, bulb, open, skin, gain, biker, hid, bread, guide, curtain, cartoons, pig, pick"
-                },
-                {
-                  "p": "4- Circle the words that contain a fortis plosive:"
-                },
-                {
-                  "p": "bead, set, buy, go, crow, girl, door, but, dirty, paper, gate, dog, going, doll"
-                },
-                {
-                  "p": "5- Circle the words that contain a lenis plosive:"
-                },
-                {
-                  "p": "apple, bar, goat, queen, car, door, tour, sad, gas, gun, write, rode, stupidity"
-                },
-                {
-                  "p": "6- Circle the words that contain a strongly aspirated plosive:"
-                },
-                {
-                  "p": "sky, bell, car, time, spy, slate, dime, poor, forty, attack, import, stick, pie"
-                },
-                {
-                  "p": "7- Circle the words that contain a weakly aspirated plosive:"
-                },
-                {
-                  "p": "supper, park, lucky, letter, cool, time, happy, apart, soup, neck"
-                },
-                {
-                  "p": "8- Circle the words that contain an unaspirated plosive:"
-                },
-                {
-                  "p": "scar, key, store, stay, tone, pie, stone, cold, spy, steak, take, span, slate"
-                },
-                {
-                  "p": "9- Circle the words that contain a fully long vowel or diphthong:"
-                },
-                {
-                  "p": "tripe, seat, tribe, seed, failure, water, league, leak, paper, labour, bound"
-                },
-                {
-                  "p": "10- Circle the words that contain a reduced (shortened) long vowel or diphthong:"
-                },
-                {
-                  "p": "tribe, warder, water, labour, tripe, seat, leak, seed, ride, write, rate"
-                },
-                {
-                  "p": "11- Circle the words that have a plosive released through another plosive:"
-                },
-                {
-                  "p": "captain, bets, good boy, actor, locked, bottle, ripe, cheese"
-                },
-                {
-                  "p": "PRACTICE 2"
-                },
-                {
-                  "p": "1- For /p/ and /b/, the active articulator is………………..…………..and the passive articulator is ………………………………….. . 2- For /k/ and /g/, the active articulator is …………………………….….and the passive articulator is …………………………………… 3- For /t/ and /d/, the active articulator is ……………………………..and the passive articulator is …………………………………… 4- For /ʔ/ ………………………………………………………………………"
-                },
-                {
-                  "p": "PRACTICE 3"
-                },
-                {
-                  "p": "Give the VPM of the following sounds Consonant Voicing Place of articulation Manner of articulation:"
-                },
-                {
-                  "p": "Consonant Voicing Place of Manner of articulation articulation /p/ /t/ /k/ /b/ /g/ /ʔ/ /d/"
-                },
-                {
-                  "p": "PRACTICE 4"
-                },
-                {
-                  "p": "Useful practice using /θ/ &amp; /ð/ sounds in context:"
-                },
-                {
-                  "p": " This is the third myth that they have thought of together"
-                },
-                {
-                  "p": " I think my brother visited the theatre this Thursday"
-                },
-                {
-                  "p": " Three thousand smooth teeth together in this healthy mouth"
-                },
-                {
-                  "p": " In this weather, wealthy people breathe through their mouth"
-                },
-                {
-                  "p": "PRACTICE 5"
-                },
-                {
-                  "p": "a- Circle the words that contain a palate-alveolar affricate:"
-                },
-                {
-                  "p": "choose, June, shine, trumpet, drink, treatment, hedge, catch, actress, Andrew"
-                },
-                {
-                  "p": "b- Circle the words that contain a post-alveolar affricate:"
-                },
-                {
-                  "p": "dreadful, joke, extreme, reach, rigid, truth, adroit, contracted, butcher, attracted"
-                },
-                {
-                  "p": "c- Circle the words that contain a fortis affricate:"
-                },
-                {
-                  "p": "genius, chance, trace, dresses, lunch, huge, addressed, attribute, reproach, sponge"
-                },
-                {
-                  "p": "d- Circle the words that contain a lenis affricate:"
-                },
-                {
-                  "p": "dreamer, jaundice, transport, achieve, address, oblige, branch, drove, change"
-                },
-                {
-                  "p": "e- Circle the words that contain a fully voiced affricate:"
-                },
-                {
-                  "p": "merger, joking, murderer, changing, drove, huge, tragic, addressed, drugs, fragile"
-                },
-                {
-                  "p": "f- Circle the words that contain a fully long vowel or diphthong before a final lenis affricate:"
-                },
-                {
-                  "p": "chance, badge, perch, reach, torch, cage, search, indulge, urge, march, age"
-                },
-                {
-                  "p": "g- Circle the words that contain a reduced ’shortened’ vowel or diphthong before a final fortis affricate:"
-                },
-                {
-                  "p": "crouch, merge, surge, teach, torch, cage, search, brooch, large, coach, rage, speech"
-                },
-                {
-                  "p": "PRACTICE 6"
-                },
-                {
-                  "p": "Give the VPM of the following sounds Sound Voicing Place of Articulation Manner of articulation:"
-                },
-                {
-                  "p": "Sounds Voicing Place of articulation Manner of articulation"
-                },
-                {
-                  "p": "/ dʒ /"
-                },
-                {
-                  "p": "/ð/"
-                },
-                {
-                  "p": "/v/"
-                },
-                {
-                  "p": "/ tʃ /"
-                },
-                {
-                  "p": "PRACTICE 7"
-                },
-                {
-                  "p": "a- For / m /, the active articulator is……………………..and the passive articulator is ………………………………….. b- For / n /, the active articulator is …………………………….….and the passive articulator is …………………………………… c- For / ŋ /, the active articulator is ……………………………..and the passive articulator is ……………………………………"
-                },
-                {
-                  "p": "PRACTICE 8"
-                },
-                {
-                  "p": "Put the words containing nasal consonants under their appropriate headings: hammer, snake, ring, timber, long, singer, shrink, bacon, prison, fortune, wrinkle spindle, canny, lamb, mummy, bramble, income, dozen, mortal, knower, knotty"
-                },
-                {
-                  "p": "Bilabial Nasal Alveolar Nasal Velar Nasal"
-                },
-                {
-                  "p": "PRACTICE 9"
-                },
-                {
-                  "p": "Give the VPM of the following sounds:"
-                },
-                {
-                  "p": "Sounds Voicing Place of articulation Manner of articulation"
-                },
-                {
-                  "p": "/n/"
-                },
-                {
-                  "p": "/m/"
-                },
-                {
-                  "p": "/ŋ/"
-                }
-              ]
-            },
-            {
-              "heading": "Places of Articulation",
-              "blocks": [
-                {
-                  "p": "Places of Articulation"
-                },
-                {
-                  "h": "Introduction:"
-                },
-                {
-                  "p": "The previous course, Active and Passive Articulators, tackled the speech organs involved in"
-                },
-                {
-                  "p": "speech productions. This course overviews the place of articulation of the consonants associated with"
-                },
-                {
-                  "p": "Standard English. That is, it addresses where exactly in the vocal apparatus the movable active articulator approaches the fixed passive articulator. When the former moves towards the latter, the space between them becomes very narrow, forming the so called Stricture or constriction of the airflow (Knight, 2012)"
-                },
-                {
-                  "h": "Places of Articulation:"
-                },
-                {
-                  "p": "Figure 1 below displays all the points of contact for all the consonants discussed in this course."
-                },
-                {
-                  "p": "It is worth noting that the point of contact is named after the passive articulator. Hence, we label the"
-                },
-                {
-                  "p": "sound /g/ as velar, simply because the back part of the tongue (active articulator) moves upwardly toward he Velum (passive articulator). This course overviews the most significant places of articulators, starting with the most visible places and gradually moving towards the least visible places in the vocal apparatus."
-                },
-                {
-                  "p": "FIGURE 1 Vocal Apparatus. From Practical Phonetics and Phonology (p. 47),"
-                },
-                {
-                  "p": "Collins, B. &amp; Mees., I. M. (2003), London: Routledge."
-                },
-                {
-                  "p": "Bilabials: /p/, /b/, /m/, /w/"
-                },
-                {
-                  "p": "Bilabial is originally a Latin term and it contains two parts. Bi means the number two and Labial"
-                },
-                {
-                  "p": "refers to the lip. In producing Bilabial sounds-/p/, /b/, /m/, /w/- the lower lip raises against the upper lip,"
-                },
-                {
-                  "p": "forming a complete closure at the level of both lips. It is worth noting that the semi-vowel /w/ is labeled"
-                },
-                {
-                  "p": "Labial-velar in some other references, since the constriction of the airflow is made at two points"
-                },
-                {
-                  "p": "(Double articulation), namely the lips and velum (Collins &amp; Mees, 2013)"
-                },
-                {
-                  "p": "Labiodentals: /f/, /v/"
-                },
-                {
-                  "p": "In producing the labiodentals /f/ and /v/, the lower lip approaches the upper teeth. Notice that when"
-                },
-                {
-                  "p": "you utter the sound /f/ and then the sound /v/, you can feel that the lower lip moves a little bit forward."
-                },
-                {
-                  "p": "Dentals: / ð /, / θ /"
-                },
-                {
-                  "p": "Dentals are named after the word la dent (a French word for tooth). The dental sounds are formed"
-                },
-                {
-                  "p": "by a contact between the lower teeth and the upper teeth. In some American mainstream dialects,"
-                },
-                {
-                  "p": "speakers tend to use what is called Interdentals (Ashby, 2011), consonants produced by moving the"
-                },
-                {
-                  "p": "tongue a little bit forward, as in the words health and thrive"
-                }
-              ]
-            },
-            {
-              "heading": "Place of Articulation (continuation)",
-              "blocks": [
-                {
-                  "p": "Figure 18. Bilabial Sounds."
-                },
-                {
-                  "p": "Figure 19. Labio-dental Sounds."
-                },
-                {
-                  "p": "Figure 20. Dental Sounds."
-                },
-                {
-                  "p": "Alveolar: /t/, /d/, /r/, /s/, /z/, /l/, /n/"
-                },
-                {
-                  "p": "Alveolar consonants are named after the Alveolar Ridge, a harsh tissue that is located right behind"
-                },
-                {
-                  "p": "your teeth. You can easily identify the alveolar ridge by moving your thumb back and forth over the"
-                },
-                {
-                  "p": "harsh tissue in the roof of the mouth."
-                },
-                {
-                  "p": "Figure 21. Alveolar Sounds."
-                },
-                {
-                  "p": "Post-Alveolar: / ʃ /, / ʧ /, /ʒ /, / dʒ /"
-                },
-                {
-                  "p": "Post alveolar refers to the region behind the bony alveolar ridge zone. It pronouncing the Post"
-                },
-                {
-                  "p": "Alveolar consonants, the tip (or the blade) of the tongue raises against the region behind the alveolar"
-                },
-                {
-                  "p": "ridge. The distinction between the Alveolar sounds and post alveolar sounds seems to be, more or less,"
-                },
-                {
-                  "p": "easy when your utter any word that contains / t / and / ʧ/ . Notice that when you articulate the word"
-                },
-                {
-                  "p": "teacher, your tongue moves a little bit backward as you move from the sound / t / to / ʧ /. This clearly"
-                },
-                {
-                  "p": "indicatesthat the articulation of Alveolar consonants and Post alveolar consonants involvestwo different"
-                },
-                {
-                  "p": "points of contact."
-                },
-                {
-                  "p": "Figure 22. Post-Alveolar Sounds."
-                },
-                {
-                  "p": "Figure 23. Palatal Sounds."
-                },
-                {
-                  "p": "Palatal: / j /"
-                },
-                {
-                  "p": "Palatal, a word that originally comes from the term palate, is formed by moving the front part of"
-                },
-                {
-                  "p": "the tongue towards the last region of the hard palate. Examples that illustrate the palatal sound /j/ would"
-                },
-                {
-                  "p": "be: yield, yes and yellow"
-                },
-                {
-                  "p": "Figure 24. Velar Sounds."
-                }
-              ]
-            }
+          "text": [
+            "## 6. Intonation\nIntonation is the rise and fall of the voice pitch. It shows grammar, attitude and feelings.\n## Falling tone ↘\nstatements, wh-questions, orders\n“Where do you live?”\n## Rising tone ↗\nyes / no questions, unfinished ideas\n“Are you ready?”\n## Fall-rise\ndoubt, reservation, politeness\n“Well, I think so...”\n## Rise-fall\nsurprise, strong feeling\n“That’s wonderful!”\n## Key Idea\nA tone unit has one main stressed syllable, the nucleus, where the pitch changes.\nLists: rise, rise, then fall: “tea ↗, milk ↗ and sugar ↘”."
           ],
-          "cheat": [
-            "The classification of consonants by voicing, place of articulation, and manner of articulation.",
-            "The supplied first-year course document covers both first- and second-semester material but does not label the semester allocation of individual sections."
-          ],
-          "practice": [
-            {
-              "question": "Explain the main concepts covered in classification of consonant sounds.",
-              "term": "Classification of Consonant Sounds",
-              "definition": "The classification of consonants by voicing, place of articulation, and manner of articulation.",
-              "example": "Use an example from the corresponding course section."
-            },
-            {
-              "question": "Give a clear explanation of one key distinction or classification in classification of consonant sounds.",
-              "term": "Key distinction or classification",
-              "definition": "State the distinction using the terminology in the course section.",
-              "example": "Use the relevant examples from the course section."
-            }
-          ],
-          "placementNote": "The course objectives state that this first-year document covers material from both semesters, but it does not identify the semester for each unit. This unit is included provisionally and must be checked against the instructor's S1 programme.",
-          "aids": [
-            {
-              "memoryTip": "When classifying a consonant, ask three separate questions: Is it voiced? Where is it made? How is the airflow shaped?"
-            }
-          ],
-          "displayType": "Section"
-        },
-        {
-          "id": "phonetics-07",
-          "lectureNumber": 7,
-          "title": "Classification of Vowel Sounds",
-          "tag": "PHONETICS · SEMESTER PLACEMENT TO VERIFY",
-          "summary": "The classification of English vowel sounds, including monophthongs, diphthongs, and triphthongs.",
-          "semester": "1",
-          "section": "Phonetics",
-          "verbatim": true,
-          "sections": [
-            {
-              "heading": "Classification of Vowel Sounds",
-              "blocks": [
-                {
-                  "h": "7. CLASSIFICATION OF VOWEL SOUNDS"
-                },
-                {
-                  "p": "(Lecture 1)"
-                },
-                {
-                  "p": "In the production of vowel sounds, the vocal tract is open so that there is no obstruction to the air flow escaping over the tongue. The characteristic sound of a vowel depends on the shape and size of the resonant space in the mouth. This is determined by:  Tongue position is described using two criteria: - The tongue height (how high is the tongue): high- mid- low or close- half- open - The part of the tongue involved: front- centre- back  The lip position (rounded- neutral- spread) And there is another characteristic of vowels which is not dependent on tongue or lip position:  The length or duration of the vowel (long- short)"
-                },
-                {
-                  "p": "In this lesson we’ll examine these characteristics in turn and you will also see how these variables are incorporated in the design of the chart."
-                },
-                {
-                  "p": "Activity (1) Tongue height: refers to how high or low the tongue is positioned in the mouth (see Figure 1 &amp; 2). (i) Make a vowel like the /i:/ in the English word ‘see’ and look in the mirror; you will be"
-                },
-                {
-                  "p": "able to see that the tongue is held up close to the roof of the mouth. Now make a /æ/ vowel (as in the word ‘cat’) and notice how the distance the surface of the tongue and the roof of the mouth is now much greater. The difference between /i:/ and /æ/ is a"
-                },
-                {
-                  "p": "difference of tongue height, we would describe /i:/ as a close or high vowel and /æ/ as an open or low vowel. Tongue height can be changed by moving the tongue up or down."
-                },
-                {
-                  "p": "Fig.2 Tongue positions for i: and æ Fig.1 a. close vowel b. open vowel /i:/ close vowel /æ/ open vowel Activity (2) Tongue Advancement: refers to the part of the tongue involved in the production of the vowel (see figure 3)"
-                },
-                {
-                  "p": "ii) - Say /i:/ as in ‘tea’, and now /u:/ as in ‘two’. Alternate the sounds /i… u: ... i: …u: .../. Try this slowly at first and then more rapidly. What physical movements do you notice? - Try the same thing with the pair /æ/ as in ‘cat’, and /ɑ:/ as in ‘pass’, altering them /æ … ɑ: … æ … ɑ:/. What movement does your tongue make as you slide between these two sounds?"
-                },
-                {
-                  "p": "In making the two pairs of vowels described above, you probably noticed that each pair consists of a vowel with the tongue forward in the mouth and a vowel with the tongue back in the mouth. The vowels in which the back of the tongue is the highest point (/u:/ as in ‘two’ and /ɑ:/ as in ‘pass’) are called back vowels. The vowels produced with the tongue forward (/i:/ as in ‘tea’ and /æ/ as in ‘cat’) are called front vowels."
-                },
-                {
-                  "p": "Fig. 3 a. Front vowel /i:/ b. Back vowel /u:/"
-                },
-                {
-                  "p": "7.1. The Cardinal Vowel Diagram In order to describe the vowels of any language, and compare the vowel systems of different languages, Daniel Jones invented 18 reference vowels called cardinal vowels. It is important to understand that these cardinal vowels are not sounds of a particular language, thus if you learn the cardinal vowels, you are not learning to make English sounds, but you are learning about the range of vowels that the human vocal apparatus can make, and also learning a useful way of describing, classifying and comparing vowels. Cardinal vowels are located on a four-sided figure (a quadrilateral of the shape seen in figure 4) the vowels in Fig.4 are the so-called primary cardinal vowels, and there are other cardinal vowels (secondary cardinal vowels) that sound less familiar. A cardinal vowel is a vowel produced when the tongue is in an extreme position, either front or back, high or low"
-                },
-                {
-                  "p": "Fig. 4 Primary cardinal vowels Fig. 5 Primary &amp; secondary cardinal vowels"
-                },
-                {
-                  "p": "Daniel Jones pronouncing the cardinal vowels: https://www.youtube.com/watch?v=6UIAe4p2I74"
-                },
-                {
-                  "p": "The cardinal vowel chart defined 4 reference points representing the extreme limits of possible vowel quality. These limits depend on the tongue position:  Cardinal vowel Nº 1 has the symbol [i]: extremely front and close  Cardinal vowel Nº 8 has the symbol [u]: extremely back and close  Cardinal vowel Nº 4 has the symbol [a]: extremely front and open  Cardinal vowel Nº5 has the symbol [ɑ]: extremely back and open Between these four extremes, two horizontal lines are inserted (mid position):  2 front vowels [e] &amp; [ɜ]: mid-close  2 back vowels [o] &amp; [ɑ]: mid-open"
-                },
-                {
-                  "h": "7. ENGLISH PURE VOWELS (MONOPHTHONGS)"
-                },
-                {
-                  "p": "(Lecture 2)"
-                },
-                {
-                  "h": "7.2. English Pure Vowels (Monophthongs)"
-                },
-                {
-                  "p": "Now using the principles that have just been explained, we will examine some of the English pure vowels. The diagram below (see figure 7) is a representation of the vowel space in the centre of the mouth where vowel sounds are articulated. It indicates tongue position: part of the tongue which is raised and the height of the tongue (see figure 6)"
-                },
-                {
-                  "p": "Fig. 6 RP English Monophthongs Fig. 7 vowel diagram"
-                },
-                {
-                  "p": "F C B Close (High) E R N A Half (Mid) O T C N R K Open (Low) T E"
-                },
-                {
-                  "p": "Vertical tongue Horizontal position tongue position Horizontal Vertical tongue tongue position Horizontal tongieposition position (front-centre-back) (close-half-open)"
-                },
-                {
-                  "h": "7.2.1. The Height of the Tongue"
-                },
-                {
-                  "p": "The vertical movement of the tongue depicts the height of the tongue and refers to how high or low the tongue is positioned in the mouth.  High or close vowels articulated with the tongue located as high as possible in the oral cavity, thus narrowing the passage for the airflow: /ɪ/, /iː/, /ʊ/, /uː/;  Mid or mid-open vowels with the tongue lowered to the mid position in the oral cavity: /æ/, /ɒ/, /ʌ/, /ɑː/;  Mow or open vowels produced with the tongue positioned as low as possible in order to leave a lot of space for the airflow: /e/, /ɔː/, /ɜː/, /ə/."
-                },
-                {
-                  "h": "7.2.2. The Advancement of the Tongue"
-                },
-                {
-                  "p": "The horizontal movement of the tongue, or tongue advancement to the front position is essential in forming the following groups of vowels:"
-                },
-                {
-                  "p": " Front vowels articulated with the tongue far forward in the oral cavity toward the hard palate: /iː/, /ɪ/, /e/, /æ/;  Central vowels produced with the tongue retracted to the middle position in the oral cavity: /ʌ/, /ɜː/, /ə/;  Back vowels produced with the tongue retracted as far as possible to shape the space in the front part of the oral cavity: /ɒ/, /ɔː/, /ʊ, /uː/, /ɑː/"
-                },
-                {
-                  "h": "7.2.3. The Shape of the Lips"
-                },
-                {
-                  "p": "Vowels may also be different from each other with respect to the rounding and shaping of the lips necessary to enlarge or diminish the space within the mouth. The following sets of vowels are identified:"
-                },
-                {
-                  "p": " Rounded vowels, as the lips shape into a circle or a tube: /ʊ/, /uː/, /ɒ/, /ɔː/;  Spread vowels, as the corners of the lips are moved away from each other: /e/, /iː/, /ɪ/, /æ/;  Neutral vowels, as the position of the lips is not noticeably rounded or spread: /ʌ/, /ɑː/, /ɜː/, /ə/. These various lip shapes are illustrated in Figure 8"
-                },
-                {
-                  "p": "Fig.8 The shape of the lips"
-                },
-                {
-                  "h": "7.2.4. Tenseness and Length"
-                },
-                {
-                  "p": "According to the tenseness of the organs of speech, vowels are classified into one of two groups: tense and lax. Tense vowels are relatively higher, while lax are shorter. Carr (2008: 175) claims that “tense vowels are articulated closer to the periphery of the vowel space and are typically longer than their lax counterparts”. Of 12 English pure vowels, five are termed as long in duration: /ɑː/, /ɔː/, /iː/, /uː/, /ɜː/, and the remaining seven are termed as short in duration: /ʌ/, /ɔ/, /ɪ/, /ʊ/, /e/, /æ/, /ə/. The symbols for long vowels are followed by a length mark of two vertical dots. In addition, length seems to relate to several pairs of vowels: /ɑː/ - /ʌ/ /ɔː/ - /ɔ/ /iː/ - /ɪ/ /uː/ - /ʊ/ /ɜː/ - /ə/ The /ə/ sound stands out from all other vowels and requires some further comment. It appears to be the shortest possible vowel, and in some forms of words, it is even omitted. It is known as the schwa (from Hebrew, meaning ‘emptiness’) or the neutral vowel. Furthermore, it is the most frequently occurring vowel in English."
-                },
-                {
-                  "p": "We can summarise the description of English vowels as follows:"
-                },
-                {
-                  "p": "i: long high front spread monophthong (example words: seat, east, eagle) ɪ short high front spread monophthong (example words: sit, ink, ill, it) e short mid front spread monophthong (example words: get, set, red, bell) æ short low front spread monophthong (example words: cat, rat, bat, mat) ʌ short low central neutral monophthong (example words: cut, come, cup) ɑ: long low back neutral monophthong (example words: arm, ask, calm, car) ɒ short low back rounded monophthong (example words: gone, shot, lock, dot) ɔ: long mid back rounded monophthong (example words: brought, call, law) ʊ short high back rounded monophthong (example words: cook, book, look, took) u: long high back rounded monophthong (example words: spoon, fool, food) ɜ: long mid central neutral monophthong (example words: girl, earn, turn, pearl)"
-                },
-                {
-                  "p": "ǝ short mid central neutral monophthong (example words: ago, about, letter)"
-                },
-                {
-                  "p": "How to Use a Vowel Quadrilateral - IPA Vowel Chart with Examples"
-                },
-                {
-                  "p": "https://www.youtube.com/watch?v=eeeDQXgFgWA"
-                },
-                {
-                  "h": "7. Classification of Vowel sounds"
-                },
-                {
-                  "p": "(Lecture 3)"
-                },
-                {
-                  "p": "(1) Front vowels / i: /, / ɪ /, / e /, / æ / Description"
-                },
-                {
-                  "p": "a) / i: / Examples:"
-                },
-                {
-                  "p": "i, as in: machine, fatigue, suite, urine, bedim, centime"
-                },
-                {
-                  "p": "ie, as in: piece, shield, believe, retrieve, thief, achieve, sieve, retrieve"
-                },
-                {
-                  "p": "ei, as in: seize, receive, ceiling, receipt, deceive, caffeine"
-                },
-                {
-                  "p": "ea, as in: repeat, reveal, cease, please, increase, beans, lead, appeal"
-                },
-                {
-                  "p": "ee, as in: freedom, fees, redeem, canteen, feed, freedom, bleeding, eel"
-                },
-                {
-                  "p": "e, as in: these, be, economic, cede, be, equal, evil, cedar, edam, elongate"
-                },
-                {
-                  "p": "ey, as in: key"
-                },
-                {
-                  "p": "Note: / i: / in ‘quay’, ‘people’, ‘Beauchamp’ /’bi:tʃəm/ (Gimson 1989: 101)"
-                },
-                {
-                  "p": "Long: [ i: ] read, freeze, breathe, flee, please, fees"
-                },
-                {
-                  "p": "Reduced [ i ] meet, least, lease, reef, beach"
-                },
-                {
-                  "p": "Compare [ i:] &amp; [ i ] feed, feet; seize, cease; lead, leak"
-                },
-                {
-                  "p": "Note 1: Any long vowel is usually reduced before a fortis/voiceless consonant."
-                },
-                {
-                  "p": "Note 2: Any reduced long vowel is marked by omitting the two dots which mark the vowel length."
-                },
-                {
-                  "p": "Vocabulary: ‘bedim’ /bɪ'di:m/: cause to become dim (less bright/faint) ‘quay’ /ki:/: a long platform beside the sea or a river where boats can be tied. ‘Beauchamp’ /'bi:tʃəm/: name of habitation of several places in France. ‘cede’ /si:d/: give up (power or territory) ‘eel’ /i:l/: a kind of snake-like fish ‘Edam’ /'i:dəm/: a yellow pressed cheese from the Netherlands, made in balls Description: 1- The long vowel / i: / is articulated with the front of tongue raised to the position approximately below fully close position. 2- The lips are widely spread with narrow jaw opening. 3-"
-                },
-                {
-                  "p": "The tongue is tense with the side rims making a firm contact with the upper molars. This contact is made by accident. / i: / is described as a ‘high, front, unrounded, long vowel’."
-                },
-                {
-                  "p": "b) / ɪ / Examples: i, as in: pit, bid, sister, twitch, activity, pick, stick, until, unfit, ethics e, as in: judges, reaches, sorted, response, deceive, believe, shouted ie, as in: bodies, cities, babies, remedies, forties, sorties, bundies a, as in: image, damage, surface, senate, separate, private, intimate y, as in: crystal, mystery, lyrics, oxygen, styptics, glyptic Note: the /ɪ/ exists in words like: ‘build’, ‘Sunday’ (end of days of the week), ‘business’, ‘women’, ‘minute’, ‘England’ (Gimson 1989: 103)"
-                },
-                {
-                  "p": "Description: 1.The short vowel / ɪ / is pronounced with the part of tongue nearer to the centre than to the front, raised just above half-close position with the jaw narrowly open. 2. The lips are loosely spread. 3. The tongue is lax (compared with the tension for /i:/) with the side rims making a light contact with the upper molars. / ɪ / is described as a ‘high, front, unrounded short vowel’. Variants of / ɪ / a) In word-final position, / ə / takes the place of / ɪ /: e.g. ity: /ətɪ / instead of /ɪtɪ / as in: dignity, quality, extremity, quantity itive: /ətIv/ instead of /ɪtɪv/ as in additive, genitive, sensitive ily: /əli/ instead of /ɪlɪ / (especially after /r/) as angrily, primarily, readily, hungrily ate: is usually pronounced as /ət/ rather than /ɪt/ as in private, climate, private, approximate, accurate ible: /əbl/ instead of /ɪbl/ as in adorable, inevitable, payable, excitable em: /əm/ instead of / ɪm/ or /em/ as in poem, anthem, system b) Sometimes, both / ɪ/ &amp; / ə / are heard in RP speakers’ speech. e.g. ess: /_ɪs/ or /_əs/ as in loudness, brightness, senseless, sadness, harshness ace: /_ɪs / or /_əs/ as in necklace, menace, surface, palace e.g. age: pronounced mostly as /ɪdʒ / as in damage, garbage, advantage Note: in some French loan words such as barrage, camouflage, the ‘age’ is pronounced as /a:(d)ʒ)/, ‘et’ is pronounced as /ɪt/ especially following /k, g, tʃ, dʒ/ as in rocket, basket, target, widget, gadget, garret"
-                },
-                {
-                  "p": "Note: the endings ‘let’, ‘ret’ often have /ət/, as in bracelet, secret, claret, garret ‘be’ /ɪ/ is more common than / ə /, as in because, between, behalf; yet / ə / is more common than /ɪ/ in words like believe, belong, behave"
-                },
-                {
-                  "p": "c) / e / Examples:"
-                },
-                {
-                  "p": "a, as in: many, Thames, marine, ate"
-                },
-                {
-                  "p": "ai, as in said, again, against, saith"
-                },
-                {
-                  "p": "ay, as in says /sez/, but not in ‘say’ /seɪ/"
-                },
-                {
-                  "p": "e, as in: fed, red, wet, set, let, met, pet, set, net, wetly, restless, wretch"
-                },
-                {
-                  "p": "ea, as in: dead, health, breath, wealth, dealt"
-                },
-                {
-                  "p": "ei, as in Leicester"
-                },
-                {
-                  "p": "ie, as in friend"
-                },
-                {
-                  "p": "u, as in: bury"
-                },
-                {
-                  "p": "compare: /ɪ/, /e/ pit, pet; knit, net; till, tell; lit, let"
-                },
-                {
-                  "p": "Vocabulary:"
-                },
-                {
-                  "p": "‘Thames’ /temz/: a river in Southern England that flows through London to the North Sea ‘saith’ /seθ/: old use of ‘says’ with 3 rd person singular; this verb is also used in the Bible ‘wretch’ /retʃ/: a poor, unhappy, or possibly unlucky person Description: 1-The vowel / e / is articulated with the front of the tongue raised between half- open and half-close positions with medium jaw opening. 2- The lips are loosely spread, but lightly wider apart than for / ɪ /. 3- The tongue rims make a light contact with the upper molars. /e/ is described as a ‘mid front, unrounded short vowel’."
-                },
-                {
-                  "p": "d) /æ/ Examples: a, as in: cat, bad, back, carry, jacket, happen, marry, ramble, statue ai, as in: plait, plaid Vocabulary: ‘ramble’ /'ræmbəl/: a long walk for enjoyment often in the country ‘plait’ /plæt/: form of hair into a plait /plexus)"
-                },
-                {
-                  "p": "‘plaid’ /plæd/: a type of loth usually made of wool ‘ked’ /ked/: any of various blood-feeding often wingless flies of the family ‘Hippoboscidae’ /hipɒ'bɒskədaɪ/that are parasitic on sheep, deer, and other animals ‘cad’ /kæd/: usually a man who behave dishonourably, especially towards a woman ‘writ’ /rɪt /: a form of written command in the name of a court or other legal authority to act, or abstain from acting, in some way ‘ret’ /ret/: abbreviation of the word ‘retired’ Description: 1- The short vowel / æ / is articulated with the mouth slightly more open than for / e /. 2- The front of the tongue is raised just below half-close position, with the side rims making a very slight contact with the back upper molars. 3- The jaw is widely open and the lips are neutrally spread. / æ / is described as a ‘front open unrounded short vowel’. Note: The short vowel /æ/ appears to be lengthened in RP English, mainly before the lenis/voiced consonants /b, d, g, dʒ, m, n/ (dab, cad, bag, badge, ram, man). It seems to be equivalent in quality to the long vowels /i:, ɑ:, ɔ:, ɜ:/. However, like all short vowels, it is reduced before any fortis/voiceless consonants."
-                },
-                {
-                  "p": "(2) Central vowels: / ɜ: /, / ə /, / ʌ / Description"
-                },
-                {
-                  "p": "a) / ɜ: / Examples:"
-                },
-                {
-                  "p": "ir, as in bird, dirt, firm, skirt first, girl, thirty, thirsty, birthday, gird"
-                },
-                {
-                  "p": "ea, as in: earth, heard, learn, search"
-                },
-                {
-                  "p": "er, as in ear, merge, her, serve, berth, mercy, mercury, berserk, wert"
-                },
-                {
-                  "p": "ur, as in burst, fur, curd, turn, church, nurse, curl, burnt, purple"
-                },
-                {
-                  "p": "err, as in: err"
-                },
-                {
-                  "p": "our, as in journey, courtesy, scourge"
-                },
-                {
-                  "p": "urr, as in: purr"
-                },
-                {
-                  "p": "W + or, as word, world, work, worse, worthy, worship, worm"
-                },
-                {
-                  "p": "yr, as in: myrtle"
-                },
-                {
-                  "p": "Note: / ɜ: / in ‘colonel’ /kɜ:nl/"
-                },
-                {
-                  "p": "Long [ ɜ: ], as in: fur, burn, bird, urge"
-                },
-                {
-                  "p": "Reduced [ ɜ ], as: in first, earth, worse, church"
-                },
-                {
-                  "p": "Compare [ɜ:] , [ɜ], as in heard, hurt; bird, birth; third, thirst; hers, nurse; Thursday, thirsty; curve, surf"
-                },
-                {
-                  "p": "Vocabulary:"
-                },
-                {
-                  "p": "'berth’ /bɜ:θ/: a place where a ship can stop and be tied up, as in a harbour ‘Berserk’ /bɜ:'sɜ:k/: mad with violent anger ‘err’ /ɜ:/: to make an error or mistake ‘courtesy’ /'kɜ:təsi/ : showing of politeness in one’s attitude and behaviour towards others. ‘scourge’ /skɜ:dʒ/: hist. a whip (piece of leather) used as an instrument of punishment ‘myrtle’ /'mɜ:tl/: a kind of tropical tree ‘purr’ /pɜ:/: to utter a low, continuing murmuring sound expressive of contentment or pleasure. ‘worm’ /wɜ:m/: a small thing creature with no backbone or limits like silkworms Description: 1- The long vowel /ɜ:/ is a central vowel articulated with the centre of the tongue raised between half-close and half-open. 2- No firm contact is made between the tongue and the upper molars. 3- The jaw is medially open and the lips are neutrally spread. /ɜ:/ is described as a ‘mid, central, unrounded, long vowel’. Variants: / ɜ: / is sometimes reduced to [ ə ] in unaccented syllables. In the words: ‘amateur’, /'æmətɜ:/ and pennyworth /'penɪwɜ:θ/, the stress is on the first syllable, thus the /ɜ:/ is changed into [ə]; the result would be: ['æmətə] and /'penɪwəθ/."
-                },
-                {
-                  "p": "c) / ə / Examples: / ə / may be spelt with most vowel letters and their combinations. i, as in: possible, edible, animal, family, pencil, experiment, decimal, dilemma e, as in: gentlemen, wonder, wonderful, enemy, problem, system, veteran a, as in: woman, gentleman, dilemma, balloon, again, pleasant, banana, adopt o, as in: obtain, oblige, observe, obscure, obedient, salmon, gallon, parrot u, as in: suppose, support, album, circumstance, survive, medium, stadium ar, as in: particular, beggar, Trafalgar, popular, collar, scholar, muscular e, as in: problem, celebrate, enemy, synthesis, system, symmetry, remedy er, as in mother, danger, stranger, bearer, bigger, robber , passenger, power or, as in: demeanor, actor, protractor, enamor , warrior, collector, devisor ou, as in: famous, gorgeous, spacious, enormous, advantageous, conscious our, as in: colour, behaviour, endeavour, savour, favour, neighbour, harbour ure, as in: figure, departure, creature, closure, caricature, culture, literature"
-                },
-                {
-                  "p": "y, as in: syringe, analysis, Pennsylvania, synonymous, sibyl, Cyrillic"
-                },
-                {
-                  "p": "It should be noted that schwa / ə / is normal in common unaccented weak forms of such words like: a, an, the, to, for, but, and, etc."
-                },
-                {
-                  "p": "Vocabulary:"
-                },
-                {
-                  "p": "‘edible’ /'edəbəl/ to be eaten ; eatable ‘dilemma’ /də'lemə/: a difficult choice to be made between two courses of action, both undesirable ‘salmon’ /'sæmən/: a type of large fish with silvery skin which lay eggs ‘warrior’ /'wɔrɪə/: especially in ancient times, a brave or experienced soldier or fighter ‘savour’ (v) /seɪvə/: to taste good food or drink and enjoy it completely ‘sibyl’ /sIbəl/: a woman in ancient times supposed to utter the oracles (revelations) and prophecies of God. ‘Cyrillic’ /sə'rɪlɪk/: alphabet used by many Slavic Peoples Description: 1- / ə / is a quick, relaxed, neutral, central vowel in which the vocal tract is in its neutral position. 2- It frequently occurs in unaccented syllables. 3- The lips are in their neutral position. 4- The tongue is raised between half-open and half-close, and the jaw is completely relaxed. 5- Its quality varies depending on the adjacent consonant sounds; for example, in the vicinity of velar consonants /k, g/ and /ŋ/, the tongue may be slightly more raised and retracted, as in: ‘long ago’ /lɒŋ ə’gəu/. However, in word-final position, the schwa may be articulated in half-open position as in builder, Colchester, banana, etc. / ə / is described as a ‘mid, central, unrounded, short vowel’. Note: sometimes, there is an alternation between the Schwa /ə/ and the short vowel sound /ɪ/"
-                },
-                {
-                  "p": "d) / ʌ /"
-                },
-                {
-                  "p": "Examples: u, as in: cut, fun, dull, humble, hunter, punk, sunny, uncultured o, as in: none, some, among, monetary, month, colourful, monk, London oo, as in: blood, flood ou, as in: country, southern, double, couple, trouble, enough, younger oe, as in: does Vocabulary: ‘punk’/pʌŋk/: a worthless person (often used as a general term of abuse) ‘stump’/stʌmp/: the bottom part of a tree left projecting from the ground after most of the trunk has fallen or been cut down"
-                },
-                {
-                  "p": "‘cutch’ /kʌtʃ/: a kind of green tea ‘dirge’ /dɜ:dʒ/: a slow sad song sung over a dead person ‘drudge' /drʌdʒ/: to do hard, humble, or uninteresting work Description: 1- The short vowel /ʌ/ is articulated with the jaws considerably separated. 2- The lips become neutrally open. 3- The centre of the tongue is raised just above the fully open position. 4- In the process, no contact is being made between the tongue and the upper molars. 5- /ʌ/ does not occur in final open syllables. /ʌ/ is described as an ‘open, central, neutral, unrounded, short vowel’."
-                },
-                {
-                  "p": "(3) Back vowels: /ɑ:/, /ɒ/, /ɔ:/, /ʊ/, /u:/"
-                },
-                {
-                  "p": "Description a) /ɑ:/"
-                },
-                {
-                  "p": "Examples: a, as in: after, arsenal, glance, glass, half, impala, banal, dancer ar, as in: part, march, card, farther, carpenter, darkness, arsenal ear, as in: heart, hearth, hearty er, as in: clerk, Derby, sergeant al, as in: calm, palm, half, calf, salve au, as in: aunt, laugh Note: /ɑ:/ in ‘vase’, and in recent borrowings from French in which the French oir [wɑ:], e.g. ‘reservoir’ Long [ɑ:] , as in: card, starve, large, hard, banal, garage (Fr. loan word), calm Reduced [ɑ .], as in: March, last, heart, lark, start, park, glass Vocabulary: ‘impala’ /ɪm'pɑ:lə/ : a kind of large brownish graceful African deer-like animal ‘hearth’ /hɑ:θ/: the area around the fire in one's home, esp. the floor of the fire place ‘salve’ /sɑ:v/: oily paste to be put on a cut, or a wound to help the forming of the new skin ‘Marge’ /mɑ:ʒ/: a margin or edge ‘cud’ /kʌd/: food that has been swallowed and brought up again to the mouth from the first stomach of certain animals, such as sheep and cows, etc., for further chewing ‘hub’/hʌb/: the central part of a wheel ‘cub’/kʌb/: the young of a fox, bear, lion or other carnivorous mammals"
-                },
-                {
-                  "p": "‘bard’ /bɑ:d/: a poet ‘bub’ /bʌb/: an aggressive or rude way of addressing a boy or man Description: 1- The long vowel /ɑ:/ is articulated with the jaws considerably separated. 2- The lips become neutrally open. 3- The tongue is in its fully neutral position. 4- In the process, no contact is being made between the tongue and the upper molars. / ɑ: / is described as an ‘open, back, neutral, unrounded, long vowel."
-                },
-                {
-                  "p": "b) /ɒ /"
-                },
-                {
-                  "p": "Examples: a, as in: wash, wad, wander, what, want, watch, quality, wallet, swan au, as in: restaurant, sausage, Austria, Australia, cauliflower, austerity o, as in: shop, sorrow, model, involve, doctor, follow, obvious, policy ou, as in: cough, trough /trɒf/, Gloucester /glɒster/ ow, as in: knowledge, acknowledge Vocabulary: ‘wad’ /wɒd/: a bundle (package) of paper, banknotes, or documents ‘trough’ /trɒf/: a long narrow boxlike object, esp. for holding water or food for animals ‘Gloucester’ /'glɒstə/: a cathedral city situated in the South West of England ‘sot’ /sɒt/: a person who is habitually drunk and unable to think clearly ‘loch’ /lɒk/: a lake ; a part of the sea enclosed by land ‘larch’ /lɑ:tʃ/: a tall upright tree with bright green needle-like leaves and hard skin fruit Description: 1- The short vowel /ɒ/ is articulated with wide-open jaws and slight open lip rounding. 2- The back of the tongue is in its fully open position. 3- No contact is made between the tongue and the upper molars. / ɒ / is described as an ‘open, back, rounded, short vowel’."
-                },
-                {
-                  "p": "c) /ɔ:/ Examples: a, as in: fall, talk, salty, water, ball, caller, wallet, smaller ar, as in: towards, reward, award, warless, quart au, as in: daughter, sauce, fault, naughty, caudle, maudlin, gaudy aw, as in: raw, hawk, straw, yawn, strawberry, crawling, drawly, lawless oa, as in: abroad, broadly, broadcast"
-                },
-                {
-                  "p": "oar, as in: hoard, oar, board, soared, soar, roar, Foard, coarse or, as in: short, horn, torn, porch, form, dormitory, cordially, floret ore, as in: more, snore, spore, before, shored, adore, cornet, hornet oor, as in: moor, floor, spoors, coordinate, microorganism, doorway ou, as in: sought, ought, fought, wrought our, as in: court, four, source, pouring, courtesy Note 1: /ɔ:/ in ‘sure’/ʃɔ:/ ; ‘poor’ /pɔ:/ or with /ʊə/ ‘sure’ /ʃʊə/ or ‘poor’ /pʊə/ Note 2: /ɔ:/ does not occur before /ŋ/ Long [ɔ:], as in: saw, war, born, board, dawn Reduced [ɔ ], as in: sort, ought, horse, chalk, quart Vocabulary: ‘hawk’ /hɔ:k/: a kind of large bird which catches other birds and small animals with its feet ‘wrought’ /rɔ:t/: (of metals) beaten out or shaped by hammering ‘gaudy’ /gɔ:di/: a celebratory reunion dinner or entertainment held by a college ‘quart’ /kɔ:t/: a unit of liquid capacity equal to a quarter of a gallon of two pints ‘floret’ /'flɔ:rət/: one of the small flowers making up a composite flower head ‘moor’ /mɔ:/:make fast (a boat) by attaching it by cable or rope to the shore or to an anchor ‘oar’/ɔ:/ : a long pole with a flat blade used for rowing a boat ‘roar’ /rɔ:/ : ( of a lion or other large wild animal) utter a full, deep, prolonged cry Description: 1-The long vowel /ɔ:/ is articulated with medium lip-rounding. 2- The back of the tongue is raised between half-open and half-close positions. 3- No contact is being made between the tongue and the upper molars. /ɔ:/ is described as a ‘mid, back, rounded, long vowel’."
-                },
-                {
-                  "p": "d) /ʊ/"
-                },
-                {
-                  "p": "Examples: u, as in: pull, sugar, cushion, bullring, butcher, fulfill o, as in: wolf, woman, bosom, Wollongong /'wʊləngɒŋ/ oo, as in: good, rook, wood, wool, look, took, hooker, wooden, childhood ou, as in: group, could, should, would, courier or, as in: Worcester’ /'wʊstə/; worsted (cloth) /'wʊstɪd/ Vocabulary: ‘Wollongong’ /'wʊləngɒŋ/: a seaside city located in the Illawarra region of New South Wales, Australia"
-                },
-                {
-                  "p": "‘Worcester’ /'wʊstə/: is a cathedral city in Worcestershire /'wʊstəʃə/, England, 136 km North West of London Description: 1- The short vowel /ʊ/ is articulated with the part of the tongue nearer to the centre than to the back, which is raised just above half-close position. 2- The tongue has a lax state (compared with the tenser /ʊ:/. 3- No firm contact is being made between the tongue and the upper molars. /ʊ/is described as a ‘high, back, rounded, short vowel’. e) / u:/ Examples: oo, as in: mood, school, food, cartoon, blooming, rooster, poodle, loosen o, as in: do, who, two, prove, lose, whom, move, lose, improve, remove ou, as in: group, soup, troupe, wound, through, route, crouton, routine u, as in: rude, June, accuse, beautiful, abuse, induce, illusion, include ew, as in: chew, crew, flew, screw, shrewd, brewery, cashew ue, as in: blue, flue, fluent, cruelly, pursue, queue, revue, rescue, subdue ui, as in: juice, cruise, bruit, recruit, bruise, suitcase, sluice, suitor oe, as in: shoe, canoe ooe, as in: cooed, mooed, tattooed, wooed iew, as in: view, review, interview, viewpoint Note: In many cases of the spelling u, eu, ew, ue, ui, /u :/ is preceded by /j/, e.g. music, duke, new, few, hue, argue, nuisance, beauty; in some words, both /u:/ and /ju:/ are heard, e.g. ‘suit’ /sju:t/ or /su:t/, ‘enthusiasm’ /ɪn'θju:ziæzəm/ or /ɪn'θu:ziæzəm/. Long [ʊ :], as in two, blue, food, move Reduced [ʊ ], as in boot, fruit, hoof, group, douche, hoop Note: / ʊ: / does not normally occur before [ŋ] Description: 1- RP long vowel / u: / is a back close vowel, with a raising relaxed tongue. 2- The articulation of / u: / is tense compared with that of /ʊ/. 3- No firm contact is made between the tongue and the upper molars. The lips tend to be closely rounded and centralized. /u:/ is described as a ‘high, back, rounded, long vowel’. Vocabulary: ‘poodle’ /pu:dl/: a type of dog with thick curling hair, usually cut in special shapes ‘crouton’ /kru:tɒn/: (French) a small square piece of bread toasted or cooked in flat and eaten in soup ‘shrewd’/ʃr:d/: well-reasoned and likely to be right; clever in judgment ‘brewery’ /'brʊu:əri/ a place where beer is made ‘cashew’ /kæʃu: ; kəʃʊ:/: an edible kidney-shaped nut, rich in oil and protein ‘subdue’ /səb'dju:/: overcome, quieten, or bring under control"
-                },
-                {
-                  "p": "‘bruise’ /bru:z/: an injury appearing as an area of discoloured skin on the body, caused by a blow or impact rupturing underlying blood vessels ‘sluice’ /slu:s/: a sliding gate or other device for controlling the flow of water, especially one in a lock gate ‘cooed’ /ku:d/: past of ‘coo’(of a pigeon or dove): make a soft murmuring sound ‘mooed’ /mu:d/: past of ‘moo’ deep vocal sound of a cow ‘tattooed’ /tæ'tu:d/: past &amp; pp. of ‘tattoo’: mark (a person or part of the body) with an indelible design by inserting pigment into punctures in the skin ‘wooed’ /wu:d/:past of ‘woo’; try to gain the love of someone, typically a woman, especially with a view to marriage."
-                },
-                {
-                  "h": "7. ENGLISH DIPHTHONGS"
-                },
-                {
-                  "p": "(Lecture 4)"
-                },
-                {
-                  "p": "So far, the discussion has characterised pure vowels with a single perceived auditory quality, which are known as monophthongs. Such vowels remain constant in their articulation process and do not glide. There are 12 monophthongs in English: /ɪ/, /iː/, /ʊ/, /uː/, /ʌ/, /ɑː/, /ɒ/, /ɔː/, /e/, /æ/, /ɜː/, /ə/. Diphthongs are vowels in which two vowel qualities can be perceived, and the articulators move from the production of one vowel to the other. The first part of the diphthong is longer and stronger than the second and is often referred as to the nucleus of the diphthong. The second part is just a glide whose full formation is generally not accomplished. The organs of speech only move toward the articulation of the glide, but they are not set to pronounce it fully. The total number of diphthongs is eight: /eɪ/, /aɪ/, /ɔɪ/, /ɪə/, /eə/, /ʊə/, /əʊ/, /aʊ/. Diphthongs are usually grouped into the following three categories, depending on the height and advancement of the tongue. The diphthongs that glide toward the vowel /ə/ in the centre of the oral cavity are known as centring to /ə/: /ɪə/, /eə/, /ʊə/. Thus, the English eight diphthongs are divided into five closing diphthongs and three centering ones. They are structured as follows:"
-                },
-                {
-                  "p": "the diphthongs that glide toward a higher position in the"
-                },
-                {
-                  "p": "1)mouth Centeringto reach the close sound diphthongs /ɪ/ are towards theknown as closing /ə/ (schwa) to /ɪ/: vowel, as the symbols indicate. The diphthongs /eɪ/,glide that /aɪ/, toward /ɔɪ/; a higher position in the mouth to reach the close sound /ɪ/ are known as closing to Figure 11. /ɪ/: /eɪ/, /aɪ/, /ɔɪ/; (Figure 11)"
-                },
-                {
-                  "p": "Figure 11. Centring Diphthongs"
-                },
-                {
-                  "p": "a) /ɪə Examples: eer, as in: deer, veer, leer, peered, cheering, career, charioteer, profiteer ear, as in: near, year, fear, theater, appear, gear, smear, weary, disappear ere, as in: here, sere, adherence, atmosphere, sphere, severe, cashmere eir, as in: weird, Madeira ier, as in: burier, fierce, healthier, flakier, heavier, merrier, worrier iu, as in: medium, premium, stadium, podium ia, as in: media, Celia, podia, Claudia, Numidia, onomatopoeia eo, as in: theory, theological, theoretical, ea, as in: idea, ideal, real, beard, realism ir, as in: fakir eu, as in: museum Vocabulary: ‘veer’ /vɪə/: a sudden change of direction ‘charioteer’ /tʃærɪə'tɪə/: a chariot driver ‘smear’ /smɪə/: a spot made by an oily or sticky material as ink ‘sere’ /sɪə/: (especially of vegetation) dry or withered ‘onomatopoeia’ /ɒnəmætə'pɪə /: The formation of a word from a sound associated with what is named Description: 1) The diphthong of RP English /ɪə/ starts from the area below close position used for /ɪ/, and then the tongue moves in the direction of the more open variety of /ə/. 2) The lips are neutral throughout, with a slight movement from spread to open."
-                },
-                {
-                  "p": "b) /eə/"
-                },
-                {
-                  "p": "Examples: are, as in: dare, rare, share, square, welfare, prepare, hardware, careless ar, as in: Mary, precarious, scarcely, sectarian, egalitarian, declarer air, as in: air, fair, pair, chair, fairly, aircraft, armchair, laird, despair ear, ea, as in: bear, pear, wear, tear (v), bugbear, whereas ere, as in: therefore, anywhere, therein eir, as in: theirs, heir, heirloom Vocabulary: ‘precarious’ /prɪ'keərɪəs/: unsafe; not firm or steady; dependent on chance; uncertain ‘egalitarian’ /ɪgælə'teərɪən/: holding or showing the belief that all men are equal &amp; should have equal rights and advantages ‘laird’ /leəd/: (in Scotland) a person who owns a large estate ‘bugbear’ /'bʌgbeə/: a cause of concern, perhaps without reason; a cause of obsessive fear, irritation, or loathing ‘heirloom’ /'eəlʊ:m/: a valuable object that has belonged to a family for several generations. Description: 1) The diphthong /eə/ starts in the half-open front position, and moves in the direction of the centre towards the /ə/. This is very clear when the diphthong is final in the cases of a syllable closed by a consonant and in an open syllable. 2) During the realization of /eə/, the lips are neutrally open."
-                },
-                {
-                  "p": "c) /ʊə/"
-                },
-                {
-                  "p": "Examples: oer, as in: doer oor, as in: poor, moor our, as in: tour, dour ua, as in: truant, usually ue, as in: fluent, cruelty ur, as in: curious, spurious, during, purity, security ure, as in: pure, endure, cure, sure Note: /ʊə/ in: jewel /'djʊ:əl/ Vocabulary:"
-                },
-                {
-                  "p": "‘moor’ /mʊə/: a wide, open raised area of land, covered with rough grass or low bushes, that is not farmed because of its bad soil ‘dour’ /dʊə/: hard and cold in one’s manner; unfriendly; unsmiling ‘spurious’ /'spʊərɪəs/: not being what it purports to be; false or fake ‘endure’ /ɪn'djʊə/ suffer (something painful or difficult) patiently Description: 1) The diphthong /ʊə/ glides from the back tongue position of /ʊ/ towards the centre where /ə/ forms the end-point of all three centring diphthongs. 2) The lips are somewhat rounded at the beginning of the glide to become neutrally spread as the glide progresses."
-                },
-                {
-                  "p": "2) Closing Diphthongs towards /ɪ/. the diphthongs that glide toward a higher position in the mouth to reach the close sound /ɪ/ are known as closing to /ɪ/: /eɪ/, /aɪ/, /ɔɪ/ (Figure 12)"
-                },
-                {
-                  "p": "Figure 12. Closing to /I/ diphthongs in the cardinal vowel diagram"
-                },
-                {
-                  "p": "d) /eɪ/ Examples: a, as in: state, narrate, female, patient, wasteful, inhalator, information ai, as in: waist, main, wait, aim, again, complain, failure, faithful, straight ay, as in: may, lay, away, always, railway, birthday, nowadays, Norway ei, as in: eight, veil, sleigh, beige, weigh, rein, vein, neigh, feign, neighbour ey, as in: they, prey, whey, hey, grey, convey, survey, purvey, abeyance ea, as in: great, steak, break, breaker au, as in: gauge /geɪdʒ/ ao, as in: gaol /geɪl/ Note: halfpenny /’heɪpnɪ/; cocaine /kəʊ’keɪn/; Vocabulary:"
-                },
-                {
-                  "p": "‘inhalator’ /ɪnhə’leɪtə/: a device for inhaling something, especially oxygen ; a respirator ‘sleigh’ /sleɪ/: a vehicle which slides along snow on two metal blades, esp. for carrying people and for pulling by a horse ‘neigh’ /neɪ/: the long and loud cry that a horse makes ‘feign’ /feɪn/: 1- pretend to be affected by(a feeling, state, or injury) 2- to invent (an excuse, reason, etc) ‘gauge’ /geɪdj/: an instrument or device for measuring the magnitude, amount, or content of something, typically with a visual display of such information ‘gaol’ /djeɪl/: prison ; jail ; imprisonment Description: 1) The diphthong /eɪ/ glides from slightly below half-close front position and moves in the direction of below close position towards /ɪ/. 2) The lips are spread throughout."
-                },
-                {
-                  "p": "b) /aɪ/ Examples: I, as in: rite, dime, sine, bite, dive, riding, climate, kiting, slider, writing y, as in: try, cry, dry, type, style, psychic, hyponymy, psychology igh, as in: high, light, knight, fight, slight, fighter, nightmare, frightening eigh, as in: height ie, as in: die, lie, pie, tried, pie, tied, flies, tried, fried, skied ye, as in: dye, rye ei, as in: either ai, as in: aisle ye, as in: bye Vocabulary: ‘rite’ /raɪt/: a religious ceremony or act ‘dime’ /daɪm/: a ten-cent coin ‘hyponymy’ /haɪ’pɒnəmi/: subordination ‘knight’ /naɪt/: (in former times) a noble soldier on horseback serving a rule Description: 1- The diphthong /aɪ/ starts at a point just behind the front open position and glides towards the position of /ɪ/. 2- The tongue is raised to a level below the position of the cardinal vowel [e]. 3- The lips change from a neutral to a loosely spread shape."
-                },
-                {
-                  "p": "c) /ɔɪ/"
-                },
-                {
-                  "p": "Examples: oi, as in: spoil, voice, point, moist, avoid, rejoin, noisy, toilet, boisterous oy, as in: boy, toy, royal, destroy, cowboy, enjoy, loyalty, employ, coyness uoy, as in: buoy Vocabulary: ‘moist’ /mɔɪst/: slightly wet, damp or humid ‘boisterous’ /'bɔɪstərəs/: (of a person) noisy, energetic, and cheerful ; rowdy ‘coyness’ /'kɔɪnəs/: (especially in a woman or her behaviour) the quality to be prettily modest or humble in the presence of others so as to attract attention ‘buoy’ /bɔɪ/: a floating object fastened to the bed of the sea to show ships where there are rocks. Description: 1) For the diphthong /ɔɪ/, the tongue glide begins at a point between the back half- open and open positions and moves in the direction of /ɪ/. 2) The tongue moves from back to the front. 3) The lips start as open rounded, then changes into neutral shape."
-                },
-                {
-                  "p": "1) Closing diphthongs towards /ʊ/: The diphthongs that glide toward a higher position in the mouth to reach the sound /ʊ/ and are known as closing to /ʊ/: /əʊ/, /aʊ/."
-                },
-                {
-                  "p": "Figure 13. Closing to /ʊ/ diphthongs in the cardinal vowel diagram"
-                },
-                {
-                  "p": "a) /əʊ/ Examples: o, as in: so, Rome, fold, bold, homeless, folder, colder, clothes, imposing oa, as in: soak, loam, foals, loader, download, croaker, roaming, goading oe, as in: toe, doe, sloe, foe, hoe, aloe, woe"
-                },
-                {
-                  "p": "ou, as in: soul, though, shoulder ow, as in: throw, know, bowl, widow, blowing, slower, Note: /əʊ/ in mauve ; brooch ; beau ; sew ; don't ; won't (Gimson 1989: 134) Vocabulary: ‘soak’/səʊk/: make or allow something to become thoroughly wet by immersing it in liquid ‘loam’ /ləʊm/: a fertile soil of clay and sand containing humus ; mud ‘croaker’ /'crəʊkə/: are creatures such as frogs which make a deep low noise ‘roaming’ /'rəʊmɪŋ/: move about or travel aimlessly, especially over a wide area ‘goading’ /'gəʊdɪŋ/: provoking or annoying someone so as to stimulate some action or reaction from his part ‘sloe’ /sləʊ/: a small bitter kind of plum with dark purple skin that is the fruit of the blackthorn. ‘aloe’ /ə'ləʊ/: a kind of a tropical Asian tree ‘woe’ /wəʊ/: great sorrow or distress Description: 1) The diphthong /əʊ/ begins at a mid-position between half-close and half-open and moves towards /ʊ/. 2) The lips start as neutral for the first part /ə/ and then change to round for the second segment /ʊ/. b) /aʊ/ Examples: ou, as in: doubt, cloud, plough, house, sound, shouted, clouding, louder ow, as in: how, town, fowl, allow, crowded, download, flowering, however Vocabulary: ‘fowl’ /faʊl/: a domestic cock or hen ‘owl’ /aʊl/: any of several types of night bird with large eyes, supposed to be very wise ‘cowl’ /kaʊl/: a loose head covering for the whole of the head but not for the face, esp. worn by monks ‘fount’ /faʊt/: the place where something begins or comes from like (a spring of water) ‘lout’ /laʊt/: a rough awkward man or boy with bad manners Description: 1) The diphthong /aʊ/ starts at a point between the back and front open positions, slightly more fronted than the position for /a:/, and then moves in the direction of /ʊ/. 2) The tongue is raised at the half-close level. 3) The lips change from a neutrally open to a weakly rounded position."
-                },
-                {
-                  "h": "7. ENGLISH TRIPHTHONGS"
-                },
-                {
-                  "p": "(Lecture 5)"
-                },
-                {
-                  "p": "In phonetics, a triphthong (/ˈtrɪfθɒŋ/ or /ˈtrɪpθɒŋ/) (from Greek “triphthongos”, literally “with three sounds”, or “with three tones”) is a monosyllabic vowel combination involving a quick but smooth movement of the articulator from one vowel quality to another that passes over a third, all produced rapidly and without interruption. Roach (2009: 19) describes triphthongs as “composed of the five closing diphthongs […] with a schwa added on the end”. While “pure” vowels ‘monophthongs’ have one target articulator position, diphthongs have two, and triphthongs three. For instance, a careful pronunciation of the word ‘hour’ begins with a vowel quality similar to /ɑ:/, goes on to a glide towards the back close rounded area (for which we use the symbol /ʊ/), then ends with a mid-central vowel (schwa, /ə/). We use the symbols /aʊə/ to represent the way we pronounce the word ‘hour’. In English, triphthongs can be looked at as being composed of the five closing diphthongs described in the last section, with /ə/ added to the end. The five examples of triphthongs are given below:"
-                },
-                {
-                  "p": "TRIPHTHONGS"
-                },
-                {
-                  "p": "Closing Diphthongs + Schwa /ә/"
-                },
-                {
-                  "p": "eɪ + ә = /eɪә/ әʊ + ә = /әʊә/ aɪ + ә = /aɪә/ aɪ + ә = / aɪә/ ɔɪ + ә = /ɔɪә/"
-                },
-                {
-                  "p": "a) /eɪə/ Examples: ayer, as in: prayer, layer, player, slayer yor, as in: mayor, conveyor, purveyor aya, as in: betrayal, Himalayas, layabout, jambalaya eya, as in: conveyance ayo, as in: bayonet ei, as in: reification ao, as in: Laodicean ia, as in: via, liars, friable, diastema, diabolic, dialectal, adiabatic maniacal, io, as in: lion, diocese, pioneer, violin, biotechnology, Compare: [eɪ], [eɪə] pray, prayer; lay, layer; slay, slayer Description: 1) In the articulation of the triphthongs /eɪə/, the tongue moves from slightly below half-close front position in the direction of below close position towards /ɪ/, then to the centre where /ə/ forms the endpoint. 2) The lips change from spread to neutral position. Vocabulary: ‘slayer’ /sleɪə/: killer, esp. violently ‘purveyor’ /pɜ:veɪə/: a seller or firm that supplies food to a large group ‘layabout’ /leɪə'baʊt/: a person who habitually does little or no work ‘conveyor’/kən'veɪə/: a person or thing that transport goods or anything-else ‘bayonet’ /'beɪənət/: a long knife fixed to the end of a soldier’s gun (riffle)"
-                },
-                {
-                  "p": "‘reification’ /reɪəfɪ'keɪʃən/ : the act of representing an abstraction as a physical thing; objectification ‘Laodicean’/leɪə'dəsi:n/ : a person with a halfhearted attitude toward religion or politics."
-                },
-                {
-                  "p": "c) /aɪə"
-                },
-                {
-                  "p": "Examples: ire, as in: fire, admire, aspire, satire, esquire, require, empire, entire ia, as in: liar, trial, viable, diary, dialogue, reliance, diagnosis, triangle ier, as in: fiery, hierocracy, hierophant, hierarchy, supplier, ie, as in: diet, variety, scientific, dietitian, varietal, societal yer, as in: flyer, lyre, dryers, fryers io, as in: lion, zwitterions, Orion, iodine, calliope ir, as in: iron, Epirus Compare: [aɪ], [aɪə] high, higher; lie, lyre; fly, flyer; try, trial; pie, empire Description: 1) In the articulation of the triphthongs /aɪə/, the tongue starts at a point just behind the front open position and glides towards the position of /ɪ/, and then it is raised to the centre where /ə/ forms the endpoint. 2) The lips change from an open to a neutral shape. Vocabulary: ‘satire’ /sæ'taɪə/: (usu. in literature, theatre or work of art), the use of humour, irony; exaggeration, or ridicule to expose and criticize people’s stupidity or vices. ‘esquire’ /ɪs'kwaɪə /: a title appended (added) to a lawyer’s name ‘viable’ /'vaɪəbl /: capable of working successfully; feasible ‘fiery’/'faɪəri/: consisting of fire or burning strongly and brightly ‘hierophant’ /'haɪərəfænt /: a person, especially a priest in ancient Greece, who interprets sacred mysteries or esoteric (mystic) principles ‘iodine’ /aɪə'di:n /: the chemical element of atomic number 53, a nonmetallic element forming black crystals and a violet vapour ‘calliope’/kə'laɪəpi: /: a keyboard instrument resembling an organ but with the notes produced by stream whistles, used chiefly on showboats and in travelling fairs."
-                },
-                {
-                  "p": "d) /ɔɪə/ Examples: oy, as in: loyal, coyer, royal, joyous, enjoyable, annoyance, flamboyant oi, as in: coir, uncoil, Illinoisan,"
-                },
-                {
-                  "p": "Compare: [ɔɪ], [ɔɪə] Roy, royal; joy, joyous; enjoy, enjoyable; coin, uncoil Description: 1) In the articulation of the triphthongs /ɔɪə/, the tongue starts at a point between the back half-open and open positions and moves in the direction of /ɪ/, and then it is lowered to the centre where /ə/ forms the endpoint. 2) The lips change from a rounded to a neutral shape. Vocabulary: ‘coyer’ /kɔɪə/: (esp. with reference to a woman) making a pretense of shyness or modesty that is intended to be alluring; timid; shy; bashful, ‘flamboyant’ /flæm'bɔɪə/: (of a person or their behaviour), tending to attract attention because of their exuberance, confidence, and stylishness ‘coir’ /kɔɪə/: fiber from the outer husk (skin) of the coconut, used for making ropes and matting ‘uncoil’ /ʌŋ'kɔɪə/: solve; resolve; fix; settle ‘Illinoisan’ /ɪlə'nɔɪə/: of or relating to characteristics of the US state of Illinois or its inhabitants ‘Roy’ /rɔɪ/: a city in northeastern Utah, a Southwestern suburb of Ogden, population 35.672."
-                },
-                {
-                  "p": "2) a) /əʊə/"
-                },
-                {
-                  "p": "Examples : ower, as in: grower, slower, lower, mower, widower, borrower Compare: [əʊ] , [əʊə]: grow, grower ; low, lower ; slow, lower ; widow, widower Vocabulary: ‘mower’ /'məʊə/: a machine for cutting grass in gardens, having blades that turn round as it moves ; reaper ; binder Description: 1) In the articulation of the triphthongs /əʊə/, the part of tongue begins at a mid- position between half-close and half-open and moves towards /ʊ/, and then glides back in the direction of the centre for /ə/ as an endpoint. 2) The lips start as neutral for the first part /ə/, change to round for the second segment /ʊ/, and then change back to their neutral shape."
-                },
-                {
-                  "p": "e) /aʊə/ Examples: ower, as in: power, flower, shower, powerful, glowering owe, as in: dowel, vowel, ou, as in: foul our, as in: flour, hour, lour, glour, stourbridge,"
-                },
-                {
-                  "p": "owa, as in: coward, dowager owr, as in: dowry, Note: bow and scrape /baʊən(d)əskreɪp/ (in context); gaur /gaʊə/ Compare: [aʊ] , [aʊə]: how, hour ; shout, shower ; town, tower ; powder, power Description: 1) In the articulation of the triphthongs /aʊə/, the body of tongue starts at a point between the back and front open positions and then moves in the direction of back close for /ʊ/ before it is lowered towards the centre for /ə/ as an endpoint. 2) The lips change from a neutrally open to a strongly rounded position, and then to the neutral position. Vocabulary: ‘glowering’ /'glaʊərɪŋ /: have an angry or sullen look on one’s face; scowl ‘dowel’ /daʊə/: a peg of wood, metal, or plastic without a distinct head, used for holding together components of a structure ‘lour’ /laʊə/: to look in a dissatisfied bad-tempered manner; frown ‘stourbridge’ /'staʊəbrɪdʒ /: a market town in the West Midlands county of England ‘dowager’ /'daʊədʒə/: a widow with a title or property derived from her late husband ‘dowry’/'daʊəri:/: property or money brought by a bride to her husband on their marriage ‘bow and scrape’ /'baʊən(d)əskreɪp/: to make a deep bow with the right leg drawn back (thus ‘scraping’ the floor), left hand pressed across the abdomen, right held aside ‘gaur’ /gaʊə/: a large wild ox native to India and Malaysia."
-                }
-              ]
-            },
-            {
-              "heading": "English Vowels",
-              "blocks": [
-                {
-                  "p": "Module: Phonetics"
-                },
-                {
-                  "p": "Lecture 4: English Vowels"
-                },
-                {
-                  "p": "Introduction We use three (3) principles (tongue-height/frontness vs. backness/ lip- position) to describe the English vowels. There is a large number of vowel sounds with different degrees of the length (short or long) described in relation to the cardinal vowels. A-Short vowels: the symbols for these short vowels are: ɪ - e - æ - Ʌ - ɒ - ʊ - ə 1- ɪ as in fish, rich, dish, give."
-                },
-                {
-                  "p": "The diagram below (figure 5) shows that this vowel is in the close front area. The lips are slightly spread. 2- e as in yes, men, rest, beg, tell, sell. This is a front vowel between half close and half open. The lips are slightly spread."
-                },
-                {
-                  "p": "3- æ as in cat, fat, bat, hat. This vowel is front open. The lips are slightly spread. 4- Ʌ as in but, cut, dust, rush, some, sun, cup. This is a central vowel between half open and open. The lips are neutral. 5-ɒ as in not, hot, dog, rock, top, gone, cross, lot. The vowel is back between half open and open. The lips are slightly rounded. 6- ʊ as in put, push, should, could, book, look. It is near to the cardinal vowel [u] but it is more open . The lips are rounded. 7- ə as in oppose, perhaps, teacher, It is a central vowel with neutral lips. It is called schwa."
-                },
-                {
-                  "p": "[pic]"
-                },
-                {
-                  "p": "B- Long vowels: there are five (5) long vowels. They tend to be longer than the short vowels. The symbols for these long vowels are: i: - ɜ: - a: - ͻ: - u: 1- i: as in see, free, peace, leave, speech. This vowel is near to the cardinal vowel [i]. It is close front. The lips are slightly spread. 2- ɜ: as in first, third, girl, earth, learns. This is a central vowel with neutral lips. 3- a: as in dark, arm, large, half, mark, car. This is an open back vowel near to the cardinal vowel [a]. The lip-position is neutral. 4- ͻ: as in daughter, more, short, for. This is a back vowel between half close and half open. The lips are rounded 5- u: as in food, tool, soon, wood, rule, blue, choose. This vowel is back close with rounded lips. It is near to the cardinal vowel [u]. The long vowels are different from the short vowels not only in length but also in quality (tongue shape and position and lip position). If we compare short ɪ with long i: or short ʊ with long u: or short æ with long a:, we can see differences in tongue shape and position and lip-position, as well as in length."
-                },
-                {
-                  "p": "[pic]"
-                },
-                {
-                  "h": "----------------------- 1"
-                }
-              ]
-            }
-          ],
-          "cheat": [
-            "The classification of English vowel sounds, including monophthongs, diphthongs, and triphthongs.",
-            "The supplied first-year course document covers both first- and second-semester material but does not label the semester allocation of individual sections."
-          ],
-          "practice": [
-            {
-              "question": "Explain the main concepts covered in classification of vowel sounds.",
-              "term": "Classification of Vowel Sounds",
-              "definition": "The classification of English vowel sounds, including monophthongs, diphthongs, and triphthongs.",
-              "example": "Use an example from the corresponding course section."
-            },
-            {
-              "question": "Give a clear explanation of one key distinction or classification in classification of vowel sounds.",
-              "term": "Key distinction or classification",
-              "definition": "State the distinction using the terminology in the course section.",
-              "example": "Use the relevant examples from the course section."
-            }
-          ],
-          "placementNote": "The course objectives state that this first-year document covers material from both semesters, but it does not identify the semester for each unit. This unit is included provisionally and must be checked against the instructor's S1 programme.",
-          "aids": [
-            {
-              "memoryTip": "For a pure vowel, describe the tongue first (height and advancement), then the lips, and finally tenseness and length where relevant."
-            }
-          ],
-          "displayType": "Section"
-        },
-        {
-          "id": "phonetics-08",
-          "lectureNumber": 8,
-          "title": "Syllable Structure",
-          "tag": "PHONETICS · SEMESTER PLACEMENT TO VERIFY",
-          "summary": "The structure of syllables, including onset, nucleus, coda, and syllabic consonants.",
-          "semester": "1",
-          "section": "Phonetics",
-          "verbatim": true,
-          "sections": [
-            {
-              "heading": "Syllable Structure",
-              "blocks": [
-                {
-                  "h": "8. SYLLABLE STRUCTURE"
-                },
-                {
-                  "p": "The syllable is a unit containing one and only one vowel either alone as in “I” /aɪ/ or surrounded by consonants in certain arrangements. In English, a minimum syllable is formed by a single vowel, e.g. “are” /ɑː/, or /ɔː/. Longer syllables have one or more consonants preceding or following the vowel, e.g. meet /miːt/, tick /tɪk/, kicked /kɪkt/, consonant /ˈkɒn.sə.nənt/, simplify /ˈsɪm.plɪ.faɪ/, syllable /ˈsɪ.lə.bl/"
-                },
-                {
-                  "p": "Counting Syllables: To find the number of syllables in a word, follow the next steps 1. Count the vowel sounds in the word. 2. Subtract any silent vowels, (like the silent e at the end of the word) such as: rate /reɪt/. 3. Diphthongs count as one vowel sound like: Time /taɪm/, don’t /dəʊnt/, toy /tɔɪ/. 4. The number of vowel sounds must be the same as the number of syllables, such as: receive /rɪˈsiːv/, perhaps /pəˈhæps/, intend /ɪnˈtend/, record (v) /rɪˈkɔːd/, many /ˈmeni/"
-                },
-                {
-                  "h": "8.1. The Structure of the Syllable"
-                },
-                {
-                  "p": "Phonologically, the syllable is a unit of phonological organisation whose central component is a nucleus, which is normally a vowel, and which may be preceded or followed by consonants. The vowel in the centre of the syllable is called the syllable nucleus, and the optionally surrounding consonants are defined as margins. The initial margin is the onset, whereas the final margin is called the coda. The general structure of a syllable consists of three segments:"
-                },
-                {
-                  "p": "Onset (ω): (optional)"
-                },
-                {
-                  "p": "Consonant(s) preceding the nucleus. Except for /ŋ/, all consonants in English can appear as onsets. In the following examples the onsets are in bald type: fat, speak, string. If the first syllable of a word begins with a vowel, this syllable has a zero onset, as in ‘apply’, ‘artist’"
-                },
-                {
-                  "p": "Coda (κ): (optional)"
-                },
-                {
-                  "p": "Coda is usually one or more consonant. The coda may or may not exist in some syllables. For example: ‘mean’ /n/, ‘fight’ /t/, ‘red’ /d/ The syllable is usually considered right-branching, i.e. nucleus and coda are grouped together as a \"rime\" (rhyme) and are only distinguished at the second level."
-                },
-                {
-                  "p": "Rhyme (ρ) (obligatory)"
-                },
-                {
-                  "p": "Right branch, contrasts with onset, splits into nucleus and coda: In some theories of phonology, these syllable structures are displayed as tree diagrams (similar to the trees found in some types of syntax). The nucleus is usually the vowel in the middle of a syllable. The onset is the sound or sounds occurring before the nucleus, and the coda (literally 'tail') is the sound or sounds that follow the nucleus. The term rhyme covers the nucleus plus coda. In the one-syllable English word cat, the nucleus is / æ / (the sound that can be shouted or sung on its own), the onset / k /, the coda / t /, and the rime / æt /. This syllable can be abstracted as a consonant-vowel-consonant syllable, abbreviated CVC."
-                },
-                {
-                  "p": "Languages vary greatly in the restrictions (constraints) on the sounds making up the onset, nucleus and coda of a syllable, according to what is termed a language's phonotactics."
-                },
-                {
-                  "p": "8.1.1. Onset The onset is the consonant sound or sounds at the beginning of a syllable, occurring before the nucleus. Most syllables have an onset. Some languages restrict onsets to be only a single consonant, while others allow multi-consonant onsets according to various rules. For example, in English, onsets such as pr-, pl- and tr- are possible but tl- is not, and sk- is possible but ks- is not."
-                },
-                {
-                  "p": "8.1.2. Nucleus The nucleus is usually the vowel in the middle of a syllable. Generally, every syllable requires a nucleus (sometimes called the ‘peak’), and the minimal syllable consists only of a nucleus, as in the English words “eye” /aɪ/ or “owe” /əu/. The syllable nucleus is usually a vowel, in the form of a monophthong, diphthong, or triphthong, but sometimes is a syllabic consonant. By far the most common syllabic consonants are sonorants like [l], [m], [n] or [ŋ]."
-                },
-                {
-                  "p": "8.1.3. Coda The coda comprises the consonant sounds of a syllable that follow the nucleus, which is usually a vowel. The combination of a nucleus and a coda is called a rime/rhyme. Some syllables consist only of a nucleus with no coda. Some languages' phonotactics limit syllable codas to a small group of single consonants, whereas others allow any consonant phoneme or even clusters of consonants. A coda-less syllable of the form V, CV, CCV, etc. (V = vowel, C = consonant) is called an open syllable (or free syllable), while a syllable that has a coda (VC, CVC, CVCC, etc.) is called a closed syllable (or checked syllable). Almost all languages allow open syllables, but some, such as Hawaiian, do not have closed syllables."
-                },
-                {
-                  "h": "8.2. Syllabic Consonants"
-                },
-                {
-                  "p": "Some syllables have syllabic consonants as their nucleus. Words like bottle /ˈbɒtl/, trouble /ˈtrʌbl/, pigeon /ˈpɪdʒn/, often /ˈɒfn/ are formed by two syllables, though they do not have a vowel as the nucleus. Instead, consonants may serve the function of the nucleus, and in these positions, they"
-                },
-                {
-                  "p": "are noted with a small vertical diacritics underneath the symbol (ˌ), e.g. /ˈtrʌbl/, /ˈpɪdʒn̩/. In other words, a Syllabic Consonant is a consonant that replaces the vowel [ə] in a syllable. They make it possible to make some short syllables shorter and simpler. Syllabic /n̩/ is the most common syllabic consonants which is found after alveolar plosives and fricatives; in the case of /t, d/ sounds followed by /n/. Such as: Eaten /ˈi:tn /, seven /ˈsevn/. The syllabic consonants are /l/ and /n/, yet /r/, /m/, and /ŋ/ can also acquire syllabic positions, especially under the influence of some processes in connected speech. If distributed in word final position or if preceded by a vowel, those consonants do not count as syllabic. Compare the following examples: sadden /sædn̩ /, sand /sænd/, doesn’t /dʌzn̩t/, don’t /dəʊnt/ The division of words into syllables is referred to as syllabification, which helps to distinguish between words according to the number of syllables they possess.  Monosyllabic (one syllable): A, the, cold, quite, trade, hide, start, clean, chair, sign.  Disyllabic (two syllables): Quiet, party, today, partner, doctor, Friday, over, chicken.  Trisyllabic (three syllables): Fantastic, expensive, wonderful, temptation, technical.  Polysyllabic (more than three syllables): Misunderstanding, American, psychology, conversation. Syllables are often defined as strong or weak. The strong syllables are relatively longer, more intense, and different in quality as they appear in stressed positions of a word (see section on Word Stress). The weak syllables contain either /ə/, /i/ or /u/. Syllabic consonants are also counted as forming weak syllables. The transcription of monosyllabic words is very straightforward. It involves the recognition of concrete sounds and relating them to their phonemic symbols."
-                }
-              ]
-            }
-          ],
-          "cheat": [
-            "The structure of syllables, including onset, nucleus, coda, and syllabic consonants.",
-            "The supplied first-year course document covers both first- and second-semester material but does not label the semester allocation of individual sections."
-          ],
-          "practice": [
-            {
-              "question": "Explain the main concepts covered in syllable structure.",
-              "term": "Syllable Structure",
-              "definition": "The structure of syllables, including onset, nucleus, coda, and syllabic consonants.",
-              "example": "Use an example from the corresponding course section."
-            },
-            {
-              "question": "Give a clear explanation of one key distinction or classification in syllable structure.",
-              "term": "Key distinction or classification",
-              "definition": "State the distinction using the terminology in the course section.",
-              "example": "Use the relevant examples from the course section."
-            }
-          ],
-          "placementNote": "The course objectives state that this first-year document covers material from both semesters, but it does not identify the semester for each unit. This unit is included provisionally and must be checked against the instructor's S1 programme.",
-          "aids": [
-            {
-              "memoryTip": "The syllable structure is read from left to right: onset → nucleus → coda. The nucleus is the central component."
-            }
-          ],
-          "displayType": "Section"
-        },
-        {
-          "id": "phonetics-09",
-          "lectureNumber": 9,
-          "title": "Word Stress",
-          "tag": "PHONETICS · SEMESTER PLACEMENT TO VERIFY",
-          "summary": "Word stress, its placement, stress in word-class pairs, and stress shift.",
-          "semester": "1",
-          "section": "Phonetics",
-          "verbatim": true,
-          "sections": [
-            {
-              "heading": "Word Stress",
-              "blocks": [
-                {
-                  "h": "9. WORD STRESS"
-                },
-                {
-                  "p": "Syllabification is closely connected with the accentual structure of words, which is known as the word stress or lexical stress. In transcription, a superscribed vertical line appears before the stressed syllable e.g. never /ˈnevə/, agree /əˈgriː/. Every disyllabic or polysyllabic word is pronounced with one or more syllables emphasized more than the remaining syllables in the word. Stress is usually equated with the notions of emphasis and strength, as the stressed syllables seem to be pronounced with more effort than unstressed ones. Roach (2009: 73) defines it as a prominence that is determined by four main factors: loudness, vowel length, vowel quality and pitch. In Table 11 the stressed syllables are opposed to unstressed ones:"
-                },
-                {
-                  "p": "Loudness Vowel length Vowel quality Pitch Stressed Loud long Strong High syllables Unstressed Quiet short Weak Low syllables"
-                },
-                {
-                  "p": "Table 9. The prominence characteristics of stressed and unstressed syllables (adapted from Roach 2009: 74) 9.1. Placement of Stress"
-                },
-                {
-                  "p": "The position of the stress determines the different types of it as described below. In many languages, word stress is fairly predictable, i.e. it is determined by rules that apply to the majority of entries in the vocabulary. These languages are said to have fixed stress. However, languages with free stress have a vocabulary for which stress placement is difficult to predict."
-                },
-                {
-                  "p": "English is a free stress language. Moreover, free word stress may be either constant (remaining on the same syllable in different word class or in different derivatives from the same root, e.g. wonder, wonderful, wonderfully) or shifting (varying between the syllables, e.g. proverb, proverbial). Although English is a free stress language, it is possible to predict the stress placement according to the following information as indicated in Roach (2009: 76): the syllable number in the word, the phonological structure of the syllable, the grammatical category of the word, and the morphological structure of the word."
-                },
-                {
-                  "p": "The basic stress patterns are given in the tables below, but there are exceptions, thus learners should treat each single case individually. Syllabification is one of the factors that support the prediction of stress placement. Table 10 presents the context when the stress is influenced by strong and weak syllables."
-                },
-                {
-                  "p": "Nouns Stress on the first object /ˈɒbdʒekt/ syllable unledd the first Speaker /ˈspi:kə/ syllable is weak and the Center /ˈsentə/ 2nd syllable is strong Verbs Stress on the final arrange /əˈreɪndʒ/ Disyllabic words syllable (if the final release /rɪˈliːs/ (Two syllable syllable is strong) Admit /ədˈmɪt/ words) Stress on the first fasten /ˈfɑːsn̩ / syllable (if the final open /ˈəʊpən/ syllable is weak) Answer /ˈɑːnsə/ Adjectives Stress on the final polite /pəˈlaɪt/ syllable (if the final discrete /dɪˈskriːt/ syllable is strong) correct /kəˈrekt/"
-                },
-                {
-                  "p": "Stress on the first Lovely /ˈlʌvli/ syllable (if the final Fatal /ˈfeɪtl̩ / syllable is weak) Shabby /ˈʃæbi/"
-                },
-                {
-                  "p": "Table 10. Stress patterns according to syllabification (adapted from Roach 2009: 77-78)"
-                },
-                {
-                  "p": "Another important factor in stress determination is the morphological structure of the words. Some suffixes and prefixes in complex words may influence the level of stress (see Table 11)."
-                },
-                {
-                  "p": "Self-stressed -ee refugee /ˌrefjʊˈdʒiː/ suffixes (carry the -eer Engineer /ˌendʒɪˈnɪə/ primary stress -ese Portuguese /ˌpɔːtʃʊˈɡiːz/ themselves) -ette Kitchenette /ˌkɪtʃɪˈnet/ -esque Sculpturesque /ˌskʌlptʃəˈresk/ -able knowledge /ˈnɒlɪdʒ/ knowledgeable /ˈnɒlɪdʒəbl̩ / -ous continue /kənˈtɪnjuː/ continuous /kənˈtɪnjʊəs/ -age cover /ˈkʌvə/ Coverage /ˈkʌvərɪdʒ/ -al rebut /rɪˈbʌt/ Rebuttal /rɪˈbʌtəl/ -er advertise /ˈædvətaɪz/ Advertiser /ˈædvətaɪzə/ -ate affection /əˈfekʃn̩/ affectionate /əˈfekʃənət/ Neutral suffixes -en threat /θret/ Threaten /ˈθretn̩/ (do not affect -ful wonder /ˈwʌndə/ Wonderful /ˈwʌndəfəl/ stress placement) -ess steward /ˈstjʊəd/ Stewardess /ˌstjʊəˈdes/ -hood like /ˈlaɪk/ Likelihood /ˈlaɪklɪhʊd/ -man business /ˈbɪznəs/ businessman /ˈbɪznəsmæn/ -like child /tʃaɪld/ Childlike /ˈtʃaɪldlaɪk/ -less power /ˈpaʊə/ Powerless /ˈpaʊəlɪs/ -ish fool /fuːl/ Foolish /ˈfuːlɪʃ/ -ly hurried /ˈhʌrɪd/ Hurriedly /ˈhʌrɪdli/ -ment acknowledge /əkˈnɒlɪdʒ/ Acknowledgment /əkˈnɒlɪdʒmənt/ -ness discursive /dɪˈskɜːsɪv/ Discursiveness /dɪˈskɜːsɪvnəs/ -ous poison /ˈpɔɪzn̩/ Poisonous /ˈpɔɪzənəs/ -fy glory /ˈɡlɔːri/ Glorify /ˈɡlɔːrɪfaɪ/ -ship relation /rɪˈleɪʃn̩/ relationship /rɪˈleɪʃnʃɪp/ -some burden /ˈbɜːdn̩/ burdensome /ˈbɜːdnsəm/ -al government /ˈɡʌvənmənt/ governmental /ˌɡʌvn̩ˈmentl̩ / -eous advantage /ədˈvɑːntɪdʒ/ advantageous /ˌædvənˈteɪdʒəs/ -graphy photograph /ˈfəʊtəɡrɑːf/ photography /fəˈtɒɡrəfi/ Influencing -ate origin /ˈɒrɪdʒɪn/ Originate /əˈrɪdʒəneɪt/ suffixes -ic climate /ˈklaɪmət/ Climatic /klaɪˈmætɪk/ (influence stress -ion transport /trænsˈpɔːt/ Transportation /ˌtrænspɔːˈteɪʃn̩/ in the stem) -ious injure /ˈɪndʒə/ Injurious /ɪnˈdʒʊərɪəs/ -ity banal /bəˈnɑːl/ Banality /bəˈnæləti/ -ive prospect /prəˈspekt/ prospective /prəˈspektɪv/ -nda agent /ˈeɪdʒənt/| Agenda /əˈdʒendə/"
-                },
-                {
-                  "p": "Table 11. Stress patterns according to suffixes (adapted from Roach 2009: 83-84)"
-                },
-                {
-                  "h": "9.2. Stress in Word Class Pairs"
-                },
-                {
-                  "p": "There are words with identical spelling that represent different parts of speech. These words are differentiated by means of shifting of the stress. A small group of words for which the noun is differentiated from a verb by stress without a change in sound quality, e.g.:"
-                },
-                {
-                  "p": "Noun Verb increase /ˈɪnkriːs / increase /ɪnˈkriːs/ insult /ˈɪnsʌlt/ insult /ɪnˈsʌlt / impress /ˈɪmpres/ impress /ɪmˈpres/"
-                },
-                {
-                  "p": "Next follows another group of words for which the shifting of the stress may or may not be accompanied by a change in the quality of the vowel in the unstressed syllable of the verbs, e.g.:"
-                },
-                {
-                  "p": "Noun Verb transport /ˈtrænspɔːt/ transport /trænˈspɔːt/ or /trənˈspɔːt/ torment /ˈtɔːment/ torment /tɔːˈment/ or /təˈment/"
-                },
-                {
-                  "p": "Finally, there is a large group of words for which the shifting of the stress is accompanied by a change in the quality of the unstressed vowel, e.g.:"
-                },
-                {
-                  "p": "Noun Verb combine /ˈkɒmbaɪn/ combine /kəmˈbaɪn/ conduct /ˈkɒndʌkt/ conduct /kənˈdʌkt/ contrast /ˈkɒntrɑːst/ contrast /kənˈtrɑːst/"
-                },
-                {
-                  "h": "9.3. Stress Shift"
-                },
-                {
-                  "p": "When the change in stress placement is caused by the context, this is known as stress shift (Roach, 2009a). When a polysyllabic word with a stress placed at the end of it is followed by another word with the stress placed in the beginning of it, there is a tendency for the stress in the first word to shift towards the beginning, especially if it has a syllable that is capable of receiving stress, e.g.: Japanese /ˌdʒæpəˈniːz/, but a Japanese student /ˈdʒæpəˌniːz ˈstjuːdnt/"
-                },
-                {
-                  "p": "(Extracted from Mark Hancock, 2012)"
-                },
-                {
-                  "p": "Transcribe these monosyllabic words: Word Transcription Word Transcription Comb Choose Last Month Feel Year Rose Quick Bug Sword Pack Hear Gloves Laugh Short Large Long Five Chair Write Want Back One Hold Three Rude Six Young Town Use Watch Joke Age Front Worm How Warm Air Walk Fire"
-                },
-                {
-                  "p": "REFERENCES"
-                },
-                {
-                  "p": "Carr, Ph. 2008. A Glossary of Phonology. Edinburgh: Edinburgh University Press. Carr, Ph. 2013. English Phonetics and Phonology. An Introduction. 2nd edition. Oxford: Wiley- Blackwell. Clark, J. and C. Yallop. 1992. An Introduction to Phonetics and Phonology. Oxford: Blackwell Publishers. Cruttenden, A. 2014. Gimson’s Pronunciation of English. 8th edition. London: Routledge. Crystal, D. 2003. English as a Global Language. Cambridge: Cambridge University Press. Crystal, D. 2004. The History of English. Text Prepared for BBC Voices Project: http://ww.davidcrystal.com/DC_articles/English6.pdf accessed 19 March 2014. Crystal, D. 2008. A Dictionary of Linguistics and Phonetics. 6th edition. Oxford: Blackwell Publishers. Gimson, A. C. and A. Cruttenden. 2008. Gimson’s Pronunciation of English. 7th edition. London: Edward Arnold. Macmillan English Official Website: http://www.macmillanenglish.com/phonemic-chart/ accessed 24 February, 2014. McArthur, T. B and R. McArthur. 2005. Concise Oxford Companion to the English Language. Oxford: Oxford University Press. Mark Hancock (2012) English pronunciation in use: Intermediate, Cambridge University Press Roach, P. 2009. English Phonetics and Phonology. 4th edition. Cambridge: Cambridge University Press. Rosewarne, D. 1994. Estuary English: tomorrow’s RP? English Today 10 (2): 3–6. Skandera, P. and P. Burleigh. 2011. A Manual of English Phonetics and Phonology. 2nd edition. Tubingen: Narr Verlag. Trudgill, P. 1999. The Dialects of England. Oxford: Blackwell Publishers. Underhill, A. 1994. Sound Foundations. Oxford: Heinemann ELT. Wells, J. C. 1982. Accents of English. Cambridge: Cambridge University Press. Widdowson, H. G. 1994. The Ownership of English. TESOL Quarterly 28 (2): 377–89."
-                }
-              ]
-            }
-          ],
-          "cheat": [
-            "Word stress, its placement, stress in word-class pairs, and stress shift.",
-            "The supplied first-year course document covers both first- and second-semester material but does not label the semester allocation of individual sections."
-          ],
-          "practice": [
-            {
-              "question": "Explain the main concepts covered in word stress.",
-              "term": "Word Stress",
-              "definition": "Word stress, its placement, stress in word-class pairs, and stress shift.",
-              "example": "Use an example from the corresponding course section."
-            },
-            {
-              "question": "Give a clear explanation of one key distinction or classification in word stress.",
-              "term": "Key distinction or classification",
-              "definition": "State the distinction using the terminology in the course section.",
-              "example": "Use the relevant examples from the course section."
-            }
-          ],
-          "placementNote": "The course objectives state that this first-year document covers material from both semesters, but it does not identify the semester for each unit. This unit is included provisionally and must be checked against the instructor's S1 programme.",
-          "aids": [
-            {
-              "comparison": {
-                "title": "Stressed vs. unstressed syllables",
-                "headers": [
-                  "Stressed",
-                  "Unstressed"
-                ],
-                "rows": [
-                  [
-                    "Loud",
-                    "Quiet"
-                  ],
-                  [
-                    "Long vowel",
-                    "Short vowel"
-                  ],
-                  [
-                    "Strong vowel quality",
-                    "Weak vowel quality"
-                  ],
-                  [
-                    "High pitch",
-                    "Low pitch"
-                  ]
-                ]
-              }
-            }
-          ],
-          "displayType": "Section"
-        },
-        {
-          "id": "ling-supp-what-is",
-          "title": "What is Linguistics?",
-          "tag": "ADDITIONAL TOPIC",
-          "summary": "Linguistics: definitions and scientific criteria.",
-          "semester": "1",
-          "section": "Linguistics",
-          "supplementary": true,
-          "verbatim": true,
-          "sections": [
-            {
-              "heading": "What is Linguistics?",
-              "blocks": [
-                {
-                  "p": "Module: Linguistics Level: L1- Lecture 1: What is Linguistics?"
-                },
-                {
-                  "p": "1. Definition The term linguistics refers to the “scientific study of language”. That is, it is based on the systematic (fixed and organized) investigation of a body of data within a coherent general theory of language structure. Its task is to discover and describe the nature underlying the language system."
-                },
-                {
-                  "h": "2. The Scientific Criteria in Linguistic Research"
-                },
-                {
-                  "p": "Narrowly, the term “scientific” denotes the application of three basic criteria: 1. Empiricism: i.e. the language’s investigations should rely on observation and experiment. 2. Exactness: i.e. any linguistic theory should be correct in every detail, and valid in terms of time and place. 3. Objectivity: i.e. the linguist’s judgment should be impartial."
-                },
-                {
-                  "p": "(Language)"
-                },
-                {
-                  "p": "P.M. Cook (Cited in Singh, 2006) states the scientific characteristics of research in the following quotation: “Research is an honest, exhaustive, intelligent searching for fact and their meanings or implications with reference to a given problem. The product of findings of a given piece of research should be an authentic, verifiable, and contribution to knowledge in the field studied”."
-                },
-                {
-                  "p": "Accordingly, linguistics is the science of language, and linguists are scientists who apply the scientific method to questions about the nature and function of language. In other words, they are researchers dedicated to the systematic study of language and concerned with observing facts about language, setting up hypotheses, testing their validity, and accepting or rejecting them. A linguist is generally concerned with how a language works not how it should work. The term ‘research’ consists of two words: Research: Re+ search ‘Re’ means again and again and ‘search’ means to find out something. The following is the process:"
-                },
-                {
-                  "p": "Observes Collection of data Person --------------------------&gt; Phenomena ------------------------&gt; Conclusions Again and again Analysis of data"
-                },
-                {
-                  "p": "----------------------- Science"
-                },
-                {
-                  "p": "Linguistics"
-                },
-                {
-                  "p": "Exactness"
-                },
-                {
-                  "p": "Empiricism"
-                },
-                {
-                  "p": "Objectivity"
-                },
-                {
-                  "h": "----------------------- 1"
-                }
-              ]
-            }
-          ],
-          "cheat": [
-            "Linguistics: definitions and scientific criteria."
-          ]
-        },
-        {
-          "id": "ling-supp-modern",
-          "title": "Modern Linguistics",
-          "tag": "ADDITIONAL TOPIC",
-          "summary": "Modern linguistics and traditional grammar.",
-          "semester": "1",
-          "section": "Linguistics",
-          "supplementary": true,
-          "verbatim": true,
-          "sections": [
-            {
-              "heading": "Modern Linguistics",
-              "blocks": [
-                {
-                  "p": "Lecture : Modern Linguistics (ML)"
-                },
-                {
-                  "h": "1. Modern Linguistics (ML)"
-                },
-                {
-                  "p": "Linguistics or modern linguistics refers to the scientific study of language and its structure. This encompasses investigating elements such as grammar, syntax, and phonetics. Furthermore, modern linguistics views language as a structured system. it adopts a descriptive approach by observing how language operates rather than prescribing how its usage. Moreover, it considers the spoken form as fundamental. Linguists view human language as a dynamic phenomenon that changes over time. Hence, linguistics considers language change as a natural process. Languages that do not change are said to be dead languages. E.g. Latin."
-                },
-                {
-                  "p": "Modern linguistics emerged in the late 19th and early 20th centuries with the shift of focus from historical concerns of changes in languages over time to the idea that a language can be viewed as a self-contained and structured system situated at a particular point in time. This forms the basis for structuralist linguistics that developed in the post-First World War period. The Swiss linguist Ferdinand De Saussure (1857-1913) is widely acknowledged as the key figure in this refocusing of interest, and as the founding father of modern linguistics as he set up a comprehensive theoretical framework for the description of language (descriptive linguistics). The following table exposes some of the differences between modern linguistics and traditional grammar."
-                },
-                {
-                  "p": "| Traditional Grammar vs. Modern Linguistics | | |Traditional Grammar |Modern Linguistics | |Definition |Collection of |Scientific study of | | |prescriptive rules and |language and its | | |concepts about the |structure including the| | |structure of language |study of grammar, | | | |syntax and phonetics | |Origin | Origins can be traced |Derived from | | |back to the 15 th |traditional grammar | | |century. | | |Type |Prescriptive |Descriptive | |Focus |Written form |Speech | |Standards |Force language into a |Does not force one | | |Latin-based framework |language into the | | | |framework of another |"
-                },
-                {
-                  "p": "[pic]"
-                },
-                {
-                  "h": "----------------------- 1"
-                }
-              ]
-            }
-          ],
-          "cheat": [
-            "Modern linguistics and traditional grammar."
-          ]
-        },
-        {
-          "id": "ling-supp-tls",
-          "title": "Traditional Language Studies (TLS)",
-          "tag": "ADDITIONAL TOPIC",
-          "summary": "Classical, medieval, pedagogical, and comparative grammar.",
-          "semester": "1",
-          "section": "Linguistics",
-          "supplementary": true,
-          "verbatim": true,
-          "sections": [
-            {
-              "heading": "Traditional Language Studies (TLS)",
-              "blocks": [
-                {
-                  "p": "Module: Linguistics Lecture 4 Traditional Language Studies (TLS)"
-                },
-                {
-                  "p": "1. Traditional Language Studies (TLS) Traditional Language Studies, or TLS for short, refers to the scholarly works that dealt with the nature of language prior to the advent of modern linguistics. Those studies generally include four main types of grammatical study which are: 1- Classical Grammar 2- Medieval Grammar 3- Pedagogical Grammar 4- Comparative Grammar."
-                },
-                {
-                  "p": "- Classical Grammar By classical grammar we mean the investigations into the nature of language carried out first by the Greek and Latin grammarians. This period marked the birth of the grammatical thought in the Classical Greece, namely by Platon (429-347) BC and Aristotle (384-322) BC. However, the main investigators of Greek grammar were the stoic philosophers and Alexandrian grammarians in the 3rd century BC. As a matter of fact, the Alexandrian grammarian Dionysius Thrax (170-90) BC elaborated the first handbook of grammar defining it as “the technical knowledge of the language generally employed by poets and writers”. Subsequently, Latin grammarians developed further textbooks in the medieval period. The most leading Latin grammarians were Aelius Donatus (4th century AD) and Priscianus (5th century AD). Grammarians studied topics such as the origin of language, logic, rhetoric and etymology."
-                },
-                {
-                  "p": "Assumptions of Classical Grammar * Grammar is writing: writing is considered as the primary medium of language expression. Speech is simply an imperfect copy of writing. This view stems from the prevalence of the sacred and secular writings in Greek and Latin. *Grammar is prescriptive: since the written classical languages are regarded as pure, correct and prestigious, it is essential to prescribe the rules and norms of correct usage. Grammar becomes, therefore, the art of writing well (usage grammar). In this sense, the prescriptive rules dictate precisely the usage to be followed by all speakers and writers. *Classical languages are logical: Greek and Latin are regarded as more logical, more advanced and richer than the so- called primitive languages. As a result, they are the only written languages worthy of scholarly study. - Medieval Grammar The middle ages perpetuated the prevalence of Latin as the language of all theological and scholarly works and witnessed the emergence of what is called speculative grammar. This type of grammar relied solely on scholastic philosophy as the basis of any exploration."
-                },
-                {
-                  "p": "- Pedagogical Grammar The 18th century British grammars were essentially pedagogical in nature. They attempted to teach a great number of people how to read and write in a standard language. They also strived to establish a set of language norms and rules (prescriptive grammar) for the rising middle class."
-                },
-                {
-                  "p": "- Comparative Philology The discovery of Panini’s grammar of Sanskrit, which resembled Greek, Latin, and Germanic, led many grammarians to suggest the existence of a common original language. This observation gave rise to two types of language study (comparative and historical). In effect, the investigation took into account the similarities between languages and the establishment of a new general theory of linguistic change and relationships known as comparative historical linguistics."
-                },
-                {
-                  "p": ". 2. Main Contributions of Traditional Grammar -Despite its lack of a theoretical systematic analysis, classical grammar has at its record a rich technical vocabulary and sound rules governing correct usage of language including: -The classification of the patterns of inflection, and the distinction between active and passive voice as well as transitive and intransitive verbs. -The classification of all Greek words in terms of case, gender, number, tense, voice and mood. -The classification of words according to gender. -The classification of words into eight parts of speech: nouns, verbs, articles, pronouns, adjectives, adverbs, prepositions, conjunctions, interjections."
-                },
-                {
-                  "h": "----------------------- 1"
-                }
-              ]
-            }
-          ],
-          "cheat": [
-            "Classical, medieval, pedagogical, and comparative grammar."
-          ]
-        },
-        {
-          "id": "ling-supp-communication",
-          "title": "Language as a Means of Communication",
-          "tag": "ADDITIONAL TOPIC",
-          "summary": "Communication and language.",
-          "semester": "1",
-          "section": "Linguistics",
-          "supplementary": true,
-          "verbatim": true,
-          "sections": [
-            {
-              "heading": "Language as a Means of Communication",
-              "blocks": [
-                {
-                  "p": "Lesson 6: Language as a Means of Communication"
-                },
-                {
-                  "h": "1 INTRODUCTION"
-                },
-                {
-                  "p": "“Where language is a tool, communication is an experience”."
-                },
-                {
-                  "p": "On the basis of this expression, which actually demonstrates how language and"
-                },
-                {
-                  "p": "communication go hand in hand, one can really confirm that nothing can be"
-                },
-                {
-                  "p": "successfully accomplished unless communication is available. That is, all that ever"
-                },
-                {
-                  "p": "has been accomplished by humans and all that ever will be accomplished involves"
-                },
-                {
-                  "p": "communication with others. It is a main linguistic tool for communicating, exchanging"
-                },
-                {
-                  "p": "ideas, and building interpersonal relationship with people. As a matter of fact, many"
-                },
-                {
-                  "p": "social and organizational problems derive from unsatisfactory relationships brought"
-                },
-                {
-                  "p": "about by inadequate communication between people. Success on and off the job often"
-                },
-                {
-                  "p": "stems from one’s ability to transfer information and express ideas to others. Effective"
-                },
-                {
-                  "p": "communication is therefore frequently the results in friendships that are more"
-                },
-                {
-                  "p": "meaningful, smoother and more rewarding on and off the job, and increased ability to"
-                },
-                {
-                  "p": "meet personal needs. Psychologist Abraham Maslow (1970) suggests that the"
-                },
-                {
-                  "p": "capability to satisfy personal needs arises mainly from the ability to communicate."
-                },
-                {
-                  "h": "2- COMMUNICATION DEFINITION, MEANING AND CONCEPT"
-                },
-                {
-                  "p": "The word communication has been derived from the Latin word 'communicare’"
-                },
-                {
-                  "p": "meaning 'common' which consequently implies common understanding. Basically, this"
-                },
-                {
-                  "p": "term is commonly defined in various ways. Generally it is understood as a process of"
-                },
-                {
-                  "p": "exchange of ideas, views, facts, feelings etc between or among people to create"
-                },
-                {
-                  "p": "common understanding, information with others, which includes thinking, dreaming,"
-                },
-                {
-                  "p": "speaking, arguing and so on. Thus, the scope of communication is very wide."
-                },
-                {
-                  "p": "According to Crane, et. al. (1981:3—4), communication is a process in which"
-                },
-                {
-                  "p": "information is transmitted from a source—the sender—to a goal—the receiver."
-                },
-                {
-                  "p": "Communication is part skill, part art and part science. As a skill, it involves"
-                },
-                {
-                  "p": "certain fundamental techniques, it is an art as it involves creative challenges, and it is"
-                },
-                {
-                  "p": "science because certain verifiable principles are involved in making communication"
-                },
-                {
-                  "p": "more effective. All this makes communication a complex process. (Pamela Chester,"
-                },
-                {
-                  "h": "2019)."
-                },
-                {
-                  "p": "As an art and science, Communication is requisite for life for it enables us to"
-                },
-                {
-                  "p": "share and exchange ideas and information. It sustains businesses, schools,"
-                },
-                {
-                  "p": "governments, hospitals. Therefore, communication tends to represent a mirror as it"
-                },
-                {
-                  "p": "defines us, reveals our personality, our connections, and our ability to reason. If it were"
-                },
-                {
-                  "p": "unavailable, then we could not survive and we would not even exist. If communication"
-                },
-                {
-                  "p": "were only science, then art would not exist. There would not be a way to describe how"
-                },
-                {
-                  "p": "an individual feels. If communication were only art, then science would not exist."
-                },
-                {
-                  "p": "There would not be a way to describe science because pure scientific writing is void of"
-                },
-                {
-                  "p": "art. Science and scientific writing is reproducible. It is not formed by deliberating"
-                },
-                {
-                  "p": "arranging words to cause emotion. (Chester, 2019)."
-                },
-                {
-                  "p": "To well understand the concept of communication as a linguistic phenomenon, it"
-                },
-                {
-                  "p": "seems indeed wiser to examine its various definitions put forward by different"
-                },
-                {
-                  "p": "scholars. Communication is described as, “an act of interchanging ideas, information, or"
-                },
-                {
-                  "p": "messages from one person or place to another, via words or signs which are"
-                },
-                {
-                  "p": "understood to both parties.” It’s a crucial activity for any group of beings, because it is"
-                },
-                {
-                  "p": "the means by which members of the group cooperate together."
-                },
-                {
-                  "p": "Communication is not a static act but a dynamic process, which is continuous in"
-                },
-                {
-                  "p": "nature and vital for teaching and learning. It involves the usage of a channel. This"
-                },
-                {
-                  "p": "channel could be signs, symbols or verbal or written language. For communication to"
-                },
-                {
-                  "p": "be complete and effective it has to achieve the desired objectives as intended by the"
-                },
-                {
-                  "p": "Communicator"
-                },
-                {
-                  "h": "3- THE PROCESS OF COMMUNICATION BEHAVIOUR"
-                },
-                {
-                  "p": "Communication is necessary for any group to function effectively. It is, at its"
-                },
-                {
-                  "p": "core, a two-way activity, consisting of seven major elements: sender, message,"
-                },
-                {
-                  "p": "encoding, channel, receiver, decoding, and feedback which are required and needed in"
-                },
-                {
-                  "p": "any communicative situation"
-                },
-                {
-                  "h": "3.1 A SOURCE OR SENDER"
-                },
-                {
-                  "p": "The source initiates a message. This is the origin of the communication and can"
-                },
-                {
-                  "p": "be an individual, group or inanimate object. The effectiveness of a communication"
-                },
-                {
-                  "p": "depends to a considerable degree on the characteristics of the source. Three conditions"
-                },
-                {
-                  "p": "are necessary for successful encoding the message."
-                },
-                {
-                  "h": " Skill:"
-                },
-                {
-                  "p": "Successful communicating depends on the skill you possess. Without the requisite"
-                },
-                {
-                  "p": "skills, the message of the communicator will not reach the requisite skills; the message"
-                },
-                {
-                  "p": "of the communicator will not reach the receiver in the desired form."
-                },
-                {
-                  "h": " Attitudes:"
-                },
-                {
-                  "p": "Our attitudes influence our behaviour. We hold predisposed ideas on a number of"
-                },
-                {
-                  "p": "topics and our communications are affected by these attitudes."
-                },
-                {
-                  "h": " Knowledge:"
-                },
-                {
-                  "p": "We cannot communicate what we don't know. The amount of knowledge the source"
-                },
-                {
-                  "p": "holds about his or her subject will affect the message he or she seeks to transfer."
-                },
-                {
-                  "p": "( Koontz&amp; O'Donnell, 2018)."
-                },
-                {
-                  "h": "3.2 AN ADDRESSEE OR RECE IVER"
-                },
-                {
-                  "p": "Once the source has decided what message to communicate, the content of the"
-                },
-                {
-                  "p": "message must be put in a form the receiver can understand. As the background for"
-                },
-                {
-                  "p": "encoding information, the sender uses his or her own frame of reference. It includes"
-                },
-                {
-                  "p": "the individual's view of the organization or situation as a function of personal"
-                },
-                {
-                  "p": "education, interpersonal relationships, attitudes, knowledge and experience."
-                },
-                {
-                  "p": "Like the sender, the receiver is subject to many influences that can affect the"
-                },
-                {
-                  "p": "understanding of the message. Most important, the receiver will perceive a"
-                },
-                {
-                  "p": "communication in a manner that is consistent with previous experiences."
-                },
-                {
-                  "p": "Communications that are not consistent with expectations is likely to be rejected."
-                },
-                {
-                  "h": "3.3 CHANNEL"
-                },
-                {
-                  "p": "The actual means by which the message is transmitted to the receiver (Visual,"
-                },
-                {
-                  "p": "auditory, written or some combination of these three) is called the channel. The"
-                },
-                {
-                  "p": "channel is the medium through which the message travels."
-                },
-                {
-                  "h": "3.4 MESSAGE"
-                },
-                {
-                  "p": "It is usually in a recognizable form of text or utterance made up from the"
-                },
-                {
-                  "p": "inventory of, a code. The message is the actual physical product from the source"
-                },
-                {
-                  "p": "encoding. The message contains the thoughts and feelings that the communicator"
-                },
-                {
-                  "h": "intends to evoke in the receiver. The message has two primary components:"
-                },
-                {
-                  "h": " The Content:"
-                },
-                {
-                  "p": "The thought or conceptual component of the message is contained in the words, ideas,"
-                },
-                {
-                  "p": "symbols and concepts chosen to relay the message."
-                },
-                {
-                  "h": " The Affect:"
-                },
-                {
-                  "p": "The feeling or emotional component of the message is contained in the intensity, force,"
-                },
-                {
-                  "p": "demeanour (conduct or behaviour), and sometimes the gestures of the communicator."
-                },
-                {
-                  "h": "According to D.K Berlo:"
-                },
-                {
-                  "p": "“when we speak, the speech is the message. When we write, the"
-                },
-                {
-                  "p": "writing is the message. When we paint, the picture is the"
-                },
-                {
-                  "p": "message. When we gesture, the movements of our arms, the"
-                },
-                {
-                  "p": "expressions on our faces are the message.” (2018)"
-                },
-                {
-                  "h": "3.5 CODE"
-                },
-                {
-                  "p": "Code is the form in which the message is sent. It might be in the form of"
-                },
-                {
-                  "p": "language, text, video, etc"
-                }
-              ]
-            }
-          ],
-          "cheat": [
-            "Communication and language."
-          ]
-        },
-        {
-          "id": "ling-supp-morphology",
-          "title": "Language as Form: Morphology",
-          "tag": "ADDITIONAL TOPIC",
-          "summary": "Morphology: the definition of a word and word formation.",
-          "semester": "1",
-          "section": "Linguistics",
-          "supplementary": true,
-          "verbatim": true,
-          "sections": [
-            {
-              "heading": "Language as Form: Morphology",
-              "blocks": [
-                {
-                  "p": "Language as Form: Morphology"
-                },
-                {
-                  "h": "WHAT IS A WORD?"
-                },
-                {
-                  "p": "It has been estimated that average speakers of a language know from 45.000 to"
-                },
-                {
-                  "p": "60.000 words. This means that we as speakers must have stored these words"
-                },
-                {
-                  "p": "somewhere in our heads our so called mental lexicon."
-                },
-                {
-                  "p": "Truly, in non- technical everyday talk, we make use words without ever"
-                },
-                {
-                  "p": "thinking that this could be a problematic notion. In this section, we will strive to"
-                },
-                {
-                  "p": "provide a definition- based on the term word as it represents the central part of this"
-                },
-                {
-                  "p": "lecture and henceforth deserves some attention because it is not as straightforward as"
-                },
-                {
-                  "p": "one may expect."
-                },
-                {
-                  "p": "According to Plag (2002: 06), a word “Could be defined in four ways: in terms of"
-                },
-                {
-                  "p": "sound structure (phonologically), in terms of its internal integrity, in terms of"
-                },
-                {
-                  "p": "meaning (semantically) or in terms of sentence structure (syntactically).”"
-                },
-                {
-                  "p": "In the same line of thought, Hickey (2002: 30) provides another definition"
-                },
-                {
-                  "h": "claiming that:"
-                },
-                {
-                  "p": "“A word can be defined linguistically as an element which"
-                },
-                {
-                  "p": "exhibits both internal stability and external mobility. To take"
-                },
-                {
-                  "p": "an example the word pack is internally stable in as much as it"
-                },
-                {
-                  "p": "cannot be broken down into further elements...... It is"
-                },
-                {
-                  "p": "externally mobile in as much as it can occupy various"
-                },
-                {
-                  "p": "positions in a sentence, i.e. it is moved as a unit within a"
-                },
-                {
-                  "p": "syntactic construction.”"
-                },
-                {
-                  "p": "It should be noted that in word formation, the unit called a word may seem to be"
-                },
-                {
-                  "p": "regular and easily identifiable form. This does not seem unreasonable when we look at"
-                },
-                {
-                  "p": "a text of written English since the words in this text are quite obviously those sets of"
-                },
-                {
-                  "p": "things marked in black with bigger spaces separating them. Unfortunately, there are a"
-                },
-                {
-                  "p": "number of problems with using this observation as the basis of an attempt to describe"
-                },
-                {
-                  "p": "language in general, and individual linguistic forms in particular. Largely because of"
-                },
-                {
-                  "p": "the ambiguity and imprecision of the term ‘word’ linguists frequently prefer to use"
-                },
-                {
-                  "p": "another term, ‘morpheme’."
-                },
-                {
-                  "h": "3 MORPHOLOGY"
-                },
-                {
-                  "p": "Unlike phonology, morphology does not analyse words in terms of syllables but"
-                },
-                {
-                  "p": "in terms of morphemes, i.e. components of words that are carriers of meanings."
-                },
-                {
-                  "p": "As a micro-linguistic sub- branch, the term morphology basically refers to the"
-                },
-                {
-                  "p": "study of word structure and word formation. Because words are impossible to define in"
-                },
-                {
-                  "p": "absolute terms, they can be thought of as the macro-units that are combined to form"
-                },
-                {
-                  "p": "sentences. Just as a sentence can be broken down into smaller units (words), we can"
-                },
-                {
-                  "p": "also break words down into smaller units. The smallest meaningful part of a word is"
-                },
-                {
-                  "p": "called a morpheme."
-                },
-                {
-                  "p": "Generally speaking, the linguistic discipline of morphology – the term is derived"
-                },
-                {
-                  "p": "from the Greek word morphos meaning form – examines the internal makeup and"
-                },
-                {
-                  "p": "structure of words as well as the patterns and principles underlying their composition."
-                },
-                {
-                  "p": "In doing so, morphology straddles the traditional boundary between grammar (i.e. the"
-                },
-                {
-                  "p": "rule-based, productive component of a language) and the lexicon (i.e. the"
-                },
-                {
-                  "p": "idiosyncratic, rote-learned component)."
-                },
-                {
-                  "h": "3.1 MORPHEME"
-                },
-                {
-                  "p": "We can recognize that English words form such as walk, walks, walked and"
-                },
-                {
-                  "p": "walking consist of one element which is walk, and a number of other elements such as"
-                },
-                {
-                  "p": "s- ed- ing. All these elements are described as morpheme."
-                },
-                {
-                  "p": "A morpheme is the minimal unit in which there is an arbitrary union of a sound"
-                },
-                {
-                  "p": "and a meaning, be it a lexical meaning, or a grammatical function. To clarify this"
-                },
-                {
-                  "p": "definition, we would say that the word inventor can be segmented into two smallest"
-                },
-                {
-                  "p": "parts/ morphemes. One minimal unit of meaning is invent called free morpheme and"
-                },
-                {
-                  "p": "another minimal unit or known as bound morpheme."
-                },
-                {
-                  "p": "One should also know that not all words have more than one morpheme. Words that"
-                },
-                {
-                  "p": "have only one morpheme are called mono-morphemic Words with more than one"
-                },
-                {
-                  "p": "morpheme are called poly-morphemic. Neighbour for example, is not composed of"
-                },
-                {
-                  "p": "neighb and or, although the word looks like rather similar to words such as creator,"
-                },
-                {
-                  "p": "actor is decomposable into two morphemes because both create and or are meaningful"
-                },
-                {
-                  "p": "elements, whereas neither “neighb” nor or carry any meaning in neighbour. This implies that some morphemes can occur only if attached to some other morphemes. Such morphemes are called bound morphemes, in contrast to free morpheme which do occur on their own without being segmented to other element."
-                },
-                {
-                  "h": "4 TYPES OF MORPHEMES"
-                },
-                {
-                  "h": "4.1.1 FREE MORPHEME"
-                },
-                {
-                  "p": "Free morphemes are those that can stand alone as words. They may be lexical"
-                },
-                {
-                  "p": "morphemes or grammatical morpheme."
-                },
-                {
-                  "p": "Free morphemes either convey lexical meaning, or achieve a grammatical"
-                },
-                {
-                  "p": "function, the former are referred to as Content words, whereas the latter are known as"
-                },
-                {
-                  "p": "Function words. Content words are the nouns, verbs, adjectives and adverbs that"
-                },
-                {
-                  "p": "constitute the major part of vocabulary. They are referred to as Open Class Words"
-                },
-                {
-                  "p": "because new words can be added to these classes. Function words, on the other hand,"
-                },
-                {
-                  "p": "are words that do not have a clear lexical meaning, but have a grammatical function"
-                },
-                {
-                  "p": "instead. Function words include conjunctions, prepositions, articles, pronouns and"
-                },
-                {
-                  "p": "auxiliaries. They are also referred to as Closed Class Words because new words cannot"
-                },
-                {
-                  "p": "be added to these classes."
-                },
-                {
-                  "h": "4.1.2 BOUND MORPHEME"
-                },
-                {
-                  "p": "Bound morpheme is a morpheme that cannot stand by itself to form a word. It is"
-                },
-                {
-                  "p": "bound because it has to be joined to one or more morphemes to fully achieve meaning"
-                },
-                {
-                  "p": "(e.g. –ish, dis-, -ment)."
-                },
-                {
-                  "p": "Affixes are bound morphemes that occur before (prefixes), after (suffixes), in the"
-                },
-                {
-                  "p": "middle of (infixes), stems (root morphemes)."
-                },
-                {
-                  "p": "Prefix: Un-, pre-, bi-,"
-                },
-                {
-                  "p": "Suffix: -ing, -er, -"
-                },
-                {
-                  "p": "ist, -ly"
-                },
-                {
-                  "h": "Infix:"
-                },
-                {
-                  "p": "Un"
-                },
-                {
-                  "p": "English has no true infixes, but the plural suffix-s behaves"
-                },
-                {
-                  "p": "freaking something like an infix in unusual plurals like: passers-by and"
-                },
-                {
-                  "p": "believ-able mothers-in-law. Infixes are morphemes that are"
-                },
-                {
-                  "p": "insertedbetweenothermorphemes."
-                }
-              ]
-            }
-          ],
-          "cheat": [
-            "Morphology: the definition of a word and word formation."
-          ]
-        },
-        {
-          "id": "ling-supp-morphemes",
-          "title": "Morphemes and Other Morphological Building Blocks",
-          "tag": "ADDITIONAL TOPIC",
-          "summary": "Morphology: inflectional and derivational morphology.",
-          "semester": "1",
-          "section": "Linguistics",
-          "supplementary": true,
-          "verbatim": true,
-          "sections": [
-            {
-              "heading": "Morphemes and Other Morphological Building Blocks",
-              "blocks": [
-                {
-                  "h": "5 MORPHEMES AND OTHER MORPHOLOGICAL BUILDING"
-                },
-                {
-                  "h": "BLOCKS:"
-                },
-                {
-                  "h": "5.1 INFLECTIONAL MORPHOLOGY"
-                },
-                {
-                  "p": "The set of affixes which fall into the bound category can also be divided into two"
-                },
-                {
-                  "p": "types. The first is known as inflectional morphology and deals with the markers of"
-                },
-                {
-                  "p": "grammatical categories such as case, number, tense and aspect. These inflectional"
-                },
-                {
-                  "p": "morphemes are attached to lexical stems and create word-forms (rather than new"
-                },
-                {
-                  "h": "words). English has only eight inflectional morphemes illustrated in the following:"
-                },
-                {
-                  "p": "{PLU} = plural Noun –toys."
-                },
-                {
-                  "p": "{POSS} = possessive Noun -’s director’s"
-                },
-                {
-                  "p": "{COMP} = comparative Adj -er clear"
-                },
-                {
-                  "p": "{SUP} = superlative Adj -est oldest"
-                },
-                {
-                  "p": "{PRES} = present Verb -s walks"
-                },
-                {
-                  "p": "{PAST} past Verb -ed walked"
-                },
-                {
-                  "p": "{PAST PART} = past participle Verb -en driven"
-                },
-                {
-                  "p": "{PRES PART} = present participle Verb -ing driving."
-                },
-                {
-                  "p": "The second major branch of morphology is word-formation, whose scope"
-                },
-                {
-                  "p": "includes the direct terminological counterpart to inflectional morphology, derivational"
-                },
-                {
-                  "p": "morphology, but goes beyond that."
-                },
-                {
-                  "h": "5.2 DERIVATIONAL MORPHOLOGY"
-                },
-                {
-                  "p": "It is concerned with the creation of new words and are often used to make words"
-                },
-                {
-                  "p": "of a different category. Thus, the addition of the derivational morpheme ness changes"
-                },
-                {
-                  "p": "the adjective happy to the noun happiness. A list of derivational morphemes will"
-                },
-                {
-                  "p": "include suffixes such as ish, in foolish, ly in badly and the less in careless, and ment in"
-                },
-                {
-                  "p": "requirement. It will also include prefixes such as re, pre, ex, dis, co, un and mis."
-                },
-                {
-                  "p": "The difference between derivational and inflectional morphemes is worth"
-                },
-                {
-                  "p": "emphasizing. An inflectional morpheme never changes the grammatical category of a"
-                },
-                {
-                  "p": "word. However, the derivational morpheme can change the grammatical function of a"
-                },
-                {
-                  "p": "word."
-                },
-                {
-                  "p": "To sum up what has been previously stated regarding both derivational and"
-                },
-                {
-                  "p": "inflectional morpheme, one can consider the following table that juxtaposes the two"
-                },
-                {
-                  "h": "types:"
-                },
-                {
-                  "h": "6 STUDYING WORD FORMATION: A METHOD TO GET NEW"
-                },
-                {
-                  "h": "WORDS"
-                },
-                {
-                  "p": "The term Derivational Process or word-formation can be defined as the"
-                },
-                {
-                  "p": "process by which new words are produced either by modification of existing words or"
-                },
-                {
-                  "p": "by complete innovation, which in turn become a part of the language. We can very"
-                },
-                {
-                  "p": "quickly understand a new word in our language and accept the use of different forms"
-                },
-                {
-                  "p": "of that new word. The study of the origin and history of a word is known as its"
-                },
-                {
-                  "p": "etymology, a term which, like many of our technical words, comes to us through Latin"
-                },
-                {
-                  "p": "but has its origins in Greek (e´tymon “original form” + logia “study of”), and is not to"
-                },
-                {
-                  "p": "be confused with entomology, also from Greek (e´ntomon “insect”). When we look"
-                },
-                {
-                  "p": "closely at the etymologies of less technical words, we soon discover that there are"
-                },
-                {
-                  "p": "many different ways in which new words can enter the language. Here, we will"
-                },
-                {
-                  "p": "explore some of the basic processes by which new words are created."
-                },
-                {
-                  "h": "6.1 CLIPPING"
-                },
-                {
-                  "p": "Clipping can be defined as the word formation process which consists in the"
-                },
-                {
-                  "p": "reduction of a word to one of its parts (Marchand: 1969). This occurs when a word of"
-                },
-                {
-                  "p": "more than one syllable (facsimile) is reduced to a shorter form (fax), usually beginning"
-                },
-                {
-                  "p": "in casual speech. The term gasoline is still used, but most people talk about gas. ad"
-                },
-                {
-                  "p": "(advertisement), cab (cabriolet), condo (condominium), fan (fanatic), flu (influenza),"
-                },
-                {
-                  "p": "(Yule, 2017:174)"
-                },
-                {
-                  "h": "6.2 BORROWING"
-                },
-                {
-                  "p": "One of the most common sources of new words in English is the process simply"
-                },
-                {
-                  "p": "labelled borrowing, that is, the taking over of words from other languages."
-                },
-                {
-                  "p": "(Technically, it’s more than just borrowing, because English doesn’t give them back.)"
-                },
-                {
-                  "p": "Throughout its history, the English language has adopted a vast number of words from"
-                },
-                {
-                  "p": "other languages, including these examples: alcohol from Arabic Language, Boss from"
-                },
-                {
-                  "p": "Dutch language, robot from Czech language, piano (Italian) tattoo (Tahitian)"
-                },
-                {
-                  "h": "6.3 COMPOUNDING"
-                },
-                {
-                  "p": "When we conjoin or join two separate words to produce a single form, it is"
-                },
-                {
-                  "p": "called compounding. This word- formation process technically known as"
-                },
-                {
-                  "p": "compounding, is very common in languages such as German and English, but much"
-                },
-                {
-                  "p": "less common in languages such as French and Spanish. Common English compounds"
-                },
-                {
-                  "p": "are: bookcase, doorknob, fingerprint, sunburn, textbook, wallpaper. All these examples"
-                },
-                {
-                  "p": "are nouns, but we can also create compound adjectives (good-looking, low-paid) and compounds of adjective (fast) plus noun (food) as in a fast-food restaurant or a full"
-                },
-                {
-                  "p": "time job. (Yule, 2017)."
-                },
-                {
-                  "h": "6.4 BLENDING"
-                },
-                {
-                  "p": "The combination of two separate forms to produce a single new term is also"
-                },
-                {
-                  "p": "present in the process called blending. However, in blending, we typically take only"
-                },
-                {
-                  "p": "the beginning of one word and join it to the end of the other word. To talk about the"
-                },
-                {
-                  "p": "combined effects of smoke and fog, we can use the word smog. In places where they"
-                },
-                {
-                  "p": "have a lot of this stuff, they can jokingly make a distinction between smog, smaze"
-                },
-                {
-                  "p": "(smoke + haze) and smurk (smoke + murk), brunch (breakfast/ lunch), motel(motor/"
-                },
-                {
-                  "p": "hotel), telecast (television/ broadcast), Oxbridge (Oxford/ Cambridge) for both"
-                },
-                {
-                  "p": "universities considered together and the Chunnel (Channel/tunnel) connecting England"
-                },
-                {
-                  "p": "and France."
-                },
-                {
-                  "h": "6.5 BACKFORMATION"
-                },
-                {
-                  "p": "A very specialized type of reduction process is known as backformation."
-                },
-                {
-                  "p": "Typically, a word of one type (usually a noun) is reduced to form a word of another"
-                },
-                {
-                  "p": "type (usually a verb). A good example of backformation is the process whereby the"
-                },
-                {
-                  "p": "noun television first came into use and then the verb televise was created from it."
-                },
-                {
-                  "p": "Other examples of words created by this process are: donate (from “donation”), emote"
-                },
-                {
-                  "p": "(from “emotion”)"
-                },
-                {
-                  "h": "6.6 CONVERSION"
-                },
-                {
-                  "p": "A change in the function of a word, as for example when a noun comes to be"
-                },
-                {
-                  "p": "used as a verb (without any reduction), is generally known as conversion. Other labels"
-                },
-                {
-                  "p": "for this very common process are “category change” and “functional shift.” A number"
-                },
-                {
-                  "p": "of nouns such as bottle, butter, chair and vacation have come to be used, through conversion, as verbs: We bottled the home-brew last night; Have you buttered the toast?; Someone has to chair the meeting; They’re vacationing in Florida."
-                },
-                {
-                  "p": "Some other examples of conversion are listed here. Noun → Verb Verb → Noun dust"
-                },
-                {
-                  "p": "Did you dust the living room? to cheat He’s a cheat. glue I’ll have to glue it together."
-                },
-                {
-                  "p": "to doubt We had some doubts. referee Who will referee the game? to hand out I need a"
-                },
-                {
-                  "p": "handout."
-                },
-                {
-                  "h": "6.7 COINAGE"
-                },
-                {
-                  "p": "The invention and general use of totally new terms, or coinage, is not very"
-                },
-                {
-                  "p": "common in English. Typical sources are trade names for commercial products that"
-                },
-                {
-                  "p": "become general terms (usually without capital letters) for any version of that product."
-                },
-                {
-                  "p": "Older examples are aspirin, nylon, vaseline and zipper."
-                },
-                {
-                  "h": "6.8 ACRONYMS"
-                },
-                {
-                  "p": "They are new words formed from the initial letters of a set of other words. These"
-                },
-                {
-                  "p": "can be forms such as CD (“compact disk”) or SPCA (“Society for the Prevention of"
-                },
-                {
-                  "p": "Cruelty to Animals”) where the pronunciation consists of saying each separate letter."
-                },
-                {
-                  "p": "More typically, acronyms are pronounced as new single words, as in NATO, NASA or"
-                },
-                {
-                  "h": "UNESCO."
-                },
-                {
-                  "h": "6.9 DERIVATION"
-                },
-                {
-                  "p": "In our list so far, we have not dealt with what is by far the most common word"
-                },
-                {
-                  "p": "formation process to be found in the production of new words. This process is called"
-                },
-                {
-                  "p": "derivation and it is accomplished by means of a large number of small “bits” of the"
-                },
-                {
-                  "p": "English language that are not usually given separate listings in dictionaries. These"
-                },
-                {
-                  "p": "small “bits” are generally described as affixes. Some familiar examples are the"
-                },
-                {
-                  "p": "elements un-, mis-, pre-, -ful, -less, -ish, -ism and - ness which appear in words like"
-                },
-                {
-                  "p": "unhappy, misrepresent, prejudge, joyful, careless, boyish, terrorism and sadness"
-                }
-              ]
-            }
-          ],
-          "cheat": [
-            "Morphology: inflectional and derivational morphology."
+          "trick": [
+            "Fall = statements and wh-questions; rise = yes/no questions."
           ]
         }
       ],
@@ -5966,20 +440,7 @@ window.STUDIFY_DATA = {
           "answer": 0,
           "explanation": "The sociolinguistics lesson defines code-switching as alternating between languages or varieties in one conversation or situation."
         }
-      ],
-      "semesterSections": [
-        {
-          "semester": "1",
-          "label": "Semestre 1"
-        },
-        {
-          "semester": "2",
-          "label": "Semestre 2"
-        }
-      ],
-      "sectionNotes": {
-        "Phonetics": "The first-year course document covers both semesters but does not map individual units to S1 or S2. These units are provisionally displayed here; confirm the semester allocation with your instructor."
-      }
+      ]
     },
     {
       "id": "civilization",
@@ -9534,6 +3995,552 @@ window.STUDIFY_DATA = {
         {
           "semester": "2",
           "label": "Semestre 2"
+        }
+      ]
+    },
+    {
+      "id": "written-expression",
+      "name": "Written Expression",
+      "full": "Written Expression",
+      "semester": "Semester 1",
+      "code": "WE",
+      "icon": "✎",
+      "tone": "teal",
+      "description": "Sentence foundations, clauses, sentence structures and patterns.",
+      "status": "Available",
+      "lessons": [
+        {
+          "id": "s1-we-1",
+          "lectureNumber": 1,
+          "title": "Parts of Speech",
+          "tag": "LESSON",
+          "summary": "",
+          "semester": "1",
+          "sections": [],
+          "cheat": [],
+          "practice": [],
+          "pages": [],
+          "text": [
+            "Lesson 01: Parts of speech\n-Objectives\nBy the end of the lesson, learners will be able to:\n•  Identify the main parts of speech in English\n•  Define noun, pronoun, verb, adjective, adverb, conjunction, preposition, and interjection\n-Prequisites\nLearners should already:\n•  Know basic sentence structure (subject + verb + object)\n•  Recognize simple words in English vocabulary\n.Introduction\nThere are eight primary parts of speech in the English language. Understanding these parts of speech is crucial for constructing grammatically correct sentences. Here they are the definition of part of speech by a group of scholars in their book “Part of Speech”:\n1.Noun: A noun is a word that represents a person, place, thing, or idea. Examples: cat, city, love.\n2.Pronoun: A pronoun is a word that replaces a noun to avoid repetition. Examples: he, she, they.\n3.Verb: A verb is a word that expresses an action or state of being. Examples: run, is, write.\n4.Adjective: An adjective is a word that describes or modifies a noun. Examples: red, happy, tall.\n5.Adverb: An adverb is a word that describes or modifies a verb, adjective, or other adverb.\nExamples: quickly, very, well.\n6.Conjunction: A conjunction is a word that connects words, phrases, or clauses. Examples:\nand, but, or.\n7.Preposition: A preposition is a word that shows the relationship between a noun or pronoun and other words in a sentence. Examples: in, on, under.\n8.Interjection: An interjection is a word or phrase used to express strong emotion. Examples:\nwow, ouch, oh (Mitchell et al., 2007)."
+          ]
+        },
+        {
+          "id": "s1-we-2",
+          "lectureNumber": 2,
+          "title": "From Word to a Sentence (1)",
+          "tag": "LESSON",
+          "summary": "",
+          "semester": "1",
+          "sections": [],
+          "cheat": [],
+          "practice": [],
+          "pages": [],
+          "text": [
+            "Lesson 02: From Word to a Sentence(Week 02,session01)\n-Introduction:\nWords are the basic units of language, but communication becomes meaningful when words are organized into sentences. Understanding how words combine to form sentences helps learners express ideas clearly and correctly. This lesson introduces the relationship between words, phrases, clauses, and sentence structure in English grammar.\n1.Parts of Sentences\nClear writing depends on well-formed grammatical sentences. A strong sentence shows a clear structure and communicates one complete idea. In English, a sentence is defined as a group of words that contains a subject and a predicate and expresses a complete thought (Azar, 2011). A sentence must stand alone in meaning and not depend on other words to complete its idea.\nThe subject tells who or what the sentence is about. The predicate explains what the subject does or what happens to it. The predicate always includes a verb and may also include objects, complements, and modifiers.\n1.1 Subjects\nIn English, every sentence normally requires a subject. The only exception is an imperative sentence, where the subject “you” is understood (Huddleston & Pullum, 2002).\n1.1.1Simple Subject\nA simple subject is the main noun or pronoun in the sentence.\nExamples:\n•  The little dog in the house next door barks all day long.\n•  The longest book that I have ever read is War and Peace.\n•  Speak to us! (understood subject: you)\n1.1.2 Complete Subject\nA complete subject includes the simple subject plus all its modifiers.\nExamples:\n•  The little dog in the house next door barks all day long.\n•  The candidate from Benton Hall will speak at two o’clock.\nHow to find it:\n•  Identify the verb first\n•  Ask: Who? or What? + verb\nExample:\n•  Who barks all day long? → The little dog in the house next door\n•  What is War and Peace? → The longest book that I have ever read\nSimple vs Complete Subject\nTo find the simple subject:\n•  Remove articles, adjectives, phrases, and clauses\n•  Keep only the main noun or pronoun\nExamples:\n•  The little dog in the house next door → dog\n•  The longest book that I have ever read → book\n1.1.3Compound Subject\nA compound subject contains two or more simple subjects joined by a conjunction and sharing the same predicate.\nExamples:\n•  Samuel King and William Black took the first aerial photographs.\n•  Either he or she will fly the balloon.\n2. Predicates\nThe predicate explains what the subject does or describes its state. It always contains a verb.\n2.1Simple Predicate\nA simple predicate is the main verb.\nExamples:\n•  Susan arrived.\n•  The door opened.\n•  Picasso painted many magnificent paintings.\n2.2Complete Predicate\nA complete predicate includes the verb and all related words (objects and modifiers).\nExamples:\n•  Susan arrived at the party with her sister.\n•  The door was knocked at noon.\n•  The candidate from Benton Hall will speak at two o’clock.\n2.3 Compound Predicate\nA compound predicate includes two or more verbs that share the same subject.\nExamples:\n•  The train enters the valley and rolls over the hills.\n•  The door was knocked and opened at noon.\n-Additional Note on Predicates\nA predicate may also include:\n•  Direct objects\n•  Indirect objects\n•  Subject complements\n•  Modifiers (time, place, manner)\nThese elements create different sentence patterns and improve sentence variety (Oshima &\nHogue, 1999).\n-Conclusion\nIn conclusion, moving from words to sentences is an essential step in developing writing and communication skills. A correct sentence structure allows learners to express complete ideas\neffectively and accurately. Mastering sentence formation also provides a strong foundation for paragraph and academic writing."
+          ]
+        },
+        {
+          "id": "s1-we-3",
+          "lectureNumber": 3,
+          "title": "From Word to a Sentence (2)",
+          "tag": "LESSON",
+          "summary": "",
+          "semester": "1",
+          "sections": [],
+          "cheat": [],
+          "practice": [],
+          "pages": [],
+          "text": [
+            "Lesson 02: From Word to a Sentence(02)(Week2 the second session)\n-Introduction\nSentence patterns show how words are arranged to form clear and meaningful sentences.\nThey help learners understand sentence structure and build grammatically correct writing.\n1.Sentence Patterns and Clause Structures\nA sentence is built around two essential components: a subject and a predicate. The subject identifies who or what the sentence is about, while the predicate expresses what happens or describes the subject. Some sentences consist only of a subject and a verb (e.g., He worked, She left), but most sentences expand meaning through additional elements called complements. These complements include direct objects, indirect objects, subject complements, and object complements, which complete or extend the meaning of the sentence (Azar, 2011; Quirk et al., 1985).\n1.1 Pattern 1: Subject + Intransitive Verb\nIntransitive verbs do not take a direct object and express complete actions on their own\n(Eastwood, 1994).\n-Examples:\n•  Birds migrate every year.\n•  The baby cried loudly.\n•  The lesson ended quickly.\n•  The volcano erupted suddenly.\n•  The students arrived late.\n•  Modifiers:\n•  He slept deeply at night.\n•  The train stopped near the station.\n1.2Pattern 2: Subject + Linking Verb + Subject Complement\nLinking verbs connect the subject to a description or identity (Azar, 2011).\nExamples:\n•  The food smells fresh.\n•  She became a successful engineer.\n•  The room looks clean.\n•  The situation remains stable.\n•  The sky turned grey.\n•  The students are ready.\n-Complements:\n•  He is a pilot.\n•  The task is difficult.\n•  She is in good health.\n1.3Pattern 3: Subject + Transitive Verb + Direct Object\nTransitive verbs require a direct object to complete meaning (Quirk et al., 1985).\nExamples:\n•  The girl opened the window.\n•  We watched a film.\n•  He wrote a report.\n•  The chef cooked dinner.\n•  They repaired the road.\nDual-use verbs:\n•  She reads novels every night. / She reads every night.\n•  He speaks French. / He speaks clearly.\n1.4 Pattern 4: Subject + Transitive Verb + Direct Object + Object Complement\nObject complements describe or rename the object (Azar, 2011).\n-Examples:\n•  They elected John captain.\n•  The news made her angry.\n•  The teacher called the work excellent.\n•  We found the test easy.\n•  They painted the door blue.\n•  The judge declared him innocent.\n1.5 Pattern 5: Subject + Transitive Verb + Indirect Object + Direct Object\nThe indirect object shows the receiver of the action (Eastwood, 1994).\nExamples:\n•  She sent her friend a letter.\n•  The teacher gave the class an assignment.\n•  He offered me help.\n•  They bought their daughter a laptop.\n•  I told my colleague the news.\n•  The company awarded the workers bonuses.\n1.6 Pattern 6: There / It + Verb (be) + Subject\n“There” and “it” are empty subjects used to introduce information (Azar, 2011).\nExamples:\n•  It is easy to understand this rule.\n•  It is necessary to practice daily.\n•  There is a meeting today.\n•  There are many challenges ahead.\n•  It is clear that he is right.\n•  There is no solution yet.\n-Conclusion\nSentence patterns provide a clear guide for building sentences in English. Mastering these patterns improves accuracy, clarity, and overall writing quality."
+          ]
+        },
+        {
+          "id": "s1-we-4",
+          "lectureNumber": 4,
+          "title": "Parallel Forms",
+          "tag": "LESSON",
+          "summary": "",
+          "semester": "1",
+          "sections": [],
+          "cheat": [],
+          "practice": [],
+          "pages": [],
+          "text": [
+            "Lesson: Sentence problems. Using Parallel Forms(Week03)\nIntroduction\nSentence errors affect clarity and meaning in writing. They appear when a sentence breaks basic grammar rules or lacks necessary elements. Readers often struggle to understand ideas when sentences are incorrect or incomplete. Common sentence Unparalleled Structures,\nWordiness, Choppy Sentences, Stringy Sentences, Run-ons (Fused Sentences) and Comma\nSplices, Sentence Fragments and Faulty Coordination/Subordination.\n1. Using Parallel Forms\nParallel form refers to the use of similar grammatical patterns when joining words, phrases, or ideas in a sentence. It helps sentences become clear, organized, and easier to understand.\nWriters should connect:\n-Adjectives with adjectives\n- Nouns with nouns\n-Verbs with verbs\nPhrases with similar phrases (Hogue,2003,p.40).\n1.1 Parallel Forms with Adjectives\nNot Parallel: Lina is smart, cheerful, and a dancer.\nParallel: Lina is smart, cheerful, and talented.\nParallel: Omar is a hardworking student, a skilled player, and a responsible leader.\nMore Example\nNot Parallel :The restaurant was clean, modern, and had comfort.\nParallel: The restaurant was clean, modern, and comfortable.\nParallel: My uncle is calm, honest, and generous.\n1.2 Parallel Forms with Noun\nParallel: The classroom has desks, chairs, and computers.\nParallel: Nadia enjoys music, art, and literature.\nNot Parallel: We packed clothes, shoes, and to bring snacks.\nParallel: We packed clothes, shoes, and snacks.\n1.3 Parallel Forms with Verbs\nParallel :The children laughed, played, and shouted.\nParallel :We visited the museum, took pictures, and bought souvenirs.\nNot Parallel :She likes dancing, singing, and to paint.\nParallel :She likes dancing, singing, and painting.\n-More Examples\nParallel :The workers repaired the road, painted the walls, and cleaned the area.\nParallel :Cats jump, climb, and chase small animals.\n1.4 Parallel Forms with Prepositional Phrases\nNot Parallel :He studied both in the library and home.\nParallel: He studied both in the library and at home.\nParallel: The dog rested near the door and beside the window.\n-More Examples\nParallel: The meeting started in the afternoon and ended after dinner.\nParallel: She walked across the street and into the building.\n1.5 Parallel Forms with Infinitives\n-Infinitives usually begin with to + verb.\nNot Parallel :They hope to travel abroad, learning new cultures, and to meet people.\nParallel :They hope to travel abroad, to learn new cultures, and to meet people.\n-More Examples\nParallel :I want to improve my English, to pass the exam, and to study abroad.\nParallel :She decided to save money, to find a job, and to continue her studies.\n1.6 Parallel Forms with Gerunds\nGerunds end in -ing and function as nouns.\nNot Parallel :He enjoys reading, jogging, and to swim.\nParallel :He enjoys reading, jogging, and swimming.\n-More Example\nParallel :The boys spent the afternoon playing, laughing, and talking.\nParallel :Mariam likes cooking, gardening, and sewing.\n1.7 Parallel Forms with Conjunctions\nParallel structure often appears with: and-but -or –yet- both...and -either...or- neither...nor .\n1.7.1 Examples with AND\nParallel: The nurse checked the patient carefully and answered the questions politely.\nParallel: Sam opened the windows and turned on the lights.\n1.7.2 Examples with OR\nParallel: Will they travel by train or stay at home?\nNot Parallel: Will they travel by train or staying at home?\n1.7.3 Examples with BOTH...AND\nParallel: The book was both informative and interesting.\nParallel: She is both confident and hardworking.\n1.7.4 Examples with NEITHER...NOR\nParallel: Neither Ahmed nor Karim attended the meeting.\nParallel: She likes neither loud music nor crowded places.\n2. Why Parallel Form Is Important\n•  Improves sentence organization\n•  Makes ideas clearer\n•  Creates smooth writing\n•  Helps readers follow information easily.\nII. Use parallelism for correlative construction:\nWhen ideas are linked with correlative conjunctions such as both...and, not only...but also, either...or, neither...nor, and whether...or, the elements that follow must have the same grammatical form. This parallel structure creates balance and improves clarity in sentences.\nExample: The student can speak both Arabic and English fluently.\n3. Errors and Corrections\n3.1 Prepositional phrases\n•  Incorrect: University learners use laptops not only for writing essays but they also watch videos on them.\n•  Correct: University learners use laptops not only for writing essays but also for watching videos.\n3.2 Adverbial clauses\n•  Incorrect: She missed the exam either because she was sick or because she did not prepare well.\n•  Correct: She missed the exam either because she was sick or because she was unprepared.\n3.3 Adverbs\n•  Incorrect: Online learning allows students to study both effectively and without stress.\n•  Correct: Online learning allows students to study both effectively and comfortably.\n3.4 Verbs\n•  Incorrect: When the class started, he could neither concentrate nor he could take notes.\n•  Correct: When the class started, he could neither concentrate nor take notes.\n3.5 Infinitive phrases\n•  Incorrect: She decided whether to join the club or maybe she should stay home.\n•  Correct: She decided whether to join the club or to stay home.\nIII. Use parallelism for compared and contrasted ideas:\nParallel structure is also necessary when comparing or contrasting ideas using than or as. The elements in the comparison must follow the same grammatical form to ensure clarity and balance.\n-Examples\n•  Incorrect: It is easier to read a summary rather than to read the full article.\n•  Correct: It is easier to read a summary rather than read the full article.\n•  Incorrect: Her dedication was as important as to her talent.\n•  Correct: Her dedication was as important as her talent.\n-Main Idea\nMaintaining the same grammatical structure in comparisons and contrasts improves sentence flow and makes ideas easier to understand(Hogue,2003,p.40).\n-Conclusion\nIn conclusion, parallel structure is essential for clear and effective writing because it ensures balance between words, phrases, and clauses. When ideas are presented in the same grammatical form, sentences become easier to read and understand. Mastering parallelism helps improve coherence, style, and overall grammatical accuracy in writing (Eastwood,\n1994)."
+          ]
+        },
+        {
+          "id": "s1-we-5",
+          "lectureNumber": 5,
+          "title": "Wordiness",
+          "tag": "LESSON",
+          "summary": "",
+          "semester": "1",
+          "sections": [],
+          "cheat": [],
+          "practice": [],
+          "pages": [],
+          "text": [
+            "Lesson : Sentence problems. Wordiness(week04)\nObjectives\n•  Identify unnecessary words and repetitive expressions in sentences.\n•  Improve sentence clarity by writing concise and direct statements.\nPrerequisites\n•  Basic understanding of sentence structure.\n•  Ability to recognize subjects, verbs, and modifiers in sentences.\n1.Wordiness\nSentences work better when they stay clear and free of extra words. Keep them short and direct. Cut unnecessary words remove repetition that adds no meaning and Keep only words that support the message(Hussain,2014,p.1).\nAccording to Kierzek and Gibson “To achieve conciseness, you must ask whether every word you write is doing its work, carrying its proper load of meaning, and helping its neighbors with their loads (1977, p. 394).\nThe statement by Kierzek and Gibson explains that conciseness in writing depends on the purpose of each word in a sentence. Every word should carry meaning, support the surrounding words, and contribute to the overall clarity of the idea. If a word does not add new information or help the sentence function, it becomes unnecessary and should be removed. This approach requires careful evaluation of word choice to ensure that sentences remain direct and efficient. By focusing only on words that perform a clear role, writing becomes clearer, more precise, and easier to understand.Strunk and White (2000)defines wordiness:\nVigorous writing is concise. A sentence should contain no unnecessary words, a paragraph no unnecessary sentences, for the same reason a drawing should have no unnecessary lines and a machine no unnecessary parts. This requires not that the writer make all sentences short, or avoid all detail and treat subjects only in outline, but that every word tell (p. 23).\nStrunk and White explain wordiness as the use of unnecessary words or sentences that weaken writing. They emphasize that strong writing stays clear and direct. A sentence should not include extra words that do not add meaning. The same rule applies to paragraphs, which should avoid unnecessary sentences. They compare writing to a drawing or a machine: a drawing becomes clearer without extra lines, and a machine works better without unnecessary parts. In the same way, writing becomes more effective when every word has a clear purpose.\nThe idea is not to make sentences short, but to make them meaningful, where each word contributes to the message.\n1.1 Writing Strategies to Eliminate Wordiness and Make Sentences More Concise\n➢ Prefer active verbs over passive constructions\n•  Example: The accounting prospectus was submitted by the auditor last week.\n•  Revised: The auditor submitted the prospectus last week.\n➢ Remove long interrupting phrases that separate subjects from verbs\n•  Example: Time management, which is often ignored by students who take on too many assignments at once, especially near the end of a term, becomes more important when balancing study and work schedules.\n•  Revised: Often ignored by students with heavy workloads, time management becomes more important when balancing study and work schedules.\n➢ Replace unnecessary infinitive structures\n•  Example: The duty of the student ambassador is to greet all incoming freshmen.\n•  Revised: The student ambassador greets all incoming freshmen.\n➢ Avoid expletive openings (it is, there are)\n•  Example: It is the professor who sets the grading rubric for the course.\n•  Revised: The professor sets the course grading rubric.\n➢ Remove unnecessary modifiers\n•  Example: Kevin cannot manage that without some sort of additional help.\n•  Revised: Kevin cannot manage that without help.\n➢ Turn long phrases into single-word forms\n•  Example: The sprinter who runs fastest will receive a spot on the team.\n•  Revised: The fastest sprinter will receive a team spot.\n➢ Simplify relative clauses (that, which, who)\n•  Example: The announcement, which was released just yesterday, was devastating.\n•  Revised: The announcement released yesterday was devastating.\n➢ Avoid redundancy and excessive detail\n•  Example: Visualize a mental image of someone engaged in the musical pursuit of learning to master the fundamentals of playing the violin.\n•  Revised: Picture someone learning to play the violin.\n➢ Remove filler expressions and vague qualifiers\n•  Examples: generally, basically, really, I believe, needless to say, as we have seen, in a very real sense\n•  These expressions weaken clarity and should be removed unless necessary for meaning or citation context.\n➢ Eliminate speech-like fillers in academic writing\n•  Avoid: so, well, next, then, um, uh\n•  Use clear transitions instead of conversational fillers\n➢ Replace wordy phrases with single words\n•  at this point in time → now\n•  due to the fact that → because\n•  in order to → to\n•  a majority of → most\n•  in close proximity → near\n•  as a consequence of → consequently\n➢ Replace verb phrases with strong verbs\n•  make an investigation of → investigate\n•  take into consideration → consider\n•  make a compilation of → compile\n•  is a reflection of → reflect\n➢ Avoid clichés and overly decorative language\n•  Delete unnecessary adjectives and adverbs\n•  Keep only words that add meaning\n•  Remove repeated ideas expressed in different words (Valerioti, 2022,pp.1-3)"
+          ]
+        },
+        {
+          "id": "s1-we-6",
+          "lectureNumber": 6,
+          "title": "Choppy Writing",
+          "tag": "LESSON",
+          "summary": "",
+          "semester": "1",
+          "sections": [],
+          "cheat": [],
+          "practice": [],
+          "pages": [],
+          "text": [
+            "Lesson :Sentence problems. Choppy Writing(week05)\nIntroduction\nWordiness refers to the use of unnecessary or repetitive words that weaken sentence clarity.\nThis lesson focuses on writing concise sentences that communicate ideas clearly and effectively.\nObjectives\n•  Recognize unnecessary words and redundant expressions in writing.\n•  Develop the ability to write concise and clear sentences.\nPrerequisites\n•  Basic knowledge of sentence structure and grammar.\n•  Ability to identify the main idea in a sentence.\n1.Definition\nChoppy writing refers to text that contains many short, separate sentences. While short sentences are not incorrect, using too many in sequence creates weak style. This makes reading more difficult because the ideas are not smoothly connected, and the lack of linking words forces readers to infer the relationships between thoughts(Hogue,2003, p.59).\n2.How to correct choppy writing?\n2.1Combine Sentences with Conjunctions\nWriters can improve sentence flow by connecting complete sentences, clauses, or phrases with conjunctions such as and, but, or, so, and yet. This method helps avoid short and disconnected sentences and creates smoother writing.\n•  Example:\nDoonesbury cartoons criticize modern politics. Some readers do not find them amusing. They ask newspapers to stop publishing the strip.\n•  Revised:\nDoonesbury cartoons criticize modern politics, but some readers do not find them amusing and ask newspapers to stop publishing the strip.\n2.2 Connect Ideas Through Subordination\nAnother way to improve flow is through subordination, where one sentence expresses the main idea and the other becomes a dependent clause. Writers use connectors such as because, although, since, while, and if to show relationships between ideas.\n•  Example:\nThe campus parking problem is becoming worse. The university is not building new garages.\n•  Revised:\nThe campus parking problem is becoming worse because the university is not building new garages.\n•  Example:\nThe United States depended heavily on foreign oil for many years. Alternative energy sources are only now receiving attention.\n•  Revised:\nAlthough the United States depended heavily on foreign oil for many years, alternative energy sources are only now receiving attention.\nThese dependent clauses can appear at the beginning or end of a sentence. Changing their position helps create variety and improves the rhythm of a paragraph(Purdue Online Writing\nLab, n.d.)."
+          ]
+        },
+        {
+          "id": "s1-we-7",
+          "lectureNumber": 7,
+          "title": "Stringy Sentences",
+          "tag": "LESSON",
+          "summary": "",
+          "semester": "1",
+          "sections": [],
+          "cheat": [],
+          "practice": [],
+          "pages": [],
+          "text": [
+            "Lesson : Sentence problems. Stringy Sentence(week06)\n.Introduction\nStringy sentences occur when too many clauses are connected in one sentence using conjunctions such as and, but, or because. This lesson helps learners recognize and correct overly long sentences to improve clarity and readability.\n.Objectives\n•  Identify stringy sentences and their common characteristics.\n•  Improve sentence clarity by dividing long connected clauses into effective sentence structures.\n.Prerequisites\n•  Basic understanding of clauses and conjunctions.\n•  Ability to recognize simple and compound sentences.\n1. Stringy Sentences\nStringy sentences is defined as “many independent clauses are joined together with coordinating conjunctions (often and, but for, or, so) (Demirezen, 1993,p.158).\nStringy sentences occur when several clauses are joined together, often using words like and, but, so, and because, creating one excessively long sentence.(Miller,p.5).\nStringy sentences is also defined as “The use of too many clauses in one sentence usually joined by “and”, “so”, “or”, “because”, “since”, “while” and so forth can cause another sentence problem called a stringy sentence. As a result, the sentence looks endless”(Amanda et al.,2014,p.5).\nTo explain, stringy sentences occur when a writer places too many clauses into a single sentence. These clauses are usually linked by simple conjunctions such as and, so, or,\nbecause, since, and while. As a result, the sentence becomes overly long and contains several ideas without clear separation. This structure makes the sentence difficult to follow because each idea flows into the next without a clear stopping point. According to Amanda, this overuse of clauses joined in this way creates a writing problem known as a stringy sentence, where the sentence appears almost endless and loses clarity."
+          ]
+        },
+        {
+          "id": "s1-we-8",
+          "lectureNumber": 8,
+          "title": "Run-On Sentences",
+          "tag": "LESSON",
+          "summary": "",
+          "semester": "1",
+          "sections": [],
+          "cheat": [],
+          "practice": [],
+          "pages": [],
+          "text": [
+            "Lesson : Sentence problems. Run-On Sentences(Fused sentences)(Week07)\nIntroduction\nA run-on sentence occurs when two or more independent clauses are joined without correct punctuation or a coordinating conjunction. This error affects clarity and makes writing difficult to follow.\n1.Run-On Sentences(Fused sentences)\nRun-on sentences occur when two independent clauses are joined without proper punctuation or a coordinating conjunction such as and, but, or as. (Oshima & Hogue, 1991, p.\n179; 1999, p. 176).\nTo clarify, Run-on sentences happen when two independent clauses are joined incorrectly in one sentence. Each independent clause can stand alone as a complete sentence, but in a run- on structure they are connected without proper punctuation or without a coordinating conjunction such as and, but, or, or so. This creates confusion because the reader cannot clearly see where one idea ends and the next begins. As a result, the sentence becomes difficult to read and understand. Proper punctuation, such as a full stop or a semicolon, is needed to separate the ideas and improve clarity.\nA run-on sentence also contains at least two independent clauses that are joined without a proper conjunction or appropriate punctuation. This type of error makes writing difficult to read and can disrupt the flow of ideas within a text. In grammatical error correction research, most attention has been given to common issues such as determiner, preposition, and verb errors, which are frequently made by non-native writers. However, run-on sentences have often been overlooked, even though they appear in both native and non-native writing. Studies show that among college students in the United States, run-on sentences rank as the 18th most common error, and they are even more frequent among non-native English speakers, where they rank as the 8th most common error (Leacock et al., 2014).\nA run-on sentence is also defined as “a sentence which joins two independent clauses or sentences with no punctuation or conjunction between them” (Heffernan and Lincoln,\n1986,p.279).\nAccording to Heffernan and Lincoln,a run-on sentence occurs when two independent clauses are joined together in one sentence without using correct punctuation or a connecting word.\nEach independent clause can function as a complete sentence on its own, but in a run-on structure they are placed side by side without a full stop, comma with a conjunction, or a semicolon. This creates a grammatical error because the reader cannot clearly identify where one idea ends and the next begins. As a result, the sentence becomes confusing and harder to follow. This happens when independent clauses are linked without any punctuation or conjunction between them.\n2.Examples of Run-on sentences\nRun-on sentences: 10 examples with corrections\n1.Run-on: I finished my homework I went to bed early.\nCorrect: I finished my homework. I went to bed early.\n2.Run-on: She loves reading books she goes to the library every week.\nCorrect: She loves reading books, so she goes to the library every week.\n3.Run-on: The sun was hot we stayed inside all day.\nCorrect: The sun was hot, so we stayed inside all day.\n4.Run-on: He studied hard he passed the exam.\nCorrect: He studied hard, and he passed the exam.\n5.Run-on: I was tired I did not sleep well last night.\nCorrect: I was tired because I did not sleep well last night.\n6.Run-on: The teacher explained the lesson the students understood it.\nCorrect: The teacher explained the lesson, and the students understood it.\n7.Run-on: We went to the park we played football we had fun.\nCorrect: We went to the park, played football, and had fun.\n8.Run-on: She missed the bus she arrived late to school.\nCorrect: She missed the bus, so she arrived late to school.\n9.Run-on: The dog barked the cat ran away.\nCorrect: The dog barked, and the cat ran away.\n10.Run-on: I like coffee she prefers tea.\nCorrect: I like coffee, but she prefers tea."
+          ]
+        },
+        {
+          "id": "s1-we-9",
+          "lectureNumber": 9,
+          "title": "Comma Splice",
+          "tag": "LESSON",
+          "summary": "",
+          "semester": "1",
+          "sections": [],
+          "cheat": [],
+          "practice": [],
+          "pages": [],
+          "text": [
+            "Lesson : Sentence problems. Comma Splice(week 08)\nObjectives\n•  Identify comma splice errors in sentences.\n•  Correct comma splices using appropriate punctuation or conjunctions.\nPrerequisites\n•  Understanding of independent clauses.\n•  Basic knowledge of coordinating conjunctions and punctuation marks (comma, period, semicolon).\n.Introduction\nA comma splice occurs when two independent clauses are joined only by a comma without a coordinating conjunction. This error weakens sentence clarity and disrupts the logical flow of ideas.\n1.Comma Splice\n. A comma splice happens when two independent clauses are joined incorrectly with only a comma. (Bruno, 2013, p. 1).\nIn other words, A comma splice occurs when two independent clauses are connected using only a comma. Each clause can stand alone as a complete sentence, but the comma is not enough to properly join them. This creates a grammatical error because the sentence lacks a correct linking method such as a coordinating conjunction or appropriate punctuation like a semicolon. As a result, the sentence becomes unclear or weak in structure.\nComma splices and fused sentences can be corrected in three main ways. The first method is to separate the independent clauses into two simple sentences using a period, which\nimproves clarity and avoids confusion. The second method is to join the clauses with a comma followed by a coordinating conjunction such as and, but, so, or yet, depending on the meaning relationship between the ideas. This creates a clear logical connection while keeping the sentence unified. The third method is to use a semicolon to link two closely related independent clauses without a conjunction. Each method helps fix punctuation errors and improves sentence clarity by properly separating or connecting complete ideas(Bruno, 2013,\np. 2).\n2. Examples of Comma Splice\n1. Comma splice: I went to the library, I studied for the exam.\nCorrect: I went to the library. I studied for the exam.\n2. Comma splice: She loves music, she listens every day.\nCorrect: She loves music, so she listens every day.\n3. Comma splice: The weather was cold, we stayed inside.\nCorrect: The weather was cold, so we stayed inside.\n4. Comma splice: I finished my work, I went home early.\nCorrect: I finished my work, and I went home early.\n5. Comma splice: He was hungry, he cooked dinner.\nCorrect: He was hungry, so he cooked dinner.\n6. Comma splice: The teacher arrived, the class became quiet.\nCorrect: The teacher arrived. The class became quiet.\n7 .Comma splice: I like coffee, she prefers tea.\nCorrect: I like coffee, but she prefers tea.\n8 . Comma splice: The dog barked, the cat ran away.\nCorrect: The dog barked, and the cat ran away.\n9.Comma splice: We studied hard, we passed the test.\nCorrect: We studied hard, so we passed the test.\n10.Comma splice: He opened the door, he saw a stranger.\nCorrect: He opened the door. He saw a stranger.\nConclusion\nComma splices reduce clarity by incorrectly joining complete sentences with only a comma.\nUsing correct punctuation or linking words improves sentence structure and makes writing more precise and readable."
+          ]
+        },
+        {
+          "id": "s1-we-10",
+          "lectureNumber": 10,
+          "title": "Sentence Fragments",
+          "tag": "LESSON",
+          "summary": "",
+          "semester": "1",
+          "sections": [],
+          "cheat": [],
+          "practice": [],
+          "pages": [],
+          "text": [
+            "Lesson : Sentence problems. Sentence Fragments(week08)\nIntroduction\nA sentence fragment is a group of words that does not express a complete thought. It often lacks a subject, a verb, or a complete independent clause, making the meaning incomplete.\n1. Sentence Fragments\nSentence fragment is an incomplete sentence that usually appears for two main reasons:\neither a dependent clause is separated from the main sentence, or a clause or phrase is missing\na subject or a main verb. Because of this, the fragment fails to communicate a complete idea to the reader. In many cases, correcting a sentence fragment requires linking it to a complete sentence (Valerioti, 2022, p. 1).\nA fragment is a type of incomplete sentence that lacks a subject, a verb, or a complete independent clause, making it unable to express a full idea (Belmont & Sharkey, 2011,p.85).\nAccording to Belmont and Sharkey, a sentence fragment is a group of words that does not form a complete sentence. It happens when one essential part is missing, such as a subject, a verb, or a full independent clause. Without these elements, the sentence cannot stand alone and does not communicate a complete idea. As a result, the meaning remains unclear or\nunfinished for the reader, this incomplete structure prevents the sentence from expressing a full thought.\n2. Examples and Practice\n•  Missing subject: Waiting outside the classroom.\n•  Missing verb: Excited students.\n•  Dependent clause: Because the teacher arrived late(Valerioti, 2022, p. 1)."
+          ]
+        },
+        {
+          "id": "s1-we-11",
+          "lectureNumber": 11,
+          "title": "Faulty Coordination and Subordination",
+          "tag": "LESSON",
+          "summary": "",
+          "semester": "1",
+          "sections": [],
+          "cheat": [],
+          "practice": [],
+          "pages": [],
+          "text": [
+            "Lesson: Faulty Coordination and Subordination in Writing(week09)\n.Objectives\n•  Identify errors in coordination and subordination in sentences.\n•  Improve sentence structure by using correct connectors and proper clause relationships.\n.Prerequisites\n•  Understanding of independent and dependent clauses.\n•  Basic knowledge of coordinating and subordinating conjunctions.\n.Introduction\nFaulty coordination and subordination occur when ideas are joined in a way that creates unclear or unbalanced sentence relationships. These errors affect meaning and reduce the clarity of writing.\n1. Faulty Coordination and Subordination in Writing\n1.1Coordination\nCoordination links words, phrases, or independent clauses that have equal grammatical importance. It helps create balance in writing and avoids unnecessary repetition. Common coordinating conjunctions include: and, but, or, nor, for, so, yet (Oshima & Hogue, 1999).\nTwo key functions of coordination are:\n•  It reduces repetition by combining related ideas.\n•  It shows equal relationships between ideas clearly.\nExample:\nOver the past decade, many African American students have chosen to study at Southern colleges, and Atlanta has developed a major educational center to meet this growing demand.\nHere, two independent clauses are joined with and, giving them equal emphasis.\n1.2 Subordination\nSubordination connects a main idea with less important supporting information. It helps highlight the most important part of a sentence while providing background or context.\nSubordinating conjunctions express relationships such as time, cause, contrast, condition, and place (Azar, 2011).\nExamples of subordinating conjunctions include:\n•  Time: when, before, after, while\n•  Cause: because, since, so that\n•  Contrast: although, even though, while\n•  Condition: if, unless\n•  Place: where, wherever\nExample:\nBecause CSUN is located in the San Fernando Valley, it attracts many students who want to stay close to home while avoiding the pressures of city life.\n1.3Faulty Coordination\nFaulty coordination occurs when two ideas of unequal importance or weak logical connection are joined as if they are equal. This reduces clarity and weakens unity in writing (Hacker &\nSommers, 2015).\nExample:\nThe playwright August Wilson has won two Pulitzer Prizes, and he now lives in Seattle.\nThe second idea is not strongly related to the first, so coordination is not effective.\nRevision strategies include:\n•  Turning one idea into a dependent clause\n•  Using an appositive phrase\n•  Using a modifying phrase\nRevised examples:\n•  August Wilson, who now lives in Seattle, has won two Pulitzer Prizes.\n•  August Wilson, a Seattle-based playwright, has won two Pulitzer Prizes.\n1.4 Faulty Subordination\nFaulty subordination happens when the main idea is placed in a dependent position, or when the relationship between ideas is unclear. This can shift emphasis away from the central point\n(Hacker & Sommers, 2015).\nExample:\n-Japanese-made cars are popular with American consumers although their import poses a threat to American workers.\n-This structure gives too much emphasis to the wrong idea.\nCorrect form:\n-Although Japanese-made cars are popular with American consumers, their import poses a threat to American workers.\n1.5Excessive Subordination\nExcessive subordination occurs when too many dependent clauses are added into one sentence. This creates confusion and weak readability. Writers should break long sentences into shorter ones or convert clauses into phrases or appositives (Oshima & Hogue, 1999).\nExample:\nLaTosha Robinson, who was a San Francisco native who lived in university housing, enjoyed visits when students who were also from Northern California came to see her.\nRevised version:\nLa Tosha Robinson, a San Francisco native, lived in university housing. She enjoyed visits from students from Northern California."
+          ]
+        },
+        {
+          "id": "s1-we-12",
+          "lectureNumber": 12,
+          "title": "From Sentence to Paragraph",
+          "tag": "LESSON",
+          "summary": "",
+          "semester": "1",
+          "sections": [],
+          "cheat": [],
+          "practice": [],
+          "pages": [],
+          "text": [
+            "Lesson : From sentence to paragraph:according to the form (week10)\n.Objectives\n•  Identify different types of sentences according to function and form.\n•  Use sentence types correctly in writing and communication.\n.Prerequisites\n•  Basic knowledge of parts of speech.\n•  Understanding of subject and verb in a sentence.\n. Introduction\nSentences in English are classified according to their function and structure. Each type serves\na specific purpose in communication and helps express ideas clearly and effectively.\n1. What is a sentence?\nWhat is a Sentence? A sentence is a set of words that includes a subject and a verb and conveys a complete idea. It functions as an independent clause, meaning it can stand alone.\nThe critic Kane argues that, “The grammatically complete sentence is independent, contains a subject and a predicate, and is properly constructed” (Kane, 2000, p. 152).\nA sentence is a complete group of words that expresses meaning. It can be used to present a statement, give a command, express strong emotion, or ask a question (Andersen, 2014, p. 1).\n.Examples:\n•  Statement: I am studying.\n•  Command: Go away.\n•  Exclamation: I’m so excited!"
+          ]
+        },
+        {
+          "id": "s1-we-13",
+          "lectureNumber": 13,
+          "title": "Types of Sentences",
+          "tag": "LESSON",
+          "summary": "",
+          "semester": "1",
+          "sections": [],
+          "cheat": [],
+          "practice": [],
+          "pages": [],
+          "text": [
+            "Lesson : Types of Sentences (according to the function)(week11,session 1+2)\n.Objectives\n•  Identify sentence types according to their function.\n•  Use declarative, interrogative, imperative, and exclamatory sentences correctly.\n.Prerequisites\n•  Basic understanding of sentence structure (subject and verb).\n•  Ability to recognize complete sentences.\n.Introduction\nFrank (1972, p. 220) states that sentences are generally divided into two main categories based on function and the number of predications. Sentence types based on function include declarative, interrogative, imperative, and exclamatory sentences.\n1. Types of sentences according to the function\n-Sentences are classified according to their function into four main types: declarative, interrogative, imperative, and exclamatory sentences.\n1.1Declarative sentences are used to make statements and provide information or express opinions, such as “The students are in the classroom.”\n1.2 Interrogative sentences are used to ask questions and request information, for example,\n“Where do you live?” Imperative sentences are used to give commands, instructions, or requests, such as “Close the door.”\n1.3 Exclamatory sentences express strong feelings or emotions, for instance, “What a beautiful day!” Each type of sentence serves a specific purpose in communication and helps convey meaning clearly in writing and speech(Karymsak,2021,p.5).\n2.Examples of type of sentences:\n-Declarative sentences (statements)\n•  The students are studying English.\n•  She works at the hospital.\n•  The weather is very hot today.\n-Interrogative sentences (questions)\n•  What time is it?\n•  Do you like coffee?\n•  Where is the library?\n-Imperative sentences (commands / requests)\n•  Open your book.\n•  Please sit down.\n•  Wash your hands.\n-Exclamatory sentences (strong emotion)\n•  What a wonderful day!\n•  I am so excited!\n•  That was incredible!"
+          ]
+        }
+      ],
+      "planned": [
+        {
+          "title": "Semester 2",
+          "note": "Semester 2 materials have not been added yet."
+        }
+      ],
+      "exerciseSets": [
+        {
+          "id": "s1-we-1-activities",
+          "title": "Parts of Speech — Activities",
+          "content": "Activity 1: Identify the Parts of Speech\nFor each of the following words, identify its part of speech.\nBook-Quickly-Jumped-Beautiful-She-Because-Thought-Mountains-Anger-Sadly-\n\nActivity 2: Create Sentences\nCreate a sentence using each of the following parts of speech:\nNoun-Pronoun-Verb-Adjective-Adverb-Conjunction-Preposition-Interjection\n\nActivity 3: Fill in the Blanks\nFill in the blanks with the appropriate parts of speech: noun, pronoun, verb, adjective, adverb, conjunction, preposition, or interjection.\n-The (noun) is on the table.\n-(Pronoun) went to the store.\n-She (verb) very slowly.\n-It was a (adjective) day.\n-He (adverb) ran to catch the bus.\n-We can go to the park (conjunction) the zoo.\n-The book is (preposition) the shelf.\n-(Interjection), that's amazing!\n\n-Activity 04:Sample Paragraph\nSarah, an energetic girl, always loved to dance. Her passion for dance was evident in her graceful moves and the way her eyes sparkled when she performed. Sarah's friends often watched her practice in awe, and they admired her dedication. One day, while dancing in the park, Sarah met a friendly dog who joined her in a spontaneous dance. Their joyful dance under the warm sun left everyone around them smiling and clapping.\n\n-Questions:\nHow many adjectives are used to describe Sarah in the paragraph?\nIdentify one adverb in the paragraph and explain what it modifies.\nFind a pronoun in the paragraph and state what noun it replaces.\nLocate a verb in the paragraph that describes an action between Sarah and the dog.\nWhich part of speech is used to describe the weather?\n\nActivity04:\nRead the following paragraph and answer the questions based on the parts of speech used in the paragraph.\nSample Paragraph:\nThe old, dusty book sat on the shelf in the corner of the dimly lit library. It had been there for years, unnoticed and unopened. One day, a curious young boy with messy hair and bright eyes decided to explore the library. He approached the bookshelf and reached for the book, its cover cracked and worn. As he opened it, the words came to life, taking him on an incredible adventure through time and space.\n\n-Questions:\n-How many adjectives describe the book in the paragraph?\n-Identify two verbs in the paragraph and explain their actions.\n-Find a pronoun in the paragraph and state what noun it replaces.\n-Locate a preposition in the paragraph and describe its relationship.\nWhich word in the paragraph is an adverb modifying an adjective?\nSample Paragraph:\nAmelia, an adventurous explorer, embarked on a journey to the lush, mysterious rainforest.\nHer goal was to study the exotic wildlife that inhabited the dense, green jungle. Equipped with her trusty binoculars and a notebook, she hiked through the thick undergrowth, carefully observing the colorful birds that flitted from tree to tree. The sounds of chirping and rustling leaves filled the air as the sun dipped below the canopy. Amelia knew she was in for an unforgettable adventure.\n\n-Questions:\n-How many nouns are used to describe Amelia in the paragraph?\n-Identify two adverbs in the paragraph and explain how they modify verbs.\n-Find a preposition in the paragraph and describe its relationship.\n-Locate a conjunction in the paragraph and identify what it connects.\n-Which word in the paragraph is an adjective modifying a noun in the phrase \"dense, green jungle\"?\nSample Paragraph:\nComplete the following\nYesterday, I took my dog (noun) for a walk in the beautiful (adjective) park. She's a friendly\n(adjective) golden retriever, and she (pronoun) absolutely loves the outdoors. As we strolled along the winding path, we saw a group of children playing with a frisbee (noun) near the sparkling (adjective) pond. They laughed happily (adverb) as they tossed it to each other, and it made me smile (verb) too. Nearby, there was a serene picnic area with picnic tables (noun) and benches. I sat down underneath (preposition) a shady tree to enjoy a sandwich. Suddenly,\na squirrel darted out from behind a tree and startled me. \"Oh!\" (interjection) I exclaimed, causing my dog to bark excitedly (adverb). It was a delightful day spent in the great outdoors.\n.Conclusion\nIn conclusion, parts of speech are the foundation of English grammar because they explain how words function in sentences. Understanding nouns, verbs, adjectives, and other word classes helps learners construct clear and meaningful sentences. Mastering parts of speech improves both written and spoken communication.",
+          "sourceLesson": "s1-we-1"
+        },
+        {
+          "id": "s1-we-2-activities",
+          "title": "From Word to a Sentence (1) — Activities",
+          "content": "Activity 01: Underline the simple subject and simple predicate in each sentence.\n1. The results of the test are inconclusive.\n2. There have been many incidents of vandalism in the past.\n3. Why did he take the new car back to the dealer?\n4. My name was written on the document in three places.\n5. By the saucer of milk sat a very scrawny cat.\n6. She will be going to the dentist’s office later this afternoon.\n7. Remarkably, the patient with the shattered skull survived the surgery.",
+          "sourceLesson": "s1-we-2"
+        },
+        {
+          "id": "s1-we-4-activities",
+          "title": "Parallel Forms — Activities",
+          "content": "Activity 01: Correct the following sentences.\n1. He enjoys reading, to write, and painting.\n2. The girl was polite, intelligent, and a leader.\n3. We walked through the market and across the bridge.\n4. They like singing, dancing, and to perform.\n5. The coach asked the players to run, to practice, and working hard.\n-Suggested Answers\n1. He enjoys reading, writing, and painting.\n2. The girl was polite, intelligent, and confident.\n3. We walked through the market and across the bridge.\n4. They like singing, dancing, and performing.\n5. The coach asked the players to run, to practice, and to work hard.",
+          "sourceLesson": "s1-we-4"
+        },
+        {
+          "id": "s1-we-5-activities",
+          "title": "Wordiness — Activities",
+          "content": "Activity01:\n- Eliminate any unnecessary words in the following sentences.\nRephrase if necessary.\n1. I really love my daughter very much from the bottom of my heart.\n2. In my essay paper, I wrote about my absolute hopes and desires.\n3. There are possibly only three reasons why she could have done what she did.\n4. Water polo is basically a water sport that involves a multitude of players struggling to compete against one another in successfully capturing the ball in the respective goal.\n5. After that fight that we had, our amicable friendship is basically ancient history.\n6. The honest truth is that I really do not like shrimp very much.\n7. About the email you sent me last week on July 3rd about your vacation, I wanted to talk to you in person before responding.\n8. If the two groups cooperate together, there will definitely be positive benefits for both.\n9. There are some people who think that the metric system is basically un-American.\nAnswer Key for Activity (Note that answers may vary).\n1. I love my daughter.\n2. In my essay, I wrote about my desires.\n3. There are three reasons she could have done that.\n4. Water polo is a multiplayer sport in which the objective is to get the ball in the goal.\n5. After that fight, our friendship is history.\n6. I dislike shrimp.\n7. I want to speak in-person before replying to the email you sent on July 3rd .\n8. If the two groups cooperate, both will benefit.\n9. Some people think the metric system is un-American(Hussain,2014,pp.2-3).\n\nActivity 02: Edit the following sentences for wordiness.\n1. I am writing you in regard to your letter of March 5, 1994.\n2. John is a person who succeeds at everything he does.\n3. Mary left in an abrupt manner.\n4. Owing to the fact that he was ill, Barry did not go to work.\n5. Many people here in the city of Louisville enjoy horse racing.\n6. Students use the library for research purposes.\n7. She lives in the vicinity of Chicago.\n8. He acted in a suspicious manner.\n9. In the last few days, she recently decided to attend law school.\n10. He studied abroad in France.\nAnswers\n1. I am writing you regarding your letter of March 5, 1994.\n2. John succeeds at everything he does.\n3. Mary left abruptly.\n4. Because he was ill, Barry did not go to work.\n5. Many people in Louisville enjoy horse racing((Fruehwald, 2018,pp.1-2).\n\nActivity 03: Activity: Identify and Revise Wordy Sentences\n-Read each sentence carefully.\nRewrite the sentence in a more concise and direct way without changing the meaning.\n1. Due to the fact that the weather was bad, the football match was canceled.\n2. In my personal opinion, students should study every single day.\n3. The meeting that was held yesterday was very successful in nature.\n4. There are many students who find grammar difficult to understand.\n5. At this point in time, the manager is unavailable.\n6. The teacher gave an explanation of the lesson to the students.\n7. The reason why she left early was because she felt sick.\n8. The report was completed by the team in a short period of time.\n9. It is important to note that exercise improves health.\n10. The boy who was wearing a red jacket won the race.\n11. She made the decision to apply for the scholarship.\n12. The new library building is located in close proximity to the school.\n13. Many people tend to believe that social media wastes time.\n14. The students conducted an investigation of the problem.\n15. He was absolutely certain that he had locked the door completely.\n16. In the event that you need assistance, contact the office.\n17. The professor gave a brief summary of the article.\n18. The company is in the process of developing a new product.\n19. The driver stopped the car for the purpose of checking the engine.\n20. The final outcome of the experiment surprised the researchers.\n.Conclusion\nIn conclusion, avoiding wordiness helps writers produce clear, direct, and effective sentences.\nRemoving unnecessary words improves readability and allows ideas to be communicated more accurately. Concise writing also strengthens the overall quality and coherence of academic and professional texts.",
+          "sourceLesson": "s1-we-5"
+        },
+        {
+          "id": "s1-we-6-activities",
+          "title": "Choppy Writing — Activities",
+          "content": "-Activity 01: correct the following paragraphs\nGeorge Washington and Abraham Lincoln were two famous U.S presidents.Their lives were very different. Washington‘s parents were rich landowners. Lincoln’s family was poor.\nWashington and Lincoln had similar ideas about slavery. Washington had owned slaves. He gives his slaves their freedom. Lincoln freed all slaves. He issued the Emancipation\nProclamation on January 1,1863. Washington was known for his honesty. Lincoln’s nickname was’Honest Abe’.\n\n-Activity 02: The following paragraph contains choppy writing.Improve them by combining sentences.There is more than one way to make the revisions.One revision has been made as an example.\nWashington and Lincoln were leaders during times of crisis.Washington was the top general of the army during the Revolutionary War.It began in 1775.Lincoln was president during the U.S. Civil War.It began in 1861.\nThe young country was in danger of breaking apart after these two wars.It needed a strong leader to stay united.Washington was a strong  president.Lincoln was a strong president.Both men believed in keeping the country together.Both men worked very hard to keep the country from splitting apart(Hogue,2003, pp.59-60).\n\n-Activity Three: Correcting Choppy Writing\nInstructions: Correct the following choppy paragraphs by combining the short sentences to create more coherent and connected writing.\nOriginal Paragraph:\n\"She entered the room. The room was dimly lit. She felt a chill. She realized the window was open.\"\nCorrected Paragraph:\n\"As she entered the dimly lit room, a chill ran down her spine. She soon realized the window was open.\"\nOriginal Paragraph:\n\"He loved sports. Basketball was his favorite. He played it every weekend.\"\nCorrected Paragraph:\n\"Sports were his passion, with basketball being his favorite. He played it every weekend.\"\nOriginal Paragraph:\n\"She went to the store. She bought groceries. She went to the bank. She withdrew some money.\"\nCorrected Paragraph:\n\"She went to the store and bought groceries before heading to the bank to withdraw some money.\"\nOriginal Paragraph:\n\"The concert started. The crowd was excited. The band played their hit songs. Everyone was dancing.\"\nCorrected Paragraph:\n\"As the concert started, the excited crowd danced to the band's hit songs.\"\nOriginal Paragraph:\n\"He woke up. It was a sunny day. He got dressed. He went for a walk.\"\nCorrected Paragraph:\n\"Waking up to a sunny day, he got dressed and decided to go for a walk.\"\n\nActivity Four: Create Coherent Paragraphs by combining the given sentences.\n\"The clock struck midnight. The party was in full swing. The guests were dancing. Music filled the air.\"\n.Corrected Paragraph:\n\"As the clock struck midnight, the party was in full swing, with guests dancing and music filling the air.\"\n\"She found a mysterious letter. It was on her doorstep. The handwriting was unfamiliar. The envelope was sealed with wax.\"\n.Corrected Paragraph:\n\"Finding a mysterious letter on her doorstep, she noticed the unfamiliar handwriting and an envelope sealed with wax.\"\n\"He opened the book. It was an adventure story. The characters were intriguing. The plot was full of twists.\"\nCorrected Paragraph:\n\"Opening the book, he discovered an adventure story with intriguing characters and a plot full of twists.\"\n\"She visited the museum. It was filled with ancient artifacts. The exhibits were fascinating.\nThe tour guide provided interesting information.\"\nCorrected Paragraph:\n\"During her visit to the museum, she explored exhibits filled with ancient artifacts, and the tour guide provided interesting information.\"\n\"They arrived at the beach. The sun was setting. The waves crashed on the shore. A bonfire was already burning.\"\nCorrected Paragraph:\n\"Upon arriving at the beach, they witnessed the sun setting, waves crashing on the shore, and\na bonfire already burning.\"\n.Conclusion  Concise  writing  improves  clarity,  readability,  and  effectiveness  in communication. By avoiding unnecessary words, writers can express ideas more directly and produce stronger academic writing.",
+          "sourceLesson": "s1-we-6"
+        },
+        {
+          "id": "s1-we-7-activities",
+          "title": "Stringy Sentences — Activities",
+          "content": "Activity 1: Identify stringy sentences\n•  Read the sentences below\n•  Decide which are stringy sentences\nSentences:\n•  The student wrote notes and she studied hard and she passed the exam.\n•  The boy went to school.\n•  I was tired because I worked all day and I did not sleep and I felt weak.\n•  She reads books.\nExpected outcome:\n•  Identify sentences with too many clauses joined by and, because, so\n\nActivity 2: Break long sentences\n•  Rewrite each stringy sentence into shorter clear sentences\nSentences:\n•  I woke up late and I missed the bus and I arrived late to class.\n•  She opened the book and she read the chapter and she wrote a summary.\nFocus:\n•  Split ideas\n•  Use full stops\n\nActivity 3: Combine correctly\n\nTask:\n•  Combine these short sentences into one clear sentence without making it stringy\nSentences:\n•  The teacher explained the lesson.\n•  The students listened carefully.\n•  They took notes.\nGoal:\n•  Use one or two connectors only\n\nActivity 4: Correct or rewrite\n\nTask:\n•  Decide if the sentence is stringy or not\n•  If stringy, rewrite it\nSentences:\n•  I went to the market and I bought fruit and I saw my friend and we talked.\n•  She studies every day because she wants good grades.\n•  The dog barked and the cat ran and the door closed suddenly.\nOutcome:\n\nActivity 05 :\nRecognize and fix stringy structure\nRead the paragraph\nThe student woke up early and she got ready for school and she ate breakfast quickly and she left the house late and she missed the bus and she walked to school and she arrived tired and she entered the classroom and she tried to focus and she wrote notes and she felt sleepy and she finished the lesson and she went back home and she rested.\n.Conclusion\nAvoiding stringy sentences helps writers produce clearer and more organized ideas.\nBreaking long sentences into shorter and well-structured ones improves readability and strengthens writing quality.\n.References\nDemirezen, M. 1993. “From Sentence to Paragraph Structure.” Ankara: Adım Publications.\nAnanda, R., Gani, S. A., & Sahardin, R. (2014). A study of error analysis from students’ sentences in writing. Studies in English language and education, 1(2), 81-95.",
+          "sourceLesson": "s1-we-7"
+        },
+        {
+          "id": "s1-we-8-activities",
+          "title": "Run-On Sentences — Activities",
+          "content": "Activity 1: Read the paragraphs below\n.Each paragraph contains run-on sentences.\nParagraph 1\nThe students entered the classroom they sat down quickly they opened their notebooks and they waited for the teacher to start the lesson. The teacher arrived she greeted the class and she began to explain the topic without giving any introduction. The students listened carefully\nthey took notes and they asked questions at the end of the lesson. The class ended the students left the room and they discussed the lesson in the corridor.\nParagraph 2\nI woke up late I did not hear the alarm I rushed to get ready and I left the house without breakfast. I ran to the bus stop I saw the bus leaving and I missed it. I decided to walk to school I arrived very tired I entered the classroom late. The teacher looked at me I explained my situation and I sat down quietly.\nParagraph 3\nThe weather was very hot we decided to go to the beach we packed our bags quickly and we drove there in the afternoon. The sun was shining brightly the sea looked calm and the sand was warm. We swam for hours we played games and we ate lunch under a tree. In the evening we went home we were tired but happy.\nParagraph 4\nShe loves reading novels she goes to the library every weekend she borrows new books and she reads them at night. She enjoys stories she likes mystery and adventure genres and she often recommends books to her friends. Her friends trust her suggestions they read the books and they discuss them together. Reading helps her relax she spends many hours with books and she never gets bored.\n.Conclusion\nRun-on sentences create confusion by joining complete ideas incorrectly. Using proper punctuation and logical connectors improves clarity, coherence, and overall writing quality.",
+          "sourceLesson": "s1-we-8"
+        },
+        {
+          "id": "s1-we-9-activities",
+          "title": "Comma Splice — Activities",
+          "content": "Activity 02: Comma Splice Paragraphs\n-Read the paragraphs below\nEach paragraph contains comma splice errors.\nParagraph 1\nI went to the library, I needed some books for my research, I stayed there for three hours, I finished my reading quickly. The environment was quiet, I focused well, I completed all my tasks before leaving.\nParagraph 2\nThe teacher entered the classroom, the students became quiet, she started explaining the lesson, everyone listened carefully, they took notes during the explanation. The lesson was clear, the students asked questions, the teacher gave examples.\nParagraph 3\nIt was raining heavily, we decided to stay at home, we watched a movie, we ate dinner together, we enjoyed the evening. The weather continued to be bad, we stayed inside, we felt comfortable and relaxed.",
+          "sourceLesson": "s1-we-9"
+        },
+        {
+          "id": "s1-we-10-activities",
+          "title": "Sentence Fragments — Activities",
+          "content": "Activity 1: Identify and correct sentence fragments\n1. Because she was tired.\n2. Running across the street.\n3. The students in the classroom.\n4. After the movie ended.\n5. Very excited about the trip.\n6. While waiting for the bus.\n7. The book on the table.\n8. Since the weather was cold.\n9. Walking alone at night.\n10. An interesting story about history.\n\nActivity 02:Paragraph Activity\n\nTask 1: Read the paragraphs below\nEach paragraph contains sentence fragments.\nParagraph 1\nThe students entered the classroom early. Waiting quietly for the teacher. Some students reviewed their lessons while others talked to friends. Because the exam was starting soon. The teacher arrived and distributed the papers.\nParagraph 2\nWe planned to go to the beach last weekend. But because the weather changed suddenly.\nStaying at home instead. We watched movies and prepared dinner together. After the rain stopped.\n.Conclusion\nSentence fragments weaken writing because they do not express complete ideas. Correcting fragments helps produce clear, complete, and grammatically correct sentences.",
+          "sourceLesson": "s1-we-10"
+        },
+        {
+          "id": "s1-we-11-activities",
+          "title": "Faulty Coordination and Subordination — Activities",
+          "content": "Activity 01 Identify the structure\nRead the sentences and decide:\n•  Coordination\n•  Subordination\n•  Faulty coordination\n•  Faulty subordination\n1. The student studied hard and she passed the exam.\n2. Although he was tired, he finished his homework.\n3. The teacher arrived, and she lives in Boston.\n4. Because the rain was heavy, the match was cancelled.\n5. The scientist discovered the formula and he now works in a lab in Paris.\n6. Japanese cars are popular although they affect local workers negatively.\n\nActivity 02: Correct the errors\nRewrite the faulty sentences correctly.\n7. The writer won an award, and he now teaches at a university.\n8. Because she was sick she stayed at home and she missed the test.\n9. The students were late, and they live near the school.\n10. Although the project was difficult, but they completed it successfully.\n\nActivity 03: Combine sentences\nCombine using:\n•  coordination (and, but, so)\n•  subordination (because, although, when)\n11. The weather was cold. We stayed inside.\n12. She studied hard. She wanted good grades.\n13. The lights went out. The class continued working.\n14. He was hungry. He cooked dinner.\n\nActivity 04: Short writing\nWrite one paragraph (5–6 sentences) about:\n“A day at school”\nRequirements:\n•  Use at least 2 coordinating conjunctions\n•  Use at least 2 subordinating conjunctions\n•  Avoid faulty coordination and subordination\n.Conclusion\nFaulty coordination and subordination weaken sentence clarity and organization. Using correct grammatical connections helps writers express ideas logically and improve overall writing quality.",
+          "sourceLesson": "s1-we-11"
+        },
+        {
+          "id": "s1-we-12-activities",
+          "title": "From Sentence to Paragraph — Activities",
+          "content": "•  Question: What time is it?\n2. Types of Sentences\nSentences are commonly divided into four main types: simple, compound, complex, and compound-complex sentences.\nA simple sentence contains only one independent clause and expresses a complete idea. A compound sentence includes two independent clauses joined together, usually with a coordinating conjunction such as and, but, or so. A complex sentence consists of one independent clause and at least one dependent clause connected through a subordinating conjunction like because, although, or while. A compound-complex sentence combines the features of both compound and complex sentences by including two or more independent clauses along with one or more dependent clauses. These sentence types help writers vary structure, improve clarity, and create more effective communication in writing(Andersen,\n2014, p. 2).\n.Examples:\n1.Simple Sentences\n•  The student finished the assignment.\n•  Sarah enjoys reading novels.\n•  The children played outside.\n2.Compound Sentences\n•  I wanted to go shopping, but the stores were closed.\n•  She studied hard, so she passed the exam.\n•  The weather was cold, and we stayed indoors.\n3.Complex Sentences\n•  Although he was tired, he continued working.\n•  Because the bus arrived late, we missed the meeting.\n•  While the teacher explained the lesson, the students took notes.\n4.Compound-Complex Sentences\n•  Although the test was difficult, the students remained calm, and they completed it on time.\n•  She wanted to travel abroad, but because she lacked money, she postponed her plans.\n•  When the movie ended, we went home, and we discussed the story together.\n\nActivity 1: Identify the sentence type\n\nTask:\nRead each sentence and identify whether it is:\n•  Simple\n•  Compound\n•  Complex\n•  Compound-complex\n1. The teacher explained the lesson clearly.\n2. I was tired, but I finished my homework.\n3. Because the weather was bad, we stayed at home.\n4. Although she felt sick, she attended class, and she completed the exam.\n5. The students entered the classroom quietly.\n6. He likes football, and his brother prefers basketball.\n\nActivity 2: Match the sentence with its type\nMatch each sentence with the correct category.\nSentences\nA. While I was studying, my friend called me.\nB. She opened the window and cleaned the room.\nC. The baby cried loudly.\nD. Although the road was crowded, we arrived on time, and we enjoyed the event.\nTypes :\n1. Simple sentence\n2. Compound sentence\n3. Complex sentence\n4. Compound-complex sentence\n\nActivity 3: Rewrite the sentences\nRewrite each sentence according to the instruction.\n1. Change into a compound sentence:\n•  The students studied hard. They passed the test.\n2. Change into a complex sentence:\n•  She stayed home. She was sick.\n3. Change into a simple sentence:\n•  The teacher entered the room, and the students became quiet.\n4. Change into a compound-complex sentence:\n•  I finished my homework. I watched television. My brother was sleeping.\n\nActivity 4: Paragraph analysis\nRead the paragraph and identify:\n•  2 simple sentences\n•  1 compound sentence\n•  1 complex sentence\n•  1 compound-complex sentence\nParagraph:\nThe students arrived early to school. They reviewed their lessons before the exam. Because the test was important, everyone looked nervous. The teacher entered the classroom, and the\nstudents became silent. Although some students felt unprepared, they completed the exam, and they left the room feeling relieved.\n.Conclusion\nUnderstanding sentence types improves both writing and speaking skills. It helps learners express ideas with clarity, accuracy, and appropriate structure.",
+          "sourceLesson": "s1-we-12"
+        },
+        {
+          "id": "s1-we-13-activities",
+          "title": "Types of Sentences — Activities",
+          "content": "Activity 1: Identify sentence type (declarative, interrogative, imperative, exclamatory)\n1. The teacher explained the lesson clearly.\n2. Why are you late?\n3. Turn off your phone.\n4. What a beautiful painting!\n5. She lives in Algiers.\n6. Did you finish your homework?\n\nActivity 2: Match the sentence with its function\n.Column A\nA. Please close the window.\nB. Where do you study?\nC. The students passed the exam.\nD. What a difficult test!\n.Column B\n1.Declarative\n2.Interrogative\n3.Imperative\n4.Exclamatory\n\nActivity 3: Write your own sentences\n\nTask: Write one sentence for each type:\n-1 declarative sentence.\n-1 interrogative sentence.\n-1 imperative sentence .\n-1 exclamatory sentence.\n-Example format:\n-Declarative: __________  Interrogative: __________ Imperative: __________\nExclamatory: __________\n.Conclusion\nSentence types according to function help writers and speakers communicate different meanings effectively. Mastering these forms improves clarity and accuracy in both writing and speech.",
+          "sourceLesson": "s1-we-13"
+        },
+        {
+          "id": "s1-we-14-set",
+          "title": "Practice",
+          "content": "Lesson : practice (week12, session1)\nObjectives\n•  Apply grammatical rules and writing skills through guided exercises and activities.\n•  Develop accuracy in sentence construction, error correction, and paragraph writing.\nPrerequisites\n•  Basic understanding of English grammar and sentence structure.\n•  Familiarity with the writing concepts studied in previous lessons.\nActivity 1: Parts of Speech(session 01)\nTask: Identify the part of speech of the underlined word.\n1. The students completed the assignment quickly.\n2. She bought a new laptop yesterday.\n3. They were extremely happy after the exam.\n4. The cat slept under the table.\n5. He speaks English fluently.\nActivity 2: From Word to Sentence\nTask: Arrange the words to form correct sentences.\n1. every / studies / she / night\n2. the / opened / teacher / door\n3. football / playing / they / are\n4. book / interesting / this / is\n5. at / arrived / airport / we / the\nActivity 3: Sentence Patterns\nTask: Identify the sentence pattern.\n1. The baby cried loudly.\n2. She became a doctor.\n3. They built a new school.\n4. The class elected Sam president.\n5. He gave his friend a gift.\nActivity 4: Parallel Structure\nTask: Correct the faulty parallelism.\n1. She likes reading, swimming, and to dance.\n2. The teacher asked students to write clearly, carefully, and being organized.\n3. He enjoys football, basketball, and to play tennis.\n4. The job requires patience, responsibility, and to work hard.\n5. They spent the day shopping, cooking, and cleaned the house.\nActivity 5: Wordiness\nTask: Rewrite the sentences concisely.\n1. At this point in time, we should begin the meeting.\n2. The reason why he failed is because he was absent.\n3. She returned back home late at night.\n4. In my personal opinion, the movie was boring.\n5. The final outcome of the project was successful.\nActivity 6: Choppy and Stringy Sentences\nTask A: Combine the choppy sentences.\n1. The exam was difficult. The students worked hard. They passed.\n2. She woke up early. She prepared breakfast. She left for work.\nTask B: Correct the stringy sentences.\n3. I went to the market and I bought fruit and I met my friend and we talked for an hour.\n4. He studied all night because he had an exam and he was nervous and he could not sleep.\nActivity 7: Run-ons and Comma Splices\nTask: Correct the errors.\n1. I was tired I continued working.\n2. She likes coffee, he prefers tea.\n3. The weather was cold we stayed inside.\n4. They finished the project, they submitted it immediately.\n5. The teacher arrived late the students were waiting quietly.\nActivity 8: Sentence Fragments\nTask: Rewrite the fragments as complete sentences.\n1. Because the weather was terrible.\n2. Running in the park every morning.\n3. After the meeting ended.\n4. The students in the classroom.\n5. While waiting for the bus.\nActivity 9: Faulty Coordination and Subordination\nTask: Improve the sentence structure.\n1. The writer won an award, and he lives in London.\n2. Because the road was crowded. We arrived late.\n3. She was tired but because she finished the work.\n4. The scientist discovered a cure, and he owns a large house.\n5. Although he studied hard, but he failed the test.\nActivity 10: Types of Sentences\nPart A: Identify the type according to function.\n1. Please open the window.\n2. What a beautiful garden!\n3. Did you complete the assignment?\n4. The students are preparing for the exam.\nPart B: Identify the type according to form.\n5. She enjoys reading novels.\n6. I was tired, but I finished the report.\n7. Because it was raining, we stayed home.\n8. Although she felt sick, she attended class, and she completed the presentation.",
+          "sourceLesson": "s1-we-14"
+        },
+        {
+          "id": "s1-we-15-set",
+          "title": "Correction of the Practice",
+          "content": "Lesson : practice (week12, session2) The correction of the practice\nActivity 1: Parts of Speech\n1. quickly → adverb\n2. students → noun\n3. extremely → adverb\n4. under → preposition\n5. fluently → adverb\nActivity 2: From Word to Sentence\n1. She studies every night.\n2. The teacher opened the door.\n3. They are playing football.\n4. This book is interesting.\n5. We arrived at the airport.\nActivity 3: Sentence Patterns\n1. Subject + Intransitive Verb (S + IV)\n2. Subject + Linking Verb + Subject Complement (S + LV + SC)\n3. Subject + Transitive Verb + Direct Object (S + TV + DO)\n4. Subject + Transitive Verb + Direct Object + Object Complement (S + TV + DO +\nOC)\n5. Subject + Transitive Verb + Indirect Object + Direct Object (S + TV + IO + DO)\nActivity 4: Parallel Structure\n1. She likes reading, swimming, and dancing.\n2. The teacher asked students to write clearly, carefully, and to stay organized.\n3. He enjoys football, basketball, and tennis.\n4. The job requires patience, responsibility, and hard work.\n5. They spent the day shopping, cooking, and cleaning the house.\nActivity 5: Wordiness\n1. We should begin the meeting.\n2. He failed because he was absent.\n3. She returned home late at night.\n4. In my opinion, the movie was boring.\n5. The project was successful.\nActivity 6: Choppy and Stringy Sentences\nA. Choppy → Combined\n1. The exam was difficult, but the students worked hard and passed.\n2. She woke up early, prepared breakfast, and left for work.\nB. Stringy → Corrected\n3. I went to the market, bought fruit, met my friend, and we talked for an hour.\n4. He studied all night because he had an exam and was nervous, so he could not sleep.\nActivity 7: Run-ons and Comma Splices\n1. I was tired, so I continued working.\n2. She likes coffee, but he prefers tea.\n3. The weather was cold, so we stayed inside.\n4. They finished the project and submitted it immediately.\n5. The teacher arrived late, and the students were waiting quietly.\nActivity 8: Sentence Fragments\n1. The weather was terrible.\n2. They were running in the park every morning.\n3. The meeting ended after an hour.\n4. The students were in the classroom.\n5. We were waiting for the bus.\nActivity 9: Faulty Coordination and Subordination\n1. The writer, who lives in London, won an award.\n2. We arrived late because the road was crowded.\n3. She was tired, but she finished the work.\n4. The scientist, who owns a large house, discovered a cure.\n5. Although he studied hard, he failed the test.\nActivity 10: Types of Sentences\nPart A (Function)\n1. Imperative\n2. Exclamatory\n3. Interrogative\n4. Declarative\nPart B (Form)\n5. Simple sentence\n6. Compound sentence\n7. Complex sentence\n8. Compound-complex sentence",
+          "sourceLesson": "s1-we-15"
+        },
+        {
+          "id": "s1-we-16-set",
+          "title": "The First Test",
+          "content": "Lesson : The first Test./14 (week13,session 01)\nExercise 1: Parts of Speech (2 pts)\nIdentify the part of speech of the underlined word.\n1. She speaks fluently.\n2. The students completed the activity.\nExercise 2: Types of Sentences (2 pts)\nIdentify the type of each sentence according to function.\n1. Please sit down.\n2. What a beautiful day!\nExercise 3: Sentence Problems (4 pts)\nCorrect the following sentences.\n1. I was tired I continued studying.\n2. Because the weather was cold.\n3. She likes reading, swimming, and to dance.\n4. He woke up early and he prepared breakfast and he went to work and he forgot his bag.\nExercise 4: Sentence Patterns (2 pts)\nIdentify the sentence pattern.\n1. The baby cried loudly.\n2. She gave her friend a gift.\nExercise 5: Paragraph Writing (4 pts)\nWrite a short paragraph (5–6 sentences) about the importance of education.\nInstructions:\n•  Use correct sentence structure.\n•  Avoid fragments and run-on sentences.\n•  Use at least two different sentence types.",
+          "sourceLesson": "s1-we-16"
+        },
+        {
+          "id": "s1-we-17-set",
+          "title": "Correction of the First Test",
+          "content": "Lesson : The correction of the first Test/14 (week13,session 02)\nExercise 1: Parts of Speech (2 pts)\n1. fluently → Adverb\n2. students → Noun\nExercise 2: Types of Sentences (2 pts)\n1. Please sit down. → Imperative sentence\n2. What a beautiful day! → Exclamatory sentence\nExercise 3: Sentence Problems (4 pts)\n1. I was tired, so I continued studying.\n2. Because the weather was cold, we stayed at home.\n3. She likes reading, swimming, and dancing.\n4. He woke up early, prepared breakfast, went to work, and forgot his bag.\nExercise 4: Sentence Patterns (2 pts)\n1. The baby cried loudly. → Subject + Intransitive Verb (S + IV)\n2. She gave her friend a gift. → Subject + Verb + Indirect Object + Direct Object (S\n+ V + IO + DO)\nExercise 5: Paragraph Writing (4 pts)\nSuggested Answer (Example Paragraph)\nEducation is very important in life. It helps people develop knowledge and skills for the future. Students learn how to solve problems and think critically. A good education also creates better job opportunities. Therefore, everyone should value education and work hard to achieve success.",
+          "sourceLesson": "s1-we-17"
+        },
+        {
+          "id": "s1-we-18-set",
+          "title": "General Revision for the Exam",
+          "content": "Lesson : General Revision for the Exam\nActivity 1: Parts of Speech\nIdentify the part of speech of the underlined word.\n1. She is very careful in her work.\n2. The teacher explained the lesson clearly.\n3. They arrived at school early.\n4. The boy kicked the ball.\n5. Wow! That is amazing.\nActivity 2: Sentence Formation\nArrange the words to form correct sentences.\n1. always / she / early / arrives\n2. the / read / students / book\n3. is / the / sky / blue\n4. playing / they / football / are\n5. at / met / we / station / the\nActivity 3: Sentence Types (Function)\nIdentify the type.\n1. Close the door, please.\n2. What a wonderful idea!\n3. Are you ready for the test?\n4. The lesson is very interesting.\nActivity 4: Sentence Types (Form)\nIdentify the form.\n1. She likes reading books.\n2. I was tired, but I continued working.\n3. Because it was raining, we stayed home.\n4. Although he studied hard, he failed the exam, and he was sad.\nActivity 5: Sentence Patterns\nIdentify the pattern.\n1. The children laughed loudly.\n2. She became a teacher.\n3. The chef cooked a meal.\n4. They gave the boy a gift.\n5. The teacher called the answer correct.\nActivity 6: Wordiness\nRewrite concisely.\n1. At this point in time, we should leave.\n2. She returned back home late.\n3. In my opinion, I think it is good.\n4. The reason is because he was absent.\nActivity 7: Choppy Sentences\nCombine.\n1. She woke up early. She studied. She went to school.\n2. The weather was cold. We stayed inside. We drank tea.\nActivity 8: Run-ons / Comma Splices\nCorrect the sentences.\n1. I was tired I went to bed.\n2. She likes tea, he likes coffee.\n3. The teacher arrived late the students were waiting.\nActivity 9: Sentence Fragments\nCorrect the fragments.\n1. Because he was late.\n2. Running in the park every morning.\n3. After the class ended.\n4. The students in the room.\nActivity 10: Paragraph Writing\nWrite a paragraph (6–8 sentences) about:\n“The importance of learning English”\nInstructions:\n•  Use different sentence types\n•  Avoid run-ons and fragments\n•  Use correct grammar and punctuation\n•  Organize ideas clearly",
+          "sourceLesson": "s1-we-18"
+        }
+      ]
+    },
+    {
+      "id": "grammar",
+      "name": "Grammar",
+      "full": "Grammar",
+      "semester": "Semester 1",
+      "code": "GR",
+      "icon": "Aa",
+      "tone": "purple",
+      "description": "Parts of speech, tenses, sentence structure, voice and conditionals.",
+      "status": "Available",
+      "lessons": [
+        {
+          "id": "s1-gr-parts",
+          "lectureNumber": 1,
+          "title": "Parts of Speech",
+          "tag": "LESSON",
+          "summary": "",
+          "semester": "1",
+          "sections": [],
+          "cheat": [],
+          "practice": [],
+          "pages": [],
+          "text": [
+            "## 1. Parts of Speech\nEvery word has a job in the sentence. English has 8 main parts of speech.\nPart|Job|Examples\nNoun|names a person, place, thing or idea|teacher, Paris, book, love\nPronoun|replaces a noun|he, she, it, they, them\nVerb|shows an action or a state|run, write, be, seem\nAdjective|describes a noun or pronoun|big, happy, blue\nAdverb|describes a verb, adjective or adverb|quickly, very, always\nPreposition|shows place, time or direction|in, on, at, to, under\nConjunction|joins words or clauses|and, but, because\nInterjection|expresses a feeling|Wow! Oh! Ouch!\n## Example\nWow! She quickly read a long book in the library and left.\nWow = interjection, She = pronoun, quickly = adverb, read = verb, a = article, long = adjective, book = noun, in = preposition, and = conjunction.\n## A Closer Look\n## Nouns\n– Common / proper: city / London\n– Countable: a chair, two chairs\n– Uncountable: water, advice, information\n## Verbs\n– Action: play, eat, study\n– State: know, like, believe\n– Auxiliary: be, do, have\n– Modal: can, must, should, will\n## Adjective or adverb?\nHe is a careful driver. (adjective)\nHe drives carefully. (adverb)\n## Prepositions of time\nWord|Use it with|Example\nat|clock times|at 7 o’clock\non|days and dates|on Monday\nin|months, years, seasons|in May, in 2026\n## Key Idea\nOne word can have different jobs: “I book a room” (verb), “I read a book” (noun). Look at the sentence!"
+          ],
+          "trick": [
+            "8 parts: “NPV AA PCI” = Noun, Pronoun, Verb | Adjective, Adverb | Preposition, Conjunction, Interjection.",
+            "ADverb ADds to a verb (also to an adjective or adverb)."
+          ]
+        },
+        {
+          "id": "s1-gr-tenses",
+          "lectureNumber": 2,
+          "title": "Tenses",
+          "tag": "LESSON",
+          "summary": "",
+          "semester": "1",
+          "sections": [],
+          "cheat": [],
+          "practice": [],
+          "pages": [],
+          "text": [
+            "## 2. Present Tenses\nA tense shows the time of an action and how it happens.\n## Present simple\nForm: V / V + s\nUse: habits and facts\nShe studies every day.\n## Present continuous\nForm: am / is / are + V-ing\nUse: happening now\nShe is studying now.\n## Present perfect\nForm: have / has + V3\nUse: past action linked to now\nShe has finished her homework.\n## Present perfect continuous\nForm: have / has been + V-ing\nUse: started before, still going on\nShe has been studying for two hours.\n## Remember\nfor + a period (for 3 days), since + a starting point (since Monday).\n## Past Tenses\nWe use them for actions before now.\n## Past simple\nForm: V2 (worked, went)\nUse: finished action at a past time\nI visited Oran last year.\n## Past continuous\nForm: was / were + V-ing\nUse: in progress at a past moment\nI was reading when he called.\n## Past perfect\nForm: had + V3\nUse: before another past action\nThe train had left before I arrived.\n## Past perfect continuous\nForm: had been + V-ing\nUse: duration up to a past moment\nHe had been waiting for an hour when she came.\n## Remember\nV2 = past form, V3 = past participle: go, went, gone.\n## Future Forms\nEnglish has several ways to talk about the future.\n## Future simple\nForm: will + V\nUse: decisions now, predictions, promises\nI will help you.\n## Future continuous\nForm: will be + V-ing\nUse: in progress at a future moment\nAt 9, I will be working.\n## Future perfect\nForm: will have + V3\nUse: finished before a future time\nBy June, I will have graduated.\n## Future perfect continuous\nForm: will have been + V-ing\nUse: duration up to a future time\nBy May, she will have been teaching for a year.\n## Remember\nFor plans, use be going to: “I am going to study medicine.”"
+          ],
+          "trick": [
+            "Simple = V. Continuous = be + V-ing. Perfect = have + V3. Perfect continuous = have been + V-ing.",
+            "Change the helper to change the time: has / had / will have.",
+            "for = how long; since = from when."
+          ]
+        },
+        {
+          "id": "s1-gr-structure",
+          "lectureNumber": 3,
+          "title": "Sentence Structure",
+          "tag": "LESSON",
+          "summary": "",
+          "semester": "1",
+          "sections": [],
+          "cheat": [],
+          "practice": [],
+          "pages": [],
+          "text": [
+            "## 3. Sentence Structure\nThe usual English word order is Subject + Verb + Object.\nAli (S) reads (V) a book (O).\n## Basic patterns\nPattern|Example\nS + V|Birds fly.\nS + V + O|She loves music.\nS + V + C|He is a doctor.\nS + V + A|They live in Algiers.\nS + V + O + O|He gave me a pen.\nS + V + O + C|We painted the wall white.\nS + V + O + A|I put the keys on the table.\nC = complement, A = adverbial.\n## Questions and negatives\nQuestion: (Wh-) + auxiliary + subject + verb?\nWhere do you live?\nNegative: subject + auxiliary + not + verb.\nHe does not like coffee.\n## Types of Sentences\nA clause has a subject and a verb. An independent clause can stand alone; a dependent clause cannot.\n## 1) Simple\none independent clause\nThe sun is shining.\n## 2) Compound\ntwo independent clauses\nI was tired, but I finished my work.\n## 3) Complex\none independent + one dependent clause\nI stayed home because it was raining.\n## 4) Compound-complex\ntwo or more independent + one or more dependent\nWhen the bell rang, we left and the teacher closed the door.\n## Joining words: FANBOYS\nfor, and, nor, but, or, yet, so\n## Common mistake\nWrong: I like tea, he likes coffee.\nRight: I like tea, but he likes coffee."
+          ],
+          "trick": [
+            "Think S-V-O: who, does, what.",
+            "FANBOYS = for, and, nor, but, or, yet, so.",
+            "Count the clauses: 1 simple; 2 independent compound; 1 + dependent complex; both mixed compound-complex."
+          ]
+        },
+        {
+          "id": "s1-gr-cond",
+          "lectureNumber": 4,
+          "title": "Conditionals",
+          "tag": "LESSON",
+          "summary": "",
+          "semester": "1",
+          "sections": [],
+          "cheat": [],
+          "practice": [],
+          "pages": [],
+          "text": [
+            "## 4. Conditionals\nA conditional has two parts: the if-clause (condition) and the main clause (result).\nType|If-clause|Main clause|Use\nZero|present simple|present simple|general truth\nFirst|present simple|will + V|real, possible\nSecond|past simple|would + V|unreal now or unlikely\nThird|past perfect|would have + V3|unreal past\n## Examples\n– Zero: If you heat ice, it melts.\n– First: If I have time, I will call you.\n– Second: If I were rich, I would travel.\n– Third: If she had studied, she would have passed.\n– Mixed: If I had slept well, I would not be tired now.\n## Remember\nDo not put will after “if” for a simple future condition.\nUnless = if not: “Unless you hurry, you will be late.”\nComma: use it when the if-clause comes first."
+          ],
+          "trick": [
+            "0, 1, 2, 3: always true, possible, unreal now, unreal past.",
+            "Each step goes back: present → past → past perfect in the if-clause."
+          ]
+        },
+        {
+          "id": "s1-gr-passive",
+          "lectureNumber": 5,
+          "title": "Passive Voice",
+          "tag": "LESSON",
+          "summary": "",
+          "semester": "1",
+          "sections": [],
+          "cheat": [],
+          "practice": [],
+          "pages": [],
+          "text": [
+            "## 5. Passive Voice\nWe use the passive when the action is more important than who does it.\nForm: be + past participle (V3)\nActive: Tom wrote the letter.\nPassive: The letter was written by Tom.\nTense|Active|Passive\nPresent simple|they clean it|it is cleaned\nPresent cont.|they are cleaning it|it is being cleaned\nPast simple|they cleaned it|it was cleaned\nPast cont.|they were cleaning it|it was being cleaned\nPresent perfect|they have cleaned it|it has been cleaned\nPast perfect|they had cleaned it|it had been cleaned\nFuture simple|they will clean it|it will be cleaned\nModal|they must clean it|it must be cleaned\n## 3 steps\n1) The object becomes the subject.\n2) Put be in the same tense, then add V3.\n3) Add by + agent only if it is useful.\nVerbs with no object (sleep, arrive) have no passive."
+          ],
+          "trick": [
+            "“Swap, Be, By”: object moves first, add be + V3, add by only if useful."
+          ]
+        }
+      ],
+      "planned": [
+        {
+          "title": "Semester 2",
+          "note": "Semester 2 materials have not been added yet."
+        }
+      ]
+    },
+    {
+      "id": "algerian-history",
+      "name": "Algerian History",
+      "full": "Algerian History",
+      "semester": "Semester 1",
+      "code": "HIS",
+      "icon": "⌂",
+      "tone": "amber",
+      "description": "تاريخ الجزائر — المحاضرات المتاحة من الملاحظات المرفقة.",
+      "status": "Available",
+      "lessons": [
+        {
+          "id": "s1-alg-3",
+          "lectureNumber": 3,
+          "title": "ممالك البربرية القديمة",
+          "tag": "LESSON",
+          "summary": "",
+          "semester": "1",
+          "sections": [],
+          "cheat": [],
+          "practice": [],
+          "pages": [],
+          "text": [
+            "## تمهيد:\nإنّ البربر أمّة ذات وحدة جنسية كباقي الأمم التي عرف التاريخ عصبيتها وعظمتها، وكان موطنها الشام ثم انتقلت إلى ليبيا (شمال افريقيا)، ونزح أيضا إلى هذا الوطن طوائف من أمم أخرى. وحصل الاختلاط والامتزاج بين جميع سكان هذا الوطن تحت اسم البربرية. لتصير الأمة البربرية ذات وحدة وطنية مركبة من عناصر متعددة ومفرغة في قالب بربري.\n## أصل البربر:\nفي أصل البربر كلام، يُجمع معظم المؤرخين أنّه لما قتل ملكهم جالوت وَكَانَ كل من ملك بني كنعان يلقب جالوت إِلَى أن قتل دَاوُد جالوت آخر مُلُوكهمْ تَفَرَّقت بَنو كنعان وقصدت مِنْهُم طَائِفَة بِلَاد المغرب وَسَكنُوا تِلْكَ الْبِلَاد وهم البربر، وقبائل البربر كثيرة جدا مِنْهُم كتامة وصنهاجة والمصامدة وبرغواطة وهم مثل الْعَرَب فِي سُكْنى الصحارى ولهم لِسَان غير العربي ولغاتهم ترجع إلى أصول واحدة وتختلف فروعها حتى لا تُفهم إِلا بترجمان.\nفالبربر جيل معروف من أعظم الأجيال وأعزها ولهم الفخر الذي لا يجهل، والذكر الذي لا يهمل. وقد تعددت فيهم الدول، وكثر فيهم الملوك العظام، وكان لهم القدم الراسخ في الإسلام وفي الجهاد، منهم الأئمة والعلماء والأولياء والشعراء والأمراء، وأهل المزايا والفضائل والبربر شعبان عظيمان بحيث لا يخرج بربري عنهما قال ابن خلدون: (علماء النسب متّفقون على أن البربر يجمعهم جدّان عظيمان وهما برنس ومدغيس ويلقب بالأبتر فلذلك يقال لشعوبه البتر ويقال لشعوب برنس البرانيس، وبين النسبين خلاف هل هما لأب واحد أو لا؟ فعند ابن حزم\n## ⚠ الصفحة 2 من هذه المحاضرة غير متوفرة\n## تنظيم المماليك البربرية:\nتكوّنت علاقات بين الشعوب الجزائرية منذ أقدم العصور التاريخية، وتأسّست ممالك كبرى ذات نظام وعمران وحضارة، ففي كل عام ينتقل أهل الصحراء بمواشيهم الى التل: يأخذ التلي الصوف والتمر، والصحراوي الحبوب، يذكر مبارك الميلي أنّ الحكومات البربرية وراثية محصورة في بيوت الملوك ونوّابهم، لذلك كان هؤلاء الملوك يحبون الاستبداد بالسلطة والاستقلال بالإدارة لذلك أسلموا قرطاجنة للسقوط وقاوموا روما.\n## الحضارة البربرية:\nبتقدّم العمران تقدمت الحضارة، قال أغسال: (لم يكن جميع من تحت هؤلاء الملوك متوحشين؛ فقد شيّدت المباني العجيبة من منازل وصوامع وقصور وقباب ومعابد، كل ذلك على نمط الفن الفينيقي أو الفن الاغريقي المركب من الفنين الفينيقي والاغريقي، وتأخر رواج صناعة الحديد بين البربر الى ذلك العهد لا يدل على بعدهم عن الحضارة.\nكانت كغيرها بسيطة ثمّ تطورت مع الزمان وتأثرت بما كان يجاورها من اللغات الراقية. وخصوصا الفينيقية، وكان لها أدبها وبلاغتها وألفت بها التأليف العلمية قبل الاسلام وبعده.\n## اللغة البربرية:\nكان الخط البربري في القديم يتركب من عشرة حروف يسمّونها (تيفيناغ) ومعنى هذه اللفظة الحروف المنزلة من عند الاله، لأنّهم كانوا يعتقدون أنّها ليست من وضع البشر. ويتركب من خمسة أشكال يسمّونها (تد باكين) ومعناه: الدليل على العمل والتوسع. ويعتقدون أنّها من وضع البشر.\nوحروفهم تمثّل شيئا من أشياء الكون مثل الشمس والهلال والبرق. وتدل على معنى موافق أما لصفة ذلك الشيء مثل السرعة للبرق وأمّا لفائدته مثل الحرارة للشمس."
+          ],
+          "rtl": true
+        },
+        {
+          "id": "s1-alg-4",
+          "lectureNumber": 4,
+          "title": "الاحتلالات والمقاومات",
+          "tag": "LESSON",
+          "summary": "",
+          "semester": "1",
+          "sections": [],
+          "cheat": [],
+          "practice": [],
+          "pages": [],
+          "text": [
+            "## تمهيد:\nلم يكن تاريخ الجزائر وشمال إفريقيا في العصور القديمة مجرد تعاقب لقوى أجنبية وافدة، بل كان مسرحا مستمرا لصراع إرادات بين محاولات الإخضاع والاحتلال وبين إرادة السكان المحليين في الحفاظ على الأرض والسيادة والهوية. ومع انتقال النفوذ الخارجي من الرومان إلى الوندال ثم إلى البيزنطيين، تغيرت وجوه المحتلين وأساليب إدارتهم، غير أن جوهر الاستغلال والتبعية ظل قائما، مما جعل المقاومة المحلية خيطا ناظما يربط هذه المراحل بعضها ببعض؛ فاضطرابات أواخر الحكم الروماني وتواطؤ بعض ولاته مهّدا لدخول الوندال، واستنزاف الثورات المحلية لكيان الوندال سهّل تدخل البيزنطيين، لتواجه الإدارة البيزنطية بدورها مقاومة عنيدة لم تهدأ حتى مطلع الفتوحات الإسلامية.\n## تعريف المقاومة:\nهي مجموع الأفعال والردود المسلحة والسياسية والاجتماعية والدينية التي مارسها السكان المحليون في بلاد المغرب لرفض الهيمنة الأجنبية، والدفاع عن الأرض والسيادة، ومناهضة الاستغلال الاقتصادي والاضطهاد الثقافي والديني.\nولتكون مقاومة يستلزم: فاعل مقاوم من سكان محليين وقبائل، وهدف لهذه المقاومة مثل استعادة السيادة والاستقلال، وخصم وهو القوة المحتلّة (الرومان، الوندال، البيزنطيون)، ووسائل وأساليب مثل المواجهة العسكرية، والغارات والحروب، وأخيرا مجال زمني ومكاني (فترة تاريخية محدّدة، ومجال جغرافي تنسب له هذه المقاومة)\n## أولاً: المقاومة ضد الاحتلال الروماني (146 ق.م – أوائل القرن 5 م)\nفرضت روما سيطرتها بعد سقوط قرطاجة وفصلتها عن نوميديا بالخندق الملكي، وركزت على الفلاحة والتهيئة الاقتصادية حتى لُقبت المنطقة بمطمورة الرومان، ثم تدخلت في شؤون الممالك النوميدية والموريطانية وضمّتها تدريجيا، كما ارتبطت لاحقا بالكنيسة الرسمية ذات الطابع التثليثي.\n## مراحل الاحتلال الروماني للجزائر:\n1. احتلال قرطاجة وبداية التوسع (146 ق.م): حوّلت روما الأراضي القرطاجية إلى مقاطعة رومانية وفصلتها عن نوميديا بـ الخندق الملكي (Fossa Scipionis). ركّز الرومان على العمران والفلاحة (الري، الآبار، الحبوب) حتى لُقّبت المنطقة بـ \"مطمورة الرومان\"، واستغلوا علاقات القرطاجيين بالبربر للتغلغل التجاري والصناعي في أجزاء من نوميديا الشرقية، وبعد وفاة ماسينيسا (148 ق.م)، تدخلت روما لتقسيم السلطة وإضعاف أي نزعة استقلالية نوميدية، مسندة الحكم لميكبسا الموالي لها.\n2. يوغرطا وتوحيد نوميديا ومقاومة روما: عقب وفاة ميكبسا (118 ق.م)، نشب صراع على الحكم بين أبنائه وابن أخيه يوغرطا الذي أراد توحيد نوميديا واستقلالها. سيطر يوغرطا على نوميديا بعد مقتل هيمبسال وأدهربال في سيرتا (112 ق.م)، وأسّس نظاماً مستقلاً مزدهراً اقتصادياً واجتماعياً مع سك عملته الفضية. خاض حرباً ضد روما منذ 110 ق.م وحقّق انتصارات عسكرية وسياسية (كانتصاره على ألبينيوس وتفاوضه مع بستيا)، لكن حملات ميتللوس وماريوس (109–108 ق.م) ضيّقت عليه، فالتجأ إلى ملك موريطانيا باخوس الذي خانه وسلّمه لروما سنة 106 ق.م، وتوفي يوغرطا في سجن بروما سنة 104 ق.م.\n3. ضم نوميديا الشرقية وموريطانيا (46 ق.م – 33 ق.م): انعكست الصراعات الداخلية في روما (بين بومبي وقيصر) على أمراء نوميديا وموريطانيا. بعد هزيمة يوبا الأول أمام قيصر ومقتله أو انتحاره، حوّلت روما جانباً كبيراً من نوميديا الشرقية إلى ولاية إفريقية الجديدة (Provincia Africa Nova). لاحقاً، وبعد مقتل بطليموس بن يوبا الثاني، ضمّت روما مملكة موريطانيا وقسّمتها إلى موريطانيا القيصرية وموريطانيا الطنجية، وتوسعت نحو الداخل تدريجياً.\nأدّى استمرار الثورات والاضطرابات الداخلية وصراعات السلطة إلى إنهاك النفوذ الروماني؛ فخشيةً من العزل أعلن الوالي بونيفاس عام 427 م عصيانه واستقدم الوندال عام 429 م وفق اتفاق تنازل فيه عن المغرب الأقصى والجزائر مقابل الإبقاء على إفريقية، لينتهي الحكم الروماني المباشر.\n## ثانياً: المقاومة ضد الاحتلال الوندالي (429 – 534/533 م)\nعبر الوندال (وهو شعب جرماني مرتبط بالقوط) من إسبانيا بقيادة جنسريك، واصطدموا بقوات بونيفاس قرب قالمة وحاصروا بونة (430 م) وتمركزوا في السواحل وقرطاجة (439 م) وامتدوا بحريا إلى المتوسط وروما؛ واعتمد جنسريك سياسة حذرة ومستميلة للأمازيغ خففت التمرد في عهده، لكن خلفاءه (خاصة هنريق وغندامند وتراسمند وهلدريك) مارسوا التضييق الديني الأريوسي وسوء الإدارة والاستغلال.\n## أبرز محطات المقاومة:\nتصاعدت الثورات منذ عام 483 م في عهد هنريق وامتدت من جبل راشد والأوراس وجرجرة نحو الشمال وطرابلس، واستمرت في عهود خلفائه وتقدم الجيتوليون وانتصر الأمازيغ على القائد أومير في عهد هلدريك، مما استنزف الوندال وحصرهم في السواحل وبعض المناطق الداخلية.\nأضعفت الثورات والانقسامات الداخلية دولة الوندال، فلما خلع النبلاء هلدريك وولّوا جيلمير، استنجد هلدريك بالإمبراطور البيزنطي يوستنيانوس الأول الذي أرسل حملته بقيادة بيليساريوس (533 م) وأسر جيلمير وأنهى المملكة الوندالية عام 534 م.\n## ثالثاً: المقاومة ضد الاحتلال البيزنطي (534/533 – 647 م)\nدخل البيزنطيون بقيادة بيليساريوس ثم سليمان الخصي لاستعادة أملاك روما ونشر مذهبهم التثليثي، فاقتصر سلطانهم الفعلي على بعض المراكز الساحلية (حتى تيبازة) وبعض النقاط المحصنة بالأسوار والحصون والكنائس حول الأوراس وقسنطينة وقالمة والزاب وسطيف، بينما أثقل الولاة والجنود كاهل السكان بالضرائب والفوضى والتخريب.\n## أبرز محطات المقاومة:\nواجه الأمازيغ البيزنطيين منذ البداية وحافظوا على حالة تمرد وغارات متواصلة؛ فبرزت ثورة قطزيناس في شرقي الأوراس (535 م) وتحركات بيداس في جبل الأوراس وأرثياس من غربي الأوراس إلى الحضنة ومصيناس في نوميديا، واستمرت الغارات حتى حاصروا قرطاجنة عام 597 م، وضايقوا الولاة وسط تمرد الجند.\nظلّت السلطة البيزنطية في حالة عدم استقرار وانحسار جغرافي، ومع إعلان الوالي الأخير جرجير انفصاله عن الإمبراطورية، جاء الفتح الإسلامي عام 647 م ليقضي على دويلته في سبيطلة ويقتل جرجير، منتهيا بذلك الوجود البيزنطي بعد نحو 113 سنة."
+          ],
+          "rtl": true
+        },
+        {
+          "id": "s1-alg-5",
+          "lectureNumber": 5,
+          "title": "الفتوحات الإسلامية",
+          "tag": "LESSON",
+          "summary": "",
+          "semester": "1",
+          "sections": [],
+          "cheat": [],
+          "practice": [],
+          "pages": [],
+          "text": [
+            "## تمهيد:\nالتاريخ يعرف كثيراً من الفاتحين، منذ عهد الإسكندر ومن قبل الإسكندر، إلى عهد نابليون ومن بعد نابليون، ولكنه لم يعرف فتحاً أوسع ولا أسرع من الفتح الإسلامي الذي امتد في اثني عشر عاماً فقط من طرابلس الغرب إلى آخر بلاد العجم، على أن ميزة الفتح الإسلامي ليست في السعة والسرعة وحدهما، ولكن ميزته الكبرى أنه فتح أبدي، فلم يُعرف عن المسلمين أنهم دخلوا بلاداً وخرجوا منها؛ ذلك أنهم لا يفتحون البلاد بسيوفهم شأن كل الفاتحين، ولكنهم يفتحون القلوب والعقول، بعدلهم وعلمهم، فلا تلبث البلاد المفتوحة أن تندمج بالمسلمين\".\n## واشتمل الفتح الإسلامي على:\n– الفتح بالدعوة وعرض الدين ونشره شرط الإقبال علي الإسلام.\n– الفتح بدفع الجزية إذا لم يقبل أهل البلد علي الإسلام.\n– الفتح بالسيف أو عنوة إذا رفض الإسلام والجزية معا.\n## بدايات الفتح (عهدي عمر وعثمان رضي الله عنهما)\nأ- عهد عمر بن الخطاب: اتسعت الدولة وتطورت أجهزتها الإدارية، وتوجه عمرو بن العاص نحو برقة وطرابلس (سنة 22 هـ) لتأمين الجناح الغربي لمصر من الخطر البيزنطي، ووصلت الطلائع إلى قرب قرطاجة.\nب- عهد عثمان بن عفان: واصل والي مصر عبد الله بن سعد بن أبي السرح الفتح نحو إفريقية، وحقق انتصاراً حاسماً في سبيطلة حيث قُتل الوالي البيزنطي جرجير، ثمّ تباطأت الفتوحات مؤقتاً بسبب الفتنة في أواخر عهده وعهد علي بن أبي طالب.\n## ترسيخ الوجود الإسلامي في عهد معاوية وعبد الملك بن مروان:\nأ- عهد معاوية وعقبة بن نافع وأبي المهاجر: فُصلت إفريقية عن مصر وجُعل لها عامل مستقل سنة 50 هـ وهو عقبة بن نافع مؤسس القيروان قاعدةً عسكرية وحضارية، وتولى أبو المهاجر دينار (55 هـ)، فوصل إلى تلمسان، وأسلم كسيلة بن لزم على يديه قبل أن ينقض العهد لاحقاً، كما فُتحت ميلة وشُيّد بها مسجدها التاريخي (54 هـ).\nب- عهد عبد الملك بن مروان وحسان بن النعمان: أُرسل حسان بن النعمان سنة 71هـ فافتتح قرطاجة وهدم أسوارها لقطع دسائس الروم، وطهّر السواحل التونسية، ثم واجه مقاومة الكاهنة في الأوراس فانهزم أولاً ثمّ عاد بمدد سنة 80هـ فانتصر، وضمّ من الأمازيغ من أسلم وجنّدهم، وولّى ابن الكاهنة على قومه استمالةً لهم، وأنشأ ميناءً ودار صناعة في تونس وضرب سكةً، واهتم بتعليم العربية والقرآن وبناء المساجد.\n## استكمال الفتح وعصر الولاة (موسى بن نصير وعمر بن عبد العزيز)\nأ- ولاية موسى بن نصير: عالج موسى تكرار التمرد والارتداد بإنهاء القواعد البيزنطية وإخضاع الحصون والقبائل بقيادة أبنائه وطارق بن زياد، فاستقر الإسلام وانتشر، واكتمل الفتح المغربي وتواصل نحو الأندلس قبل عزله وتولي محمد بن يزيد سنة 97هـ.\nب- فتوحات عمر بن عبد العزيز: أرسل سنة 99 هـ بعثة من عشرة فقهاء بقيادة إسماعيل بن عبيد الله حفيد أبي المهاجر لنشر الدين، وأصلح نظام الجباية وساوى بين الأمازيغ والعرب، فأقبل الناس على الإسلام بأعداد كبيرة.\nت- الفتح وأسباب الاضطراب اللاحق: اتسم الفتح بنشر الإسلام واللغة والازدهار الحضاري لا بمجرد الغزو، غير أن اتساع الدولة، وصراعات الحكم والفتن، وفرض الضرائب على الأمازيغ في طنجة وتلمسان لاحقاً أدت إلى ثورات أمازيغية أضعفت النفوذ العربي في جهات من المغرب.\n## التنظيم الإداري لبلدان المغرب الإسلامي:\n– التبعية لمصر ثم الاستقلال في القيروان: كانت مصر وليبيا وتونس تتبع إدارياً ولاية مصر في البداية، ثم استقل المغرب بولاية مركزها القيروان ينزل بها الولاة ويعيّنون العمال في النواحي، مثل طبنة قاعدةً للزاب في الجزائر.\n– التنظيم الإداري والمالي والمعماري (حسان بن النعمان): دوّن الدواوين الأساسية (ديوان الجند، ديوان الخراج، ديوان الرسائل)، وأصلح قنوات الري، وأسس مدينة تونس ودار الصناعة والأسطول وسك العملة والمساجد.\n– تقسيم المغرب إلى ولايات (موسى بن نصير): قسّم بلدان المغرب إلى ولايات مستقلة لكل منها قاعدة وحاكم على النحو الآتي:\n– المغرب الأقصى: عاصمته طنجة.\n– غربي المغرب الأوسط (الجزائر): عاصمته تلمسان.\n– شرقي المغرب الأوسط (إفريقية التونسية ونوميديا الجزائرية وطرابلس): عاصمته القيروان.\n– بلاد السوس (جنوبي المغرب الأقصى): ولاية مستقلة عاصمتها سجلماسة.\n– إقليم برقة (ليبيا): ولاية مستقلة عاصمته برقة."
+          ],
+          "rtl": true
+        },
+        {
+          "id": "s1-alg-6",
+          "lectureNumber": 6,
+          "title": "عصر الدول الإسلامية في الجزائر",
+          "tag": "LESSON",
+          "summary": "",
+          "semester": "1",
+          "sections": [],
+          "cheat": [],
+          "practice": [],
+          "pages": [],
+          "text": [
+            "## مقدمة:\nمرّت الجزائر بعدة مراحل تاريخية هامة منذ الفتح الإسلامي، عرفت خلالها نشوء وسقوط عدد من الدول الإسلامية التي تركت بصمات واضحة في المجالات السياسية والعلمية والعمرانية.\n## أولاً: الفتوحات الإسلامية وعصر الولاة\nبدأت الفتوحات في عهد عمر بن الخطاب بفتح برقة وطرابلس لتأمين مصر، ثمّ تطورت في عهد عثمان بن عفان. في العهد الأموي، أسس عقبة بن نافع القيروان كقاعدة عسكرية وحضارية، وتولى أبو المهاجر دينار فتح تلمسان وميلة. واجه حسان بن النعمان مقاومة الكاهنة في الأوراس قبل أن ينتصر ويؤسس مدينة تونس. اكتمل الفتح في عهد موسى بن نصير، وعزز عمر بن عبد العزيز نشر الإسلام والعدالة. تم تنظيم المغرب إدارياً بتقسيمه إلى ولايات: المغرب الأقصى وعاصمته طنجة، وغربي المغرب الأوسط وعاصمته تلمسان، وشرقي المغرب الأوسط وعاصمته القيروان.\n## ثانياً: الدول الإسلامية المستقلة والمستقلة جزئياً\nشهدت البلاد تعاقب عدة دول كان لها أثر كبير في تشكيل هويتها:\n## الدولة الرستمية (776م – 909م):\nأسّسها عبد الرحمن بن رستم واتخذ من تيهرت عاصمة لها. اعتمدت المذهب الإباضي، وكانت دولة معتدلة دينياً ومزدهرة اقتصادياً وعلمياً، حيث احتضنت العلماء وأسست المكتبات. سقطت على يد الفاطميين سنة 909م.\n## الدولة الفاطمية (909م – 972م):\nقامت بقيادة عبيد الله المهدي بمساعدة الداعي أبو عبد الله الشيعي وقبائل كتامة، واعتنقت المذهب الشيعي الإسماعيلي. أسقطت الدولة الأغلبية والرستمية، ونقلت العاصمة إلى المهدية بتونس، ما أدى لتراجع نفوذها لاحقاً في الجزائر.\n## الدولة الزيرية (972م – 1148م):\nنشأت كامتداد للفاطميين ثم استقلت عنهم. حكمت معظم الجزائر الشرقية واهتمت بالتنمية العمرانية، وساعدت في تطوير مدن كبرى مثل قسنطينة وبجاية. انتهى حكمها بسبب الحملات الهلالية.\n## الدولة الحمادية (1014م – 1152م):\nأسّسها حماد بن بلكين وبنى قلعة بني حماد الحصينة، ثم اتخذ من بجاية عاصمة لها. جمعت بين الأصول الأمازيغية واللغة العربية، وشهدت نهضة علمية وأدبية في الدين واللغة والطب. بلغت أوجها في عهد الناصر بن علناس، وسقطت أمام زحف الموحدين.\n## الدولة الموحدية (1152م – 1235م):\nامتدت من المغرب إلى الجزائر وتونس وحتى الأندلس. اعتمدت على فكر ابن تومرت الديني الإصلاحي، وشهدت البلاد خلال حكمهم ازدهاراً في العمران والعلوم وتركوا آثاراً معمارية هامة.\n## الدولة الزيانية (1235م – 1556م):\nأسّسها يغمراسن بن زيان واتخذ من تلمسان عاصمة لها. شكلت خط الدفاع عن المغرب الأوسط ضد التوسع المريني والحفصي. ازدهرت الحياة الثقافية في تلمسان وبرزت فيها شخصيات علمية كبيرة، وانتهت مع التوسع العثماني.\n## الدولة الحفصية (1229م – 1574م):\nتمركزت في تونس، وامتد نفوذها أحياناً إلى شرق الجزائر. نشبت صراعات متكررة حول السيطرة على قسنطينة وعنابة، لكن دورها كان محدوداً في تشكيل هوية الجزائر السياسية بسبب التنافس مع الزيانية والمرينيين.\n## ثالثاً: الحكم العثماني (1518م – 1830م)\nبدأ الوجود العثماني مع استنجاد الجزائريين بالإخوة بربروس ضد الإسبان. أصبحت الجزائر ولاية عثمانية شبه مستقلة تدار من قبل الدايات. شهدت البلاد ازدهاراً عسكرياً وتجارياً، وكان للبحرية الجزائرية دور كبير في حماية سواحل البلاد ومهابة أوروبا.\n## رابعاً: الحياة العلمية والثقافية والعمرانية\nأنشئت المدارس والزوايا والمكتبات في مختلف المدن، وانتشر التصوف كتيار ديني مؤثر. برز علماء كبار مثل يحيى بن خلدون وأبو زكريا التلمساني. في مجال العمران، تطورت فنون العمارة الإسلامية ببناء القصبات والجوامع والأسوار، ومن المعالم البارزة جامع سيدي عقبة وجامع تلمسان وقلعة بني حماد، وتم استخدام الزليج والخط العربي والزخارف النباتية في الزينة.\n## خاتمة:\nعاشت الجزائر خلال عصر الدول الإسلامية تحولات عميقة، كانت فيها دولة قائمة بذاتها أحياناً، وجزءاً من دول كبرى أحياناً أخرى. ورغم الصراعات السياسية والعسكرية، تميزت بإسهامات حضارية كبرى في مجالات الفكر والعلم والعمران."
+          ],
+          "rtl": true
+        },
+        {
+          "id": "s1-alg-7",
+          "lectureNumber": 7,
+          "title": "الجزائر في العهد العثماني",
+          "tag": "OFFICIAL PAGES",
+          "summary": "4 official page(s), shown as supplied.",
+          "semester": "1",
+          "sections": [],
+          "cheat": [],
+          "practice": [],
+          "text": [
+            "المحاضرة السابعة: الجزائر في العهد العثماني (1519–1830)\nمقدمة:\nتزايد الخطر الإسباني على سواحل الجزائر واشتدت محاولات الاحتلال والسيطرة على المدن والموانئ الجزائرية. وأمام هذا التهديد، لجأت الجزائر إلى الاستعانة بالدولة العثمانية من أجل توحيد الجهود ومواجهة التوسع الإسباني والدفاع عن أراضيها واستعادة المناطق المحتلة.\nوقد شكّل هذا التعاون بداية العهد العثماني في الجزائر، الذي امتد لأكثر من ثلاثة قرون. وخلال هذه الفترة، شهدت الجزائر تحولات وتطورات هامة في مختلف المجالات، خاصة المجال السياسي والإداري والاقتصادي والعسكري والثقافي، مما جعل هذا العهد مرحلة بارزة في تاريخ الجزائر قبل الاحتلال الفرنسي.\nالظروف الدولية والإقليمية:\n• ضعف الدولة الزيانية في تلمسان: أدى تراجع قوة الدولة الزيانية وانقسامها الداخلي إلى إضعاف قدرتها على حماية أراضيها، مما سهّل التدخل الإسباني في المدن الساحلية الجزائرية.\n• التهديد الإسباني للسواحل الجزائرية: سعت إسبانيا إلى السيطرة على عدد من الموانئ والمدن الساحلية، مثل وهران وبجاية والمرسى الكبير، بهدف توسيع نفوذها في المنطقة.\n• تدخل الإخوة بربروس: ساهم عروج وخير الدين بربروس في مقاومة التوسع الإسباني، وتمكن خير الدين من تعزيز نفوذه في الجزائر وربطها بالدولة العثمانية سنة 1519م.\n• الصراع العثماني الإسباني: جاء الدعم العثماني للجزائر في إطار التنافس والصراع بين الدولتين على السيطرة والنفوذ في البحر الأبيض المتوسط.\n• الأهمية الاستراتيجية للجزائر: ساهم موقع الجزائر المطل على البحر الأبيض المتوسط في جعلها منطقة ذات أهمية عسكرية وتجارية، ومجالاً للتنافس بين القوى الأوروبية والعثمانية.\nمراحل الحكم العثماني في الجزائر:\n• مرحلة البايلربايات (1518–1587): تميزت بتمتع البايلرباي بسلطات واسعة، وكان يُعيّن مباشرة من طرف السلطان العثماني، مع خضوع الجزائر للسلطة المركزية العثمانية. وكان لمجلس الديوان والقيادات العسكرية نفوذ في تسيير شؤون البلاد.\n• مرحلة الأغوات (1659–1671): تميزت بسيطرة الجيش الإنكشاري على السلطة السياسية، حيث أصبح للجنود دور كبير في اختيار الحكام وتوجيه القرارات.\n• مرحلة الدايات (1671–1830): عرفت الجزائر خلال هذه المرحلة حكم الدايات الذين تولوا السلطة بمساعدة الجيش والإنكشاريين، وتمتعوا باستقلال واسع في تسيير شؤون البلاد مع استمرار ارتباط الجزائر اسميًا بالدولة العثمانية.\n• تطور طبيعة الحكم: انتقلت الجزائر تدريجيًا من الخضوع المباشر للسلطة العثمانية إلى نظام حكم يتمتع بقدر كبير من الاستقلالية في اتخاذ القرارات الداخلية والخارجية.\nالنظام السياسي والإداري:\n• طبيعة نظام الحكم: كان الحكم في بدايته مركزيًا، حيث كانت القرارات تصدر عن الحاكم المعيّن من الدولة العثمانية، ثم تطور تدريجيًا نحو نظام أكثر استقلالية ولا مركزية.\n• تقسيم البلاد إداريًا: قُسمت الجزائر إلى ثلاثة بايلكات رئيسية، هي بايلك الشرق وعاصمته قسنطينة، وبايلك التيطري وعاصمته المدية، وبايلك الغرب الذي اتخذ معسكر مقرًا له.\n• سلطة البايات: كان على رأس كل بايلك حاكم يسمى الباي، يتولى تسيير الشؤون الإدارية والمالية والعسكرية، ويخضع لسلطة الداي الموجود في العاصمة.\n• العاصمة الجزائر: كانت مركز السلطة السياسية والإدارية والعسكرية، حيث يقيم الداي ومجلس الديوان، وتصدر منها القرارات المتعلقة بتسيير شؤون البلاد.\n• دور مجلس الديوان: ساهم مجلس الديوان في مناقشة القضايا السياسية والعسكرية والإدارية، كما كان له تأثير مهم في اختيار الحكام وتوجيه شؤون الدولة.\nالقوة العسكرية:\n• الجيش الإنكشاري: شكّل القوة البرية الأساسية في الجزائر، وكان يتولى حماية السلطة ومواجهة الأخطار الخارجية، كما امتلك نفوذًا سياسيًا كبيرًا في تعيين الدايات وعزلهم.\n• الأسطول البحري الجزائري: تميز بقوته ونشاطه في البحر الأبيض المتوسط، وساهم في حماية السواحل والمصالح الجزائرية.\nالحياة الاقتصادية:\n• النشاط الفلاحي: مارست معظم المناطق الداخلية الزراعة وتربية المواشي، غير أن الإنتاج الفلاحي تأثر أحيانًا بعدم الاستقرار والصراعات المحلية والظروف الطبيعية.\n• الصناعة والحرف التقليدية: عرفت الجزائر نشاطًا حرفيًا متنوعًا، مثل صناعة النسيج والجلود والفخار والحدادة، وكانت هذه الحرف تلبي حاجات السكان وتساهم في تنشيط الأسواق.\n• الموارد البحرية: ساهمت الثروة السمكية والنشاط البحري في توفير مصادر إضافية للرزق، خاصة لسكان المدن والمناطق الساحلية.\n• الموانئ والأسواق: لعبت الموانئ والأسواق دورًا مهمًا في تنشيط الحركة الاقتصادية والتجارة والرسوم الجمركية المفروضة على السلع والسفن.\nالحياة الاجتماعية:\nكان المجتمع الجزائري متنوعًا: سكان المدن، والقبائل، والأتراك، والكراغلة (أبناء الأتراك والجزائريات).\nكانت الزوايا تلعب دورًا مهمًا في التماسك الاجتماعي وتقديم الخدمات التعليمية والدينية.\nانتشرت التقاليد الإسلامية، وتعمق الانتماء المذهبي المالكي في المجتمع.\nالحياة الثقافية والدينية:\nكان التعليم قائمًا على الزوايا والمدارس القرآنية.\nظهرت شخصيات علمية بارزة، منها سيدي عبد الرحمن الثعالبي وسيدي محمد بن علي.\nلعبت الزوايا دورًا في نشر القيم الدينية ومقاومة الغزو الثقافي الأوروبي.\nالعلاقات الخارجية:\nكانت الجزائر دولة ذات نفوذ إقليمي، وفرضت شروطها على دول أوروبية.\nأبرمت اتفاقيات صلح ومبادلات أسرى مع دول كفرنسا وإنجلترا وإسبانيا.\nرغم تبعيتها الاسمية للعثمانيين، إلا أن الجزائر كانت تسيّر شؤونها الخارجية بقدر كبير من الاستقلالية.\nالمواجهة مع القوى الأوروبية:\nتعرضت الجزائر لهجمات متكررة من إسبانيا وفرنسا.\nفي بداية القرن التاسع عشر، ازدادت الضغوط الدولية بسبب نشاط القرصنة.\nأزمة المروحة سنة 1827 بين الداي حسين والقنصل الفرنسي كانت الشرارة التي استُخدمت كذريعة لاحتلال الجزائر.\nنهاية الحكم العثماني (1830):\nفي 5 يوليو 1830، دخلت القوات الفرنسية مدينة الجزائر بعد قصف بحري عنيف.\nسقطت السلطة العثمانية، ودخلت الجزائر مرحلة الاحتلال الفرنسي الذي دام 132 سنة.\nخاتمة:\nامتد الحكم العثماني في الجزائر لثلاثة قرون تقريبًا، تميز خلالها بتشكيل هوية سياسية وعسكرية قوية، وكان للجزائر دور مؤثر في البحر المتوسط. ومع نهاية هذا العهد، بدأت مرحلة جديدة من الصراع ضد الاستعمار الفرنسي."
+          ],
+          "rtl": true
+        },
+        {
+          "id": "s1-alg-8",
+          "lectureNumber": 8,
+          "title": "الاحتلال الفرنسي للجزائر",
+          "tag": "OFFICIAL PAGES",
+          "summary": "4 official page(s), shown as supplied.",
+          "semester": "1",
+          "sections": [],
+          "cheat": [],
+          "practice": [],
+          "text": [
+            "المحاضرة الثامنة: الاحتلال الفرنسي للجزائر (1830م)\nمقدمة:\nشهدت الجزائر خلال القرن التاسع عشر تراجعًا في أوضاعها الداخلية، مقابل تزايد الأطماع الاستعمارية الأوروبية، خاصة الفرنسية. واستغلت فرنسا هذه الظروف وحادثة المروحة لتبرير تدخلها واحتلال الجزائر.\nالسياق العام قبل الاحتلال:\nالوضع الداخلي في الجزائر:\n• ضعف الأسطول البحري بعد الحملة الإنجليزية سنة 1816م.\n• تراجع الجهاد البحري نتيجة الضغوط الأوروبية المتزايدة.\n• الخلافات الداخلية والصراعات الجهوية أضعفت السلطة المركزية ووحدة البلاد.\n• ضعف الإمكانيات العسكرية والتنظيمية جعل الجزائر أقل استعدادًا لمواجهة الجيوش الأوروبية.\nالوضع الدولي:\n• توسع الاستعمار الأوروبي في إفريقيا وآسيا للتنافس على الأراضي والثروات.\n• تأثير الثورة الصناعية زاد حاجة أوروبا إلى المواد الأولية والأسواق.\n• التنافس الاستعماري في البحر الأبيض المتوسط بسبب أهمية موقع الجزائر الاستراتيجي.\nالأسباب المباشرة العميقة للاحتلال:\nالسبب المباشر: حادثة المروحة 1827م:\n• النزاع بين الداي حسين والقنصل الفرنسي دوفال بسبب خلافات مالية مرتبطة بالديون.\n• حادثة المروحة: ضرب الداي حسين القنصل الفرنسي بمروحة يوم 29 أفريل 1827م.\n• استغلال فرنسا للحادثة: اعتبرتها إهانة دبلوماسية وذريعة للتدخل.\n• الحصار الفرنسي: فرضت فرنسا حصارًا بحريًا على الجزائر منذ 1827م تمهيدًا للغزو.\nالأسباب الحقيقية:\n• استعادة مكانة فرنسا الدولية بعد هزيمتها في الحروب النابليونية.\n• إلهاء الشعب الفرنسي عن الأزمات الداخلية التي عرفتها البلاد.\n• القضاء على القوة البحرية الجزائرية لإنهاء نفوذها في المتوسط.\n• المصالح الاقتصادية والتجارية: استغلال الأراضي والثروات والأسواق.\nالأهداف الاستراتيجية والعسكرية:\nالسيطرة على موقع الجزائر والتوسع في إفريقيا.\nالحملة العسكرية الفرنسية على الجزائر:\nالاستعدادات:\n• حشد الأسطول البحري وتجهيز حملة عسكرية من ميناء طولون.\n• الإمدادات العسكرية واللوجستية: توفير الأسلحة والمؤن ووسائل النقل.\nمجريات الغزو:\n• الإنزال العسكري بسيدي فرج: يوم 14 جوان 1830م.\n• التقدم نحو العاصمة بعد تحقيق التفوق العسكري الفرنسي.\n• سقوط مدينة الجزائر يوم 5 جويلية 1830م.\nاستسلام الداي:\n• توقيع وثيقة التسليم يوم 5 جويلية 1830م.\n• مغادرة الداي نحو المنفى وانتهاء مرحلة حكم الدايات.\n• الضمانات الفرنسية: التعهد بحماية الدين والممتلكات، وهي ضمانات لم تُحترم لاحقًا.\nأساليب الاحتلال الفرنسي:\n• احتلال المدن الساحلية والتوغل نحو الداخل لتوسيع السيطرة الفرنسية.\n• سياسة الأرض المحروقة: تدمير القرى والمحاصيل ومصادرة المواشي.\n• القمع الوحشي للمقاومة الشعبية بالاعتقالات والإعدامات والتهجير.\n• إنشاء المراكز العسكرية لمراقبة السكان وتثبيت الاحتلال.\nالسياسة الاستعمارية:\n• مصادرة الأراضي وبناء المستوطنات ومنح الأراضي للمعمرين الأوروبيين.\n• محاربة اللغة والثقافة العربية ونشر الفرنسية وتهميش العربية.\n• التضييق على الدين الإسلامي ومصادرة الأوقاف وإضعاف المؤسسات الدينية.\n• فرض نظام إداري وعسكري أوروبي واستبدال المؤسسات القديمة بإدارة استعمارية.\n• سياسة التمييز بين السكان بمنح الأوروبيين امتيازات وحرمان الجزائريين من حقوقهم.\nالتغلغل الديني والثقافي:\n• إرسال البعثات التبشيرية لنشر النشاط التبشيري والتأثير في المجتمع.\n• إنشاء المدارس الفرنسية لنشر اللغة والثقافة الفرنسية.\n• محاربة الزوايا والكتاتيب القرآنية وإضعاف التعليم العربي الإسلامي.\n• طمس الهوية الوطنية باستهداف الدين واللغة والذاكرة التاريخية.\nردود الفعل والمقاومة الشعبية:\nبداية المقاومة المسلحة:\n• مقاومة الأمير عبد القادر في الغرب الجزائري منذ 1832م، مع تأسيس دولة وجيش منظم.\n• مقاومة أحمد باي في الشرق الجزائري، خاصة منطقة قسنطينة.\n• مقاومة الشيخ الحداد مع المقراني في ثورة 1871م.\n• مقاومة بومعزة خلال أربعينيات القرن التاسع عشر.\n• مقاومة الشيخ بوعمامة في الجنوب الغربي منذ 1881م.\n• انتفاضات الفلاحين ضد مصادرة الأراضي والاستغلال الاقتصادي.\n• مشاركة الزوايا والمؤسسات الدينية في نشر الوعي وتعبئة السكان.\n• استمرار المقاومة الشعبية رغم التفوق العسكري الفرنسي.\nالنتائج المباشرة للاحتلال:\n• نهاية السيادة الوطنية الجزائرية وسقوط نظام الحكم السابق سنة 1830م.\n• إلغاء المؤسسات السياسية والإدارية وتعويضها بإدارة استعمارية.\n• إدماج الجزائر في الدولة الفرنسية وتقسيم المناطق الخاضعة للسيطرة الفرنسية إلى مقاطعات سنة 1848م.\n• فقدان الاستقلال في اتخاذ القرار وخضوع البلاد للسلطة الفرنسية.\nالنتائج الاقتصادية:\n• استنزاف الثروات الطبيعية لخدمة الاقتصاد الفرنسي.\n• مصادرة الأراضي الزراعية ومنحها للمستوطنين الأوروبيين.\n• تدمير البنية الاقتصادية التقليدية وإضعاف الحرف والتجارة المحلية.\n• انتشار الفقر والبطالة نتيجة الاستغلال ومصادرة الممتلكات.\nالنتائج الاجتماعية والثقافية:\n• تدمير التعليم التقليدي والتضييق على المدارس القرآنية.\n• فرض اللغة والثقافة الفرنسية في التعليم والإدارة.\n• تقليص مكانة الدين الإسلامي والتضييق على المساجد والزوايا والأوقاف.\n• تدهور الأوضاع الاجتماعية بسبب الحروب والتهجير والمجاعات.\n• المساس بالهوية الوطنية الجزائرية باستهداف الدين واللغة والعادات والتقاليد.\nخاتمة:\nأدى الاحتلال الفرنسي سنة 1830م إلى فقدان الجزائر سيادتها واستغلال ثرواتها ومحاربة هويتها الوطنية، غير أن الشعب الجزائري واجهه بمقاومات شعبية متواصلة دفاعًا عن أرضه ودينه وحريته واستقلاله."
+          ],
+          "rtl": true
+        }
+      ],
+      "planned": [
+        {
+          "title": "Semester 2",
+          "note": "Semester 2 materials have not been added yet."
         }
       ]
     }
